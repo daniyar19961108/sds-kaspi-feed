@@ -1,0 +1,12 @@
+{
+  "company": "WSP",
+  "merchant_id": "30037772",
+  "store_id": "PP_SDS",
+  "sender": "sdcit.com",
+  "sheet": "общий на 1 стр",
+  "output_file": "sds.xml",
+  "search_days": 14,
+  "search_all_mail": true,
+  "min_items": 50,
+  "filename_contains": "прайс"
+}
