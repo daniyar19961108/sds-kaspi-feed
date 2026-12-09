@@ -52,7 +52,18 @@ def fetch_latest_price():
 
     im = imaplib.IMAP4_SSL("imap.gmail.com")
     im.login(user, pwd)
-    im.select('"[Gmail]/All Mail"' if CONFIG.get("search_all_mail", True) else "INBOX", readonly=True)
+    folder = "INBOX"
+    if CONFIG.get("search_all_mail", True):
+        # «Вся почта» называется по-разному в зависимости от языка — ищем по флагу \\All
+        typ, boxes = im.list()
+        for b in boxes or []:
+            line = b.decode(errors="replace")
+            if "\\All" in line:
+                folder = line.rsplit(' "/" ', 1)[-1]
+                break
+    typ, _ = im.select(folder, readonly=True)
+    if typ != "OK":
+        im.select("INBOX", readonly=True)
     since = (dt.date.today() - dt.timedelta(days=days)).strftime("%d-%b-%Y")
     criteria = ["SINCE", since]
     if sender:
