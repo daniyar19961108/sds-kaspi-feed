@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<kaspi_catalog date="2026-12-09T18:56:03" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
+<kaspi_catalog date="2026-12-09T19:05:55" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
   <company>WSP</company>
   <merchantid>30037772</merchantid>
   <offers>
@@ -7,7 +7,7 @@
       <model>Terminator</model>
       <brand>AndaSeat</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="3"/>
+        <availability available="yes" storeId="PP11" stockCount="3"/>
       </availabilities>
       <price>154230</price>
     </offer>
@@ -15,7 +15,7 @@
       <model>Wind seeker</model>
       <brand>AndaSeat</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="5"/>
+        <availability available="yes" storeId="PP11" stockCount="5"/>
       </availabilities>
       <price>109610</price>
     </offer>
@@ -23,7 +23,7 @@
       <model>Gaming mesh chair X-Air</model>
       <brand>AndaSeat</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="24"/>
+        <availability available="yes" storeId="PP11" stockCount="24"/>
       </availabilities>
       <price>104275</price>
     </offer>
@@ -31,7 +31,7 @@
       <model>Gaming mesh chair X-Air Pro</model>
       <brand>AndaSeat</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="30"/>
+        <availability available="yes" storeId="PP11" stockCount="30"/>
       </availabilities>
       <price>125615</price>
     </offer>
@@ -39,7 +39,7 @@
       <model>Gaming mesh chair X-Air</model>
       <brand>AndaSeat</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="28"/>
+        <availability available="yes" storeId="PP11" stockCount="28"/>
       </availabilities>
       <price>116885</price>
     </offer>
@@ -47,7 +47,7 @@
       <model>Gaming mesh chair X-Air Pro</model>
       <brand>AndaSeat</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="27"/>
+        <availability available="yes" storeId="PP11" stockCount="27"/>
       </availabilities>
       <price>133860</price>
     </offer>
@@ -55,7 +55,7 @@
       <model>Fnatic Edition</model>
       <brand>AndaSeat</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="4"/>
+        <availability available="yes" storeId="PP11" stockCount="4"/>
       </availabilities>
       <price>175910</price>
     </offer>
@@ -63,7 +63,7 @@
       <model>T-Pro 2</model>
       <brand>AndaSeat</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="6"/>
+        <availability available="yes" storeId="PP11" stockCount="6"/>
       </availabilities>
       <price>146020</price>
     </offer>
@@ -71,7 +71,7 @@
       <model>Kaiser Series 3 Premium Gaming Chair</model>
       <brand>AndaSeat</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="7"/>
+        <availability available="yes" storeId="PP11" stockCount="7"/>
       </availabilities>
       <price>205155</price>
     </offer>
@@ -79,7 +79,7 @@
       <model>Kaiser 4 XL</model>
       <brand>AndaSeat</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="7"/>
+        <availability available="yes" storeId="PP11" stockCount="7"/>
       </availabilities>
       <price>204185</price>
     </offer>
@@ -87,7 +87,7 @@
       <model>Kaiser 4 XL</model>
       <brand>AndaSeat</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="2"/>
+        <availability available="yes" storeId="PP11" stockCount="2"/>
       </availabilities>
       <price>204185</price>
     </offer>
@@ -95,7 +95,7 @@
       <model>Kaiser 4 XL</model>
       <brand>AndaSeat</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="1"/>
+        <availability available="yes" storeId="PP11" stockCount="1"/>
       </availabilities>
       <price>204185</price>
     </offer>
@@ -103,7 +103,7 @@
       <model>Kaiser 4 XL</model>
       <brand>AndaSeat</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="2"/>
+        <availability available="yes" storeId="PP11" stockCount="2"/>
       </availabilities>
       <price>204185</price>
     </offer>
@@ -111,7 +111,7 @@
       <model>Kaiser 4 XL</model>
       <brand>AndaSeat</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="10"/>
+        <availability available="yes" storeId="PP11" stockCount="10"/>
       </availabilities>
       <price>204185</price>
     </offer>
@@ -119,7 +119,7 @@
       <model>Kaiser Frontier XL</model>
       <brand>AndaSeat</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="1"/>
+        <availability available="yes" storeId="PP11" stockCount="1"/>
       </availabilities>
       <price>132890</price>
     </offer>
@@ -127,7 +127,7 @@
       <model>Dracula</model>
       <brand>AndaSeat</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="1"/>
+        <availability available="yes" storeId="PP11" stockCount="1"/>
       </availabilities>
       <price>276450</price>
     </offer>
@@ -135,7 +135,7 @@
       <model>Luna series</model>
       <brand>AndaSeat</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="6"/>
+        <availability available="yes" storeId="PP11" stockCount="6"/>
       </availabilities>
       <price>81480</price>
     </offer>
@@ -143,7 +143,7 @@
       <model>Luna series</model>
       <brand>AndaSeat</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="99"/>
+        <availability available="yes" storeId="PP11" stockCount="99"/>
       </availabilities>
       <price>86330</price>
     </offer>
@@ -151,7 +151,7 @@
       <model>Luna series</model>
       <brand>AndaSeat</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="107"/>
+        <availability available="yes" storeId="PP11" stockCount="107"/>
       </availabilities>
       <price>86330</price>
     </offer>
@@ -159,7 +159,7 @@
       <model>Luna series</model>
       <brand>AndaSeat</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="18"/>
+        <availability available="yes" storeId="PP11" stockCount="18"/>
       </availabilities>
       <price>81480</price>
     </offer>
@@ -167,7 +167,7 @@
       <model>Navi Edition</model>
       <brand>AndaSeat</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="3"/>
+        <availability available="yes" storeId="PP11" stockCount="3"/>
       </availabilities>
       <price>143560</price>
     </offer>
@@ -175,7 +175,7 @@
       <model>Jungle 2</model>
       <brand>AndaSeat</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="19"/>
+        <availability available="yes" storeId="PP11" stockCount="19"/>
       </availabilities>
       <price>103305</price>
     </offer>
@@ -183,7 +183,7 @@
       <model>SOUNDFORM PLAY TRUE WIRELESS EARBUDS, WHITE</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="10"/>
+        <availability available="yes" storeId="PP11" stockCount="10"/>
       </availabilities>
       <price>15800</price>
     </offer>
@@ -191,7 +191,7 @@
       <model>20,000 MAH 30W POWER DELIVERY POWER BANK</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="69"/>
+        <availability available="yes" storeId="PP11" stockCount="69"/>
       </availabilities>
       <price>23400</price>
     </offer>
@@ -199,7 +199,7 @@
       <model>10K PD POWER BANK WITH INTEGRATED CABLES,BLACK</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="57"/>
+        <availability available="yes" storeId="PP11" stockCount="57"/>
       </availabilities>
       <price>21200</price>
     </offer>
@@ -207,7 +207,7 @@
       <model>10K PD POWER BANK WITH INTEGRATED CABLES,BLUE</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="78"/>
+        <availability available="yes" storeId="PP11" stockCount="78"/>
       </availabilities>
       <price>21550</price>
     </offer>
@@ -215,7 +215,7 @@
       <model>10K Power Bank with USB-C 15W, Dual USB-A, 15cm USB-A to C Cable</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="43"/>
+        <availability available="yes" storeId="PP11" stockCount="43"/>
       </availabilities>
       <price>8700</price>
     </offer>
@@ -223,7 +223,7 @@
       <model>10K Power Bank with USB-C 15W, Dual USB-A, 15cm USB-A to C Cable</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="54"/>
+        <availability available="yes" storeId="PP11" stockCount="54"/>
       </availabilities>
       <price>8700</price>
     </offer>
@@ -231,7 +231,7 @@
       <model>20K Power Bank, USB-A &amp; C 15w, Black</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="126"/>
+        <availability available="yes" storeId="PP11" stockCount="126"/>
       </availabilities>
       <price>13050</price>
     </offer>
@@ -239,7 +239,7 @@
       <model>20K Power Bank, USB-A &amp; C 15w, Blue</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="124"/>
+        <availability available="yes" storeId="PP11" stockCount="124"/>
       </availabilities>
       <price>13050</price>
     </offer>
@@ -247,7 +247,7 @@
       <model>20K POWER BANK, USB-A &amp; C 15W, ROSE GOLD</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="75"/>
+        <availability available="yes" storeId="PP11" stockCount="75"/>
       </availabilities>
       <price>13800</price>
     </offer>
@@ -255,7 +255,7 @@
       <model>Magnetic Wireless Power Bank (10,000 mAh) + 18W PD + 15W USB-A B</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="123"/>
+        <availability available="yes" storeId="PP11" stockCount="123"/>
       </availabilities>
       <price>18950</price>
     </offer>
@@ -263,7 +263,7 @@
       <model>5K MAGNETIC WIRELESS POWER BANK + KICK STAND, BLACK</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="2"/>
+        <availability available="yes" storeId="PP11" stockCount="2"/>
       </availabilities>
       <price>16000</price>
     </offer>
@@ -271,7 +271,7 @@
       <model>5K MAGNETIC WIRELESS POWER BANK + KICK STAND, WHITE</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="44"/>
+        <availability available="yes" storeId="PP11" stockCount="44"/>
       </availabilities>
       <price>16000</price>
     </offer>
@@ -279,7 +279,7 @@
       <model>BOOST CHARGE™ Lightning to USB-A Cable, 1M, Black</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="47"/>
+        <availability available="yes" storeId="PP11" stockCount="47"/>
       </availabilities>
       <price>1813</price>
     </offer>
@@ -287,7 +287,7 @@
       <model>BOOST CHARGE™ Lightning to USB-A Cable, 1M, White</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="1"/>
+        <availability available="yes" storeId="PP11" stockCount="1"/>
       </availabilities>
       <price>1813</price>
     </offer>
@@ -295,7 +295,7 @@
       <model>BOOST CHARGE™ Lightning to USB-A Cable, 2M, Black</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="42"/>
+        <availability available="yes" storeId="PP11" stockCount="42"/>
       </availabilities>
       <price>1963</price>
     </offer>
@@ -303,7 +303,7 @@
       <model>BOOST CHARGE™ Lightning to USB-A Cable, 2M, White</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="40"/>
+        <availability available="yes" storeId="PP11" stockCount="40"/>
       </availabilities>
       <price>1963</price>
     </offer>
@@ -311,7 +311,7 @@
       <model>BOOST CHARGE™ Lightning to USB-A Cable_Braided, 1M, Black</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="42"/>
+        <availability available="yes" storeId="PP11" stockCount="42"/>
       </availabilities>
       <price>1863</price>
     </offer>
@@ -319,7 +319,7 @@
       <model>BOOST CHARGE™ Lightning to USB-A Cable_Braided, 1M, White</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="42"/>
+        <availability available="yes" storeId="PP11" stockCount="42"/>
       </availabilities>
       <price>1863</price>
     </offer>
@@ -327,7 +327,7 @@
       <model>BOOST CHARGE™ Lightning to USB-A Cable_Braided, 2M, Black</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="42"/>
+        <availability available="yes" storeId="PP11" stockCount="42"/>
       </availabilities>
       <price>2063</price>
     </offer>
@@ -335,7 +335,7 @@
       <model>BOOST CHARGE™ Lightning to USB-A Cable_Braided, 2M, White</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="28"/>
+        <availability available="yes" storeId="PP11" stockCount="28"/>
       </availabilities>
       <price>2063</price>
     </offer>
@@ -343,7 +343,7 @@
       <model>BOOST CHARGE™ Lightning to USB-C Cable_Braided, 2M, Black</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="50"/>
+        <availability available="yes" storeId="PP11" stockCount="50"/>
       </availabilities>
       <price>2063</price>
     </offer>
@@ -351,7 +351,7 @@
       <model>BOOST CHARGE™ USB-A to LTG_Braided Silicon, 3M, White</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="46"/>
+        <availability available="yes" storeId="PP11" stockCount="46"/>
       </availabilities>
       <price>3038</price>
     </offer>
@@ -359,7 +359,7 @@
       <model>BOOST CHARGE™ USB-A to USB-C Cable, 2M, Black</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="2"/>
+        <availability available="yes" storeId="PP11" stockCount="2"/>
       </availabilities>
       <price>1625</price>
     </offer>
@@ -367,7 +367,7 @@
       <model>BOOST CHARGE™ USB-A to USB-C Cable, 2M, White</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="102"/>
+        <availability available="yes" storeId="PP11" stockCount="102"/>
       </availabilities>
       <price>1625</price>
     </offer>
@@ -375,7 +375,7 @@
       <model>BOOST CHARGE™ USB-A to USB-C Cable_Braided, 1M, Black</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="110"/>
+        <availability available="yes" storeId="PP11" stockCount="110"/>
       </availabilities>
       <price>1350</price>
     </offer>
@@ -383,7 +383,7 @@
       <model>BOOST CHARGE™ USB-A to USB-C Cable_Braided, 1M, White</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="107"/>
+        <availability available="yes" storeId="PP11" stockCount="107"/>
       </availabilities>
       <price>1350</price>
     </offer>
@@ -391,7 +391,7 @@
       <model>BOOST CHARGE™ USB-A to USB-C Cable_Braided, 2M, Black</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="97"/>
+        <availability available="yes" storeId="PP11" stockCount="97"/>
       </availabilities>
       <price>1725</price>
     </offer>
@@ -399,7 +399,7 @@
       <model>BOOST CHARGE™ USB-A to USB-C Cable_Braided, 2M, White</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="80"/>
+        <availability available="yes" storeId="PP11" stockCount="80"/>
       </availabilities>
       <price>1725</price>
     </offer>
@@ -407,7 +407,7 @@
       <model>BOOST CHARGE™ USB-C® to USB-C Cable, 1M, Black</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="81"/>
+        <availability available="yes" storeId="PP11" stockCount="81"/>
       </availabilities>
       <price>1700</price>
     </offer>
@@ -415,7 +415,7 @@
       <model>BOOST CHARGE™ Micro-USB to USB-A Cable, 1M, Black</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="132"/>
+        <availability available="yes" storeId="PP11" stockCount="132"/>
       </availabilities>
       <price>1200</price>
     </offer>
@@ -423,7 +423,7 @@
       <model>20W PD Car Charger</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="67"/>
+        <availability available="yes" storeId="PP11" stockCount="67"/>
       </availabilities>
       <price>5400</price>
     </offer>
@@ -431,7 +431,7 @@
       <model>30W USB PD CAR CHARGER WITH PPS, BLK</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="56"/>
+        <availability available="yes" storeId="PP11" stockCount="56"/>
       </availabilities>
       <price>5050</price>
     </offer>
@@ -439,7 +439,7 @@
       <model>Dual USB-A Car Charger, 12W X2, BLK</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="116"/>
+        <availability available="yes" storeId="PP11" stockCount="116"/>
       </availabilities>
       <price>4500</price>
     </offer>
@@ -447,7 +447,7 @@
       <model>37W - 25W USB-C PD PPS + 12W USB-A Dual Car Charger</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="55"/>
+        <availability available="yes" storeId="PP11" stockCount="55"/>
       </availabilities>
       <price>7400</price>
     </offer>
@@ -455,7 +455,7 @@
       <model>Dual USB-A Car Charger w/ 1M PVC A-LTG, 24W, BLK</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="67"/>
+        <availability available="yes" storeId="PP11" stockCount="67"/>
       </availabilities>
       <price>8800</price>
     </offer>
@@ -463,7 +463,7 @@
       <model>Dual USB-A Car Charger w/ 1M PVC A-C, 24W, BLK</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="72"/>
+        <availability available="yes" storeId="PP11" stockCount="72"/>
       </availabilities>
       <price>5250</price>
     </offer>
@@ -471,7 +471,7 @@
       <model>MIXIT UP Micro-USB to USB ChargeSync Cable - 2M BLACK</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="81"/>
+        <availability available="yes" storeId="PP11" stockCount="81"/>
       </availabilities>
       <price>1200</price>
     </offer>
@@ -479,7 +479,7 @@
       <model>MIXIT UP Micro-USB to USB ChargeSync Cable - 2M WHITE</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="115"/>
+        <availability available="yes" storeId="PP11" stockCount="115"/>
       </availabilities>
       <price>1200</price>
     </offer>
@@ -487,7 +487,7 @@
       <model>ScreenForce UltraGlass Anti-Microbial Screen Protection for iPhone 12/12 Pro</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="12"/>
+        <availability available="yes" storeId="PP11" stockCount="12"/>
       </availabilities>
       <price>6950</price>
     </offer>
@@ -495,7 +495,7 @@
       <model>ScreenForce UltraGlass Anti-Microbial Screen Protection for iPhone 13 Mini</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="11"/>
+        <availability available="yes" storeId="PP11" stockCount="11"/>
       </availabilities>
       <price>6900</price>
     </offer>
@@ -503,7 +503,7 @@
       <model>ScreenForce Pro UltraGlass Anti-Microbial Screen Protection for iPhone 14/13/13 Pro</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="11"/>
+        <availability available="yes" storeId="PP11" stockCount="11"/>
       </availabilities>
       <price>6900</price>
     </offer>
@@ -511,7 +511,7 @@
       <model>ScreenForce Pro UltraGlass Anti-Microbial Screen Protection for iPhone 14 Plus/13 Pro Max</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="9"/>
+        <availability available="yes" storeId="PP11" stockCount="9"/>
       </availabilities>
       <price>6950</price>
     </offer>
@@ -519,7 +519,7 @@
       <model>ScreenForce TemperedGlass Privacy Anti-Microbial Screen Protection for iPhone 14/13/13 Pro</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="12"/>
+        <availability available="yes" storeId="PP11" stockCount="12"/>
       </availabilities>
       <price>6500</price>
     </offer>
@@ -527,7 +527,7 @@
       <model>ScreenForce TemperedGlass Privacy Anti-Microbial Screen Protection for iPhone 14 Plus/13 Pro Max</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="12"/>
+        <availability available="yes" storeId="PP11" stockCount="12"/>
       </availabilities>
       <price>6500</price>
     </offer>
@@ -535,7 +535,7 @@
       <model>ScreenForce TemperedGlass Privacy Anti-Microbial Screen Protection for iPhone 14 Pro</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="11"/>
+        <availability available="yes" storeId="PP11" stockCount="11"/>
       </availabilities>
       <price>6500</price>
     </offer>
@@ -543,7 +543,7 @@
       <model>ScreenForce TemperedGlass Privacy Anti-Microbial Screen Protection for iPhone 14 Pro Max</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="12"/>
+        <availability available="yes" storeId="PP11" stockCount="12"/>
       </availabilities>
       <price>6500</price>
     </offer>
@@ -551,7 +551,7 @@
       <model>ScreenForce Pro UltraGlass2 AM Screen Protection for iPhone 15/14 Pro</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="11"/>
+        <availability available="yes" storeId="PP11" stockCount="11"/>
       </availabilities>
       <price>6250</price>
     </offer>
@@ -559,7 +559,7 @@
       <model>ScreenForce Pro UltraGlass2 AM Screen Protection for iPhone 15 Plus/14 Pro Max</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="11"/>
+        <availability available="yes" storeId="PP11" stockCount="11"/>
       </availabilities>
       <price>6250</price>
     </offer>
@@ -567,7 +567,7 @@
       <model>ScreenForce Pro UltraGlass2 AM Screen Protection for iPhone 15 Pro</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="8"/>
+        <availability available="yes" storeId="PP11" stockCount="8"/>
       </availabilities>
       <price>6250</price>
     </offer>
@@ -575,7 +575,7 @@
       <model>ScreenForce Pro UltraGlass2 AM Screen Protection for iPhone 15 Pro Max</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="7"/>
+        <availability available="yes" storeId="PP11" stockCount="7"/>
       </availabilities>
       <price>6250</price>
     </offer>
@@ -583,7 +583,7 @@
       <model>ScreenForce Pro TemperedGlass AM Screen Protection for iPhone 15/14 Pro</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="6"/>
+        <availability available="yes" storeId="PP11" stockCount="6"/>
       </availabilities>
       <price>4350</price>
     </offer>
@@ -591,7 +591,7 @@
       <model>ScreenForce Pro TemperedGlass AM Screen Protection for iPhone 15 Pro</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="9"/>
+        <availability available="yes" storeId="PP11" stockCount="9"/>
       </availabilities>
       <price>4350</price>
     </offer>
@@ -599,7 +599,7 @@
       <model>ScreenForce Pro TemperedGlass AM Screen Protection for iPhone 15 Pro Max</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="8"/>
+        <availability available="yes" storeId="PP11" stockCount="8"/>
       </availabilities>
       <price>4350</price>
     </offer>
@@ -607,7 +607,7 @@
       <model>ScreenForce Pro TemperedGlass Privacy AM Screen Protection for iPhone 15/14 Pro</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="10"/>
+        <availability available="yes" storeId="PP11" stockCount="10"/>
       </availabilities>
       <price>6250</price>
     </offer>
@@ -615,7 +615,7 @@
       <model>ScreenForce Pro TemperedGlass Privacy AM Screen Protection for iPhone 15 Plus/14 Pro Max</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="12"/>
+        <availability available="yes" storeId="PP11" stockCount="12"/>
       </availabilities>
       <price>6250</price>
     </offer>
@@ -623,7 +623,7 @@
       <model>ScreenForce Pro TemperedGlass Privacy AM Screen Protection for iPhone 15 Pro</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="12"/>
+        <availability available="yes" storeId="PP11" stockCount="12"/>
       </availabilities>
       <price>6250</price>
     </offer>
@@ -631,7 +631,7 @@
       <model>ScreenForce Pro TemperedGlass Privacy AM Screen Protection for iPhone 15 Pro Max</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="12"/>
+        <availability available="yes" storeId="PP11" stockCount="12"/>
       </availabilities>
       <price>6250</price>
     </offer>
@@ -639,7 +639,7 @@
       <model>Single USB-A Wall Charger, 12W w/ 1M PVC A-LTG, WHT</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="56"/>
+        <availability available="yes" storeId="PP11" stockCount="56"/>
       </availabilities>
       <price>4000</price>
     </offer>
@@ -647,7 +647,7 @@
       <model>20W PD Home Charger</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="63"/>
+        <availability available="yes" storeId="PP11" stockCount="63"/>
       </availabilities>
       <price>4750</price>
     </offer>
@@ -655,7 +655,7 @@
       <model>25W PD PPS Wall Charger - Universal for Samsung and Apple (Bundl</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="2"/>
+        <availability available="yes" storeId="PP11" stockCount="2"/>
       </availabilities>
       <price>7400</price>
     </offer>
@@ -663,7 +663,7 @@
       <model>25W PD PPS Wall Charger - Universal for Samsung and Apple (Stand</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="29"/>
+        <availability available="yes" storeId="PP11" stockCount="29"/>
       </availabilities>
       <price>5200</price>
     </offer>
@@ -671,7 +671,7 @@
       <model>30w USB-C PD PPS Wall Charger, White</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="25"/>
+        <availability available="yes" storeId="PP11" stockCount="25"/>
       </availabilities>
       <price>6500</price>
     </offer>
@@ -679,7 +679,7 @@
       <model>DUAL 30W USB-C WALL CHARGER, PD 60W, WHT</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="2"/>
+        <availability available="yes" storeId="PP11" stockCount="2"/>
       </availabilities>
       <price>8600</price>
     </offer>
@@ -687,7 +687,7 @@
       <model>108W 4-Ports USB GaN Desktop Charger (Dual C and Dual A) and 2M Cord</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="51"/>
+        <availability available="yes" storeId="PP11" stockCount="51"/>
       </availabilities>
       <price>25600</price>
     </offer>
@@ -695,7 +695,7 @@
       <model>108W 4-Ports USB GaN Desktop Charger (Dual C and Dual A) and 2M Cord</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="50"/>
+        <availability available="yes" storeId="PP11" stockCount="50"/>
       </availabilities>
       <price>25600</price>
     </offer>
@@ -703,7 +703,7 @@
       <model>45W PD PPS Dual USB-C GaN Charger Black - Universal</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="58"/>
+        <availability available="yes" storeId="PP11" stockCount="58"/>
       </availabilities>
       <price>12150</price>
     </offer>
@@ -711,7 +711,7 @@
       <model>45W PD PPS Dual USB-C GaN Charger - Universal</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="57"/>
+        <availability available="yes" storeId="PP11" stockCount="57"/>
       </availabilities>
       <price>12150</price>
     </offer>
@@ -719,7 +719,7 @@
       <model>65W PD PPS Dual USB-C GaN Charger Black - Universal</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="55"/>
+        <availability available="yes" storeId="PP11" stockCount="55"/>
       </availabilities>
       <price>13750</price>
     </offer>
@@ -727,7 +727,7 @@
       <model>65W PD PPS Dual USB-C GaN Charger - Universal</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="53"/>
+        <availability available="yes" storeId="PP11" stockCount="53"/>
       </availabilities>
       <price>13750</price>
     </offer>
@@ -735,7 +735,7 @@
       <model>140w 4-ports USB GaN Wall Charger with UK, EU, US plug tips, White</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="8"/>
+        <availability available="yes" storeId="PP11" stockCount="8"/>
       </availabilities>
       <price>40900</price>
     </offer>
@@ -743,7 +743,7 @@
       <model>10W Wireless Charging Pad with Micro USB Cable / No PSU</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="14"/>
+        <availability available="yes" storeId="PP11" stockCount="14"/>
       </availabilities>
       <price>7150</price>
     </offer>
@@ -751,7 +751,7 @@
       <model>10W Wireless Charging Pad with Micro USB Cable / No PSU (White)</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="25"/>
+        <availability available="yes" storeId="PP11" stockCount="25"/>
       </availabilities>
       <price>7150</price>
     </offer>
@@ -759,7 +759,7 @@
       <model>10W Wireless Charging Pad with PSU &amp; Micro USB Cable</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="26"/>
+        <availability available="yes" storeId="PP11" stockCount="26"/>
       </availabilities>
       <price>10200</price>
     </offer>
@@ -767,7 +767,7 @@
       <model>10W Wireless Charging Pad with PSU &amp; Micro USB Cable</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="26"/>
+        <availability available="yes" storeId="PP11" stockCount="26"/>
       </availabilities>
       <price>10200</price>
     </offer>
@@ -775,7 +775,7 @@
       <model>BOOST↑CHARGE™ Wireless Charging Pad 15W (No PSU) BLACK</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="19"/>
+        <availability available="yes" storeId="PP11" stockCount="19"/>
       </availabilities>
       <price>7900</price>
     </offer>
@@ -783,7 +783,7 @@
       <model>BOOST↑CHARGE™ Wireless Charging Pad 15W (No PSU) WHITE</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="26"/>
+        <availability available="yes" storeId="PP11" stockCount="26"/>
       </availabilities>
       <price>7900</price>
     </offer>
@@ -791,7 +791,7 @@
       <model>15W Wireless Charging Pad with EU PSU &amp; USB-C Cable - Black</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="2"/>
+        <availability available="yes" storeId="PP11" stockCount="2"/>
       </availabilities>
       <price>12050</price>
     </offer>
@@ -799,7 +799,7 @@
       <model>15W Wireless Charging Pad with EU PSU &amp; USB-C Cable - White</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="43"/>
+        <availability available="yes" storeId="PP11" stockCount="43"/>
       </availabilities>
       <price>12050</price>
     </offer>
@@ -807,7 +807,7 @@
       <model>10W Wireless Charging Stand with PSU &amp; Micro USB Cable</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="1"/>
+        <availability available="yes" storeId="PP11" stockCount="1"/>
       </availabilities>
       <price>11700</price>
     </offer>
@@ -815,7 +815,7 @@
       <model>BOOST↑CHARGE™ Wireless Charging Stand 15W (EU Power Supply Included), Black</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="19"/>
+        <availability available="yes" storeId="PP11" stockCount="19"/>
       </availabilities>
       <price>13000</price>
     </offer>
@@ -823,7 +823,7 @@
       <model>Magnetic Wireless Car Vent Mount + Car Charger, CLA</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="85"/>
+        <availability available="yes" storeId="PP11" stockCount="85"/>
       </availabilities>
       <price>12350</price>
     </offer>
@@ -831,7 +831,7 @@
       <model>Magnetic Wireless Car Vent Mount + Car Charger, No CLA</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="25"/>
+        <availability available="yes" storeId="PP11" stockCount="25"/>
       </availabilities>
       <price>10950</price>
     </offer>
@@ -839,7 +839,7 @@
       <model>BOOST↑CHARGE™ Wireless Charging Dual Pads 15W, (EU Power Supply</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="9"/>
+        <availability available="yes" storeId="PP11" stockCount="9"/>
       </availabilities>
       <price>22650</price>
     </offer>
@@ -847,7 +847,7 @@
       <model>Dell Pro Wireless Keyboard and Mouse - KM5221W - Kazakh (QWERTY)</model>
       <brand>Dell</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="3"/>
+        <availability available="yes" storeId="PP11" stockCount="3"/>
       </availabilities>
       <price>16275</price>
     </offer>
@@ -855,7 +855,7 @@
       <model>Dell Wireless Keyboard and Mouse-KM3322W - Kazakh (QWERTY)</model>
       <brand>Dell</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="2"/>
+        <availability available="yes" storeId="PP11" stockCount="2"/>
       </availabilities>
       <price>10695</price>
     </offer>
@@ -863,7 +863,7 @@
       <model>ALIENWARE 500HZ GAMING MONITOR</model>
       <brand>Dell</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="103"/>
+        <availability available="yes" storeId="PP11" stockCount="103"/>
       </availabilities>
       <price>312945</price>
     </offer>
@@ -871,7 +871,7 @@
       <model>Монитор 25" DELL Alienware AW2525HM (210-BRYJ)</model>
       <brand>Dell</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="185"/>
+        <availability available="yes" storeId="PP11" stockCount="185"/>
       </availabilities>
       <price>134850</price>
     </offer>
@@ -879,7 +879,7 @@
       <model>ALIENWARE 27 GAMING MONITOR</model>
       <brand>Dell</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="82"/>
+        <availability available="yes" storeId="PP11" stockCount="82"/>
       </availabilities>
       <price>176700</price>
     </offer>
@@ -887,7 +887,7 @@
       <model>Alienware 27 Gaming Monitor - AW2725DM</model>
       <brand>Dell</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="60"/>
+        <availability available="yes" storeId="PP11" stockCount="60"/>
       </availabilities>
       <price>134850</price>
     </offer>
@@ -895,7 +895,7 @@
       <model>Alienware 27 4K Dual-Resolution Gaming Monitor - AW2725QF</model>
       <brand>Dell</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="2"/>
+        <availability available="yes" storeId="PP11" stockCount="2"/>
       </availabilities>
       <price>246450</price>
     </offer>
@@ -903,7 +903,7 @@
       <model>Alienware 34 240Hz QD-OLED Gaming Monitor - AW3425DW</model>
       <brand>Dell</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="6"/>
+        <availability available="yes" storeId="PP11" stockCount="6"/>
       </availabilities>
       <price>462210</price>
     </offer>
@@ -911,7 +911,7 @@
       <model>Рюкзак для ноутбука Dell Ecoloop Pro Backpack 15 - CP5723</model>
       <brand>Dell</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="1"/>
+        <availability available="yes" storeId="PP11" stockCount="1"/>
       </availabilities>
       <price>26462</price>
     </offer>
@@ -919,7 +919,7 @@
       <model>Рюкзак DELL EcoLoop Premier Backpack 14-16 (CP7625) / Black</model>
       <brand>Dell</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="4"/>
+        <availability available="yes" storeId="PP11" stockCount="4"/>
       </availabilities>
       <price>46500</price>
     </offer>
@@ -927,7 +927,7 @@
       <model>Рюкзак DELL Pro EcoLoop Premium Slim Backpack 14-16 (CP7625S) / Black</model>
       <brand>Dell</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="19"/>
+        <availability available="yes" storeId="PP11" stockCount="19"/>
       </availabilities>
       <price>36735</price>
     </offer>
@@ -935,7 +935,7 @@
       <model>Докстанция Dell 6-in-1 USB-C Multiport Adapter- DA305</model>
       <brand>Dell</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="3"/>
+        <availability available="yes" storeId="PP11" stockCount="3"/>
       </availabilities>
       <price>34720</price>
     </offer>
@@ -943,7 +943,7 @@
       <model>Комплект клавиатуры и компьютерной мыши DELL KM526 (Russian) / Light Ash</model>
       <brand>Dell</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="6"/>
+        <availability available="yes" storeId="PP11" stockCount="6"/>
       </availabilities>
       <price>20925</price>
     </offer>
@@ -951,7 +951,7 @@
       <model>Компьютерная мышь Dell Mobile Pro Wireless Mouse - MS5120W - Titan Gray</model>
       <brand>Dell</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="1"/>
+        <availability available="yes" storeId="PP11" stockCount="1"/>
       </availabilities>
       <price>16946</price>
     </offer>
@@ -959,7 +959,7 @@
       <model>Монитор 24" DELL PRO plus P2426H (210-BVKM)</model>
       <brand>Dell</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="49"/>
+        <availability available="yes" storeId="PP11" stockCount="49"/>
       </availabilities>
       <price>95325</price>
     </offer>
@@ -967,7 +967,7 @@
       <model>Dell Pro 27 Plus USB-C Hub Monitor - P2725HE</model>
       <brand>Dell</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="1"/>
+        <availability available="yes" storeId="PP11" stockCount="1"/>
       </availabilities>
       <price>132990</price>
     </offer>
@@ -975,7 +975,7 @@
       <model>Монитор 27" DELL PRO plus P2726H (210-BVKP)</model>
       <brand>Dell</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="47"/>
+        <availability available="yes" storeId="PP11" stockCount="47"/>
       </availabilities>
       <price>111600</price>
     </offer>
@@ -983,7 +983,7 @@
       <model>Стилус (Активное перо) Dell Premier Rechargeable Active Pen- PN7522W</model>
       <brand>Dell</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="2"/>
+        <availability available="yes" storeId="PP11" stockCount="2"/>
       </availabilities>
       <price>61359</price>
     </offer>
@@ -991,7 +991,7 @@
       <model>Комплект клавиатуры и компьютерной мыши DELL Pro 5 KM526 (Russian) / Black</model>
       <brand>Dell</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="17"/>
+        <availability available="yes" storeId="PP11" stockCount="17"/>
       </availabilities>
       <price>20925</price>
     </offer>
@@ -999,7 +999,7 @@
       <model>Dell 24 Monitor - S2425H - 60.45 cm (23.8”)</model>
       <brand>Dell</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="13"/>
+        <availability available="yes" storeId="PP11" stockCount="13"/>
       </availabilities>
       <price>46500</price>
     </offer>
@@ -1007,7 +1007,7 @@
       <model>Dell 27 Plus Monitor - S2725H</model>
       <brand>Dell</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="43"/>
+        <availability available="yes" storeId="PP11" stockCount="43"/>
       </availabilities>
       <price>79050</price>
     </offer>
@@ -1015,7 +1015,7 @@
       <model>Dell 24 Monitor - SE2425HM</model>
       <brand>Dell</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="47"/>
+        <availability available="yes" storeId="PP11" stockCount="47"/>
       </availabilities>
       <price>59520</price>
     </offer>
@@ -1023,7 +1023,7 @@
       <model>Dell 27 Monitor - SE2725HM</model>
       <brand>Dell</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="4"/>
+        <availability available="yes" storeId="PP11" stockCount="4"/>
       </availabilities>
       <price>77190</price>
     </offer>
@@ -1031,7 +1031,7 @@
       <model>Монитор Dell UltraSharp 24 Monitor - U2422H - 60.47cm (23.8'')</model>
       <brand>Dell</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="1"/>
+        <availability available="yes" storeId="PP11" stockCount="1"/>
       </availabilities>
       <price>181126</price>
     </offer>
@@ -1039,7 +1039,7 @@
       <model>Монитор 27" DELL UltraSharp U2724D (210-BKVB)</model>
       <brand>Dell</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="20"/>
+        <availability available="yes" storeId="PP11" stockCount="20"/>
       </availabilities>
       <price>201345</price>
     </offer>
@@ -1047,7 +1047,7 @@
       <model>Dell UltraSharp 27 Thunderbolt Hub Monitor - U2724DE, 68.4cm (27")</model>
       <brand>Dell</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="1"/>
+        <availability available="yes" storeId="PP11" stockCount="1"/>
       </availabilities>
       <price>232500</price>
     </offer>
@@ -1055,7 +1055,7 @@
       <model>Монитор 34" DELL UltraSharp U3425WE (210-BMDW)</model>
       <brand>Dell</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="3"/>
+        <availability available="yes" storeId="PP11" stockCount="3"/>
       </availabilities>
       <price>464535</price>
     </offer>
@@ -1063,7 +1063,7 @@
       <model>Монитор 38" DELL UltraSharp U3824DW (210-BHXB)</model>
       <brand>Dell</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="5"/>
+        <availability available="yes" storeId="PP11" stockCount="5"/>
       </availabilities>
       <price>651000</price>
     </offer>
@@ -1071,7 +1071,7 @@
       <model>Докстанция Dell Performance Dock WD19DCS, 240W</model>
       <brand>Dell</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="5"/>
+        <availability available="yes" storeId="PP11" stockCount="5"/>
       </availabilities>
       <price>104436</price>
     </offer>
@@ -1079,7 +1079,7 @@
       <model>Наушники DELL Pro Premium Wireless WL7024 / Black</model>
       <brand>Dell</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="5"/>
+        <availability available="yes" storeId="PP11" stockCount="5"/>
       </availabilities>
       <price>139035</price>
     </offer>
@@ -1087,7 +1087,7 @@
       <model>Наушники Havit беспроводные H670BT / Silver</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="37"/>
+        <availability available="yes" storeId="PP11" stockCount="37"/>
       </availabilities>
       <price>19964</price>
     </offer>
@@ -1095,7 +1095,7 @@
       <model>Наушники Havit беспроводные H635BT / Grey</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="59"/>
+        <availability available="yes" storeId="PP11" stockCount="59"/>
       </availabilities>
       <price>10718</price>
     </offer>
@@ -1103,7 +1103,7 @@
       <model>Наушники Havit беспроводные H670BT / Green</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="48"/>
+        <availability available="yes" storeId="PP11" stockCount="48"/>
       </availabilities>
       <price>19964</price>
     </offer>
@@ -1111,7 +1111,7 @@
       <model>Наушники Havit беспроводные H633BT / Black</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="151"/>
+        <availability available="yes" storeId="PP11" stockCount="151"/>
       </availabilities>
       <price>4554</price>
     </offer>
@@ -1119,7 +1119,7 @@
       <model>Наушники Havit беспроводные H630BT / Butter</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="46"/>
+        <availability available="yes" storeId="PP11" stockCount="46"/>
       </availabilities>
       <price>5336</price>
     </offer>
@@ -1127,7 +1127,7 @@
       <model>Наушники Havit беспроводные H633BT / Blue</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="20"/>
+        <availability available="yes" storeId="PP11" stockCount="20"/>
       </availabilities>
       <price>4554</price>
     </offer>
@@ -1135,7 +1135,7 @@
       <model>Наушники Havit беспроводные H633BT / Beige</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="78"/>
+        <availability available="yes" storeId="PP11" stockCount="78"/>
       </availabilities>
       <price>4554</price>
     </offer>
@@ -1143,7 +1143,7 @@
       <model>Наушники Havit беспроводные H630BT PRO / Black</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="148"/>
+        <availability available="yes" storeId="PP11" stockCount="148"/>
       </availabilities>
       <price>9982</price>
     </offer>
@@ -1151,7 +1151,7 @@
       <model>Наушники Havit беспроводные H612BT PRO / Beige</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="31"/>
+        <availability available="yes" storeId="PP11" stockCount="31"/>
       </availabilities>
       <price>5796</price>
     </offer>
@@ -1159,7 +1159,7 @@
       <model>Наушники Havit проводные Fuxi-H5d/ Black</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="17"/>
+        <availability available="yes" storeId="PP11" stockCount="17"/>
       </availabilities>
       <price>4968</price>
     </offer>
@@ -1167,7 +1167,7 @@
       <model>Наушники Havit проводные Fuxi-H5d / White+Black</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="39"/>
+        <availability available="yes" storeId="PP11" stockCount="39"/>
       </availabilities>
       <price>4968</price>
     </offer>
@@ -1175,7 +1175,7 @@
       <model>Наушники Havit проводные H2002P Black+Ochre</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="29"/>
+        <availability available="yes" storeId="PP11" stockCount="29"/>
       </availabilities>
       <price>14582</price>
     </offer>
@@ -1183,7 +1183,7 @@
       <model>Наушники Havit проводные H2038U/ White+Black</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="29"/>
+        <availability available="yes" storeId="PP11" stockCount="29"/>
       </availabilities>
       <price>7866</price>
     </offer>
@@ -1191,7 +1191,7 @@
       <model>Наушники Havit проводные H2040d/ Black</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="80"/>
+        <availability available="yes" storeId="PP11" stockCount="80"/>
       </availabilities>
       <price>4002</price>
     </offer>
@@ -1199,7 +1199,7 @@
       <model>Наушники Havit проводные H2042d/Black</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="46"/>
+        <availability available="yes" storeId="PP11" stockCount="46"/>
       </availabilities>
       <price>4738</price>
     </offer>
@@ -1207,7 +1207,7 @@
       <model>Наушники Havit Fuxi-H3 Plus / black / 2030120040102052 Plus; Gaming series-2.4G Gaming headphone</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="13"/>
+        <availability available="yes" storeId="PP11" stockCount="13"/>
       </availabilities>
       <price>12604</price>
     </offer>
@@ -1215,7 +1215,7 @@
       <model>Наушники Havit проводные Fuxi-H7 / White+Black</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="6"/>
+        <availability available="yes" storeId="PP11" stockCount="6"/>
       </availabilities>
       <price>18446</price>
     </offer>
@@ -1223,7 +1223,7 @@
       <model>Наушники Havit проводные Fuxi-H7 / Black</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="3"/>
+        <availability available="yes" storeId="PP11" stockCount="3"/>
       </availabilities>
       <price>18446</price>
     </offer>
@@ -1231,7 +1231,7 @@
       <model>Клавиатура Havit KB903L / white / 203015004501111; Gaming series-Gaming keyboard</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="10"/>
+        <availability available="yes" storeId="PP11" stockCount="10"/>
       </availabilities>
       <price>8740</price>
     </offer>
@@ -1239,7 +1239,7 @@
       <model>Клавиатура Havit KB903L / black / 203015004501210</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="10"/>
+        <availability available="yes" storeId="PP11" stockCount="10"/>
       </availabilities>
       <price>8740</price>
     </offer>
@@ -1247,7 +1247,7 @@
       <model>Клавиатура Havit KB922L / white / 2030150045100881; Gaming series-Gaming keyboard</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="50"/>
+        <availability available="yes" storeId="PP11" stockCount="50"/>
       </availabilities>
       <price>11960</price>
     </offer>
@@ -1255,7 +1255,7 @@
       <model>Клавиатура Havit KB922L / black / 2030150045101034; Gaming series-Gaming keyboard</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="50"/>
+        <availability available="yes" storeId="PP11" stockCount="50"/>
       </availabilities>
       <price>11132</price>
     </offer>
@@ -1263,7 +1263,7 @@
       <model>Клавиатура Havit KB893L / Black+green / 203015004597101; Gaming series-Gaming keyboard</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="20"/>
+        <availability available="yes" storeId="PP11" stockCount="20"/>
       </availabilities>
       <price>11868</price>
     </offer>
@@ -1271,7 +1271,7 @@
       <model>Клавиатура Havit KB896L x VKS / Ochre+black / 203015004597104 x VKS; Gaming series-Gaming keyboard</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="22"/>
+        <availability available="yes" storeId="PP11" stockCount="22"/>
       </availabilities>
       <price>33028</price>
     </offer>
@@ -1279,7 +1279,7 @@
       <model>Клавиатура Havit KB897CM / white+blue / 203015004597129; Gaming series-Gaming keyboard</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="20"/>
+        <availability available="yes" storeId="PP11" stockCount="20"/>
       </availabilities>
       <price>6302</price>
     </offer>
@@ -1287,7 +1287,7 @@
       <model>Комплект клавиатуры и компьютерной мыши Havit KB271WB / black+grey /203015005099373; PC series-Wireless keyboard+mouse combo</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="29"/>
+        <availability available="yes" storeId="PP11" stockCount="29"/>
       </availabilities>
       <price>6808</price>
     </offer>
@@ -1295,7 +1295,7 @@
       <model>Компьютерная мышь Havit HV-MS753 / Black / 203016005500023 ; PC series-USB mouse</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="64"/>
+        <availability available="yes" storeId="PP11" stockCount="64"/>
       </availabilities>
       <price>782</price>
     </offer>
@@ -1303,7 +1303,7 @@
       <model>Компьютерная мышь Havit MS72 / Black / 203016005500047; PC series-USB mouse</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="33"/>
+        <availability available="yes" storeId="PP11" stockCount="33"/>
       </availabilities>
       <price>1242</price>
     </offer>
@@ -1311,7 +1311,7 @@
       <model>MS1037CM; Gaming series-Gaming mouse and mouse pad combo</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="30"/>
+        <availability available="yes" storeId="PP11" stockCount="30"/>
       </availabilities>
       <price>4140</price>
     </offer>
@@ -1319,7 +1319,7 @@
       <model>Компьютерная мышь Havit MS1001S V2 / Black+Gray</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="47"/>
+        <availability available="yes" storeId="PP11" stockCount="47"/>
       </availabilities>
       <price>2990</price>
     </offer>
@@ -1327,7 +1327,7 @@
       <model>Компьютерная мышь Havit MS1040 / black / 2030160056102499; Gaming series-Gaming mouse</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="49"/>
+        <availability available="yes" storeId="PP11" stockCount="49"/>
       </availabilities>
       <price>3404</price>
     </offer>
@@ -1335,7 +1335,7 @@
       <model>Компьютерная мышь Havit MS78GT / purple / 203016005700026; PC series-Wireless mouse</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="29"/>
+        <availability available="yes" storeId="PP11" stockCount="29"/>
       </availabilities>
       <price>1886</price>
     </offer>
@@ -1343,7 +1343,7 @@
       <model>Компьютерная мышь Havit MS78GT / green / 203016005700027; PC series-Wireless mouse</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="30"/>
+        <availability available="yes" storeId="PP11" stockCount="30"/>
       </availabilities>
       <price>1886</price>
     </offer>
@@ -1351,7 +1351,7 @@
       <model>Компьютерная мышь Havit MS626GT / Black+Red / 203016005700036; PC series-Wireless mouse</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="15"/>
+        <availability available="yes" storeId="PP11" stockCount="15"/>
       </availabilities>
       <price>1380</price>
     </offer>
@@ -1359,7 +1359,7 @@
       <model>Компьютерная мышь Havit MS626GT / Black+Blue /203016005700037; PC series-Wireless mouse</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="17"/>
+        <availability available="yes" storeId="PP11" stockCount="17"/>
       </availabilities>
       <price>1380</price>
     </offer>
@@ -1367,7 +1367,7 @@
       <model>Компьютерная мышь Havit MS626GT / Gray / 203016005700038; PC series-Wireless mouse</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="18"/>
+        <availability available="yes" storeId="PP11" stockCount="18"/>
       </availabilities>
       <price>1380</price>
     </offer>
@@ -1375,7 +1375,7 @@
       <model>Компьютерная мышь Havit MS626GT / Black / 203016005700041; PC series-Wireless mouse</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="19"/>
+        <availability available="yes" storeId="PP11" stockCount="19"/>
       </availabilities>
       <price>1380</price>
     </offer>
@@ -1383,7 +1383,7 @@
       <model>Компьютерная мышь Havit MS550GT / black / 203016005700052; PC series-Wireless mouse</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="26"/>
+        <availability available="yes" storeId="PP11" stockCount="26"/>
       </availabilities>
       <price>2852</price>
     </offer>
@@ -1391,7 +1391,7 @@
       <model>Компьютерная мышь Havit MS51WB / white+silver / 2030160057101292; PC series-Wireless mouse</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="50"/>
+        <availability available="yes" storeId="PP11" stockCount="50"/>
       </availabilities>
       <price>2392</price>
     </offer>
@@ -1399,7 +1399,7 @@
       <model>Компьютерная мышь Havit MS51WB / black+silver / 2030160057101311; PC series-Wireless mouse</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="50"/>
+        <availability available="yes" storeId="PP11" stockCount="50"/>
       </availabilities>
       <price>2392</price>
     </offer>
@@ -1407,7 +1407,7 @@
       <model>Компьютерная мышь Havit MS44GT / black / 2030160057103762 ; PC series-Wireless mouse</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="20"/>
+        <availability available="yes" storeId="PP11" stockCount="20"/>
       </availabilities>
       <price>1472</price>
     </offer>
@@ -1415,7 +1415,7 @@
       <model>Компьютерная мышь Havit MS54GT / black / 203016005796825; PC series-Wireless mouse</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="50"/>
+        <availability available="yes" storeId="PP11" stockCount="50"/>
       </availabilities>
       <price>1564</price>
     </offer>
@@ -1423,7 +1423,7 @@
       <model>Компьютерная мышь Havit MS54GT / green / 203016005796826; PC series-Wireless mouse</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="49"/>
+        <availability available="yes" storeId="PP11" stockCount="49"/>
       </availabilities>
       <price>1564</price>
     </offer>
@@ -1431,7 +1431,7 @@
       <model>Компьютерная мышь Havit MS54GT / blue / 203016005796827; PC series-Wireless mouse</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="48"/>
+        <availability available="yes" storeId="PP11" stockCount="48"/>
       </availabilities>
       <price>1564</price>
     </offer>
@@ -1439,7 +1439,7 @@
       <model>Компьютерная мышь Havit MS57GT / black / 203016005796829; PC series-Wireless mouse</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="50"/>
+        <availability available="yes" storeId="PP11" stockCount="50"/>
       </availabilities>
       <price>1564</price>
     </offer>
@@ -1447,7 +1447,7 @@
       <model>Компьютерная мышь Havit MS57GT / Light Blue / 203016005796830; PC series-Wireless mouse</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="49"/>
+        <availability available="yes" storeId="PP11" stockCount="49"/>
       </availabilities>
       <price>1564</price>
     </offer>
@@ -1455,7 +1455,7 @@
       <model>Компьютерная мышь Havit MS967WB / black / 2030160058101523; Gaming series-Wirelss gaming mouse</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="46"/>
+        <availability available="yes" storeId="PP11" stockCount="46"/>
       </availabilities>
       <price>7866</price>
     </offer>
@@ -1463,7 +1463,7 @@
       <model>Компьютерная мышь Havit Houyi-M2 Pro / white+black / 2030160058103720; Gaming series-Wirelss gaming mouse</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="27"/>
+        <availability available="yes" storeId="PP11" stockCount="27"/>
       </availabilities>
       <price>6900</price>
     </offer>
@@ -1471,7 +1471,7 @@
       <model>Компьютерная мышь Havit MS966WB / black / 203016005897512; Gaming series-Wirelss gaming mouse</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="26"/>
+        <availability available="yes" storeId="PP11" stockCount="26"/>
       </availabilities>
       <price>10212</price>
     </offer>
@@ -1479,7 +1479,7 @@
       <model>Компьютерная мышь Havit MS966WB / white+blue /203016005897513; Gaming series-Wirelss gaming mouse</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="25"/>
+        <availability available="yes" storeId="PP11" stockCount="25"/>
       </availabilities>
       <price>10212</price>
     </offer>
@@ -1487,7 +1487,7 @@
       <model>Подставка для ноутбука Havit F2067 / black / 203018006500010; PC series-Laptop cooling pad</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="15"/>
+        <availability available="yes" storeId="PP11" stockCount="15"/>
       </availabilities>
       <price>5198</price>
     </offer>
@@ -1495,7 +1495,7 @@
       <model>Подставка для ноутбука Havit F2075 / black / 203018006502020; PC series-Laptop cooling pad</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="18"/>
+        <availability available="yes" storeId="PP11" stockCount="18"/>
       </availabilities>
       <price>3082</price>
     </offer>
@@ -1503,7 +1503,7 @@
       <model>Подставка для ноутбука Havit F2076 / black / 203018006502205; PC series-Laptop cooling pad</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="6"/>
+        <availability available="yes" storeId="PP11" stockCount="6"/>
       </availabilities>
       <price>4462</price>
     </offer>
@@ -1511,7 +1511,7 @@
       <model>Подставка для ноутбука Havit F2069 / black / 203018006594647; PC series-Laptop cooling pad</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="13"/>
+        <availability available="yes" storeId="PP11" stockCount="13"/>
       </availabilities>
       <price>6486</price>
     </offer>
@@ -1519,7 +1519,7 @@
       <model>Микрофон Havit GK65 / white / 2030190067100017; PC series-Live microphone</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="8"/>
+        <availability available="yes" storeId="PP11" stockCount="8"/>
       </availabilities>
       <price>9062</price>
     </offer>
@@ -1527,7 +1527,7 @@
       <model>Микрофон Havit GK71 / black / 2030190067101802; PC series-Live microphone</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="10"/>
+        <availability available="yes" storeId="PP11" stockCount="10"/>
       </availabilities>
       <price>12236</price>
     </offer>
@@ -1535,7 +1535,7 @@
       <model>Микрофон Havit GK61 / Black + ochre / 203019006793578; PC series-Live microphone</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="6"/>
+        <availability available="yes" storeId="PP11" stockCount="6"/>
       </availabilities>
       <price>10258</price>
     </offer>
@@ -1543,7 +1543,7 @@
       <model>Коврик для мыши Havit HV-MP830 / Black / 203020006900004; PC series-Mousepad</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="55"/>
+        <availability available="yes" storeId="PP11" stockCount="55"/>
       </availabilities>
       <price>2070</price>
     </offer>
@@ -1551,7 +1551,7 @@
       <model>Коврик для мыши Havit MP843 / black / 203020006901658; PC series-Mousepad</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="79"/>
+        <availability available="yes" storeId="PP11" stockCount="79"/>
       </availabilities>
       <price>506</price>
     </offer>
@@ -1559,7 +1559,7 @@
       <model>Коврик для мыши Havit MP867 / black / 2030200069101191; PC series-Mousepad</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="53"/>
+        <availability available="yes" storeId="PP11" stockCount="53"/>
       </availabilities>
       <price>2852</price>
     </offer>
@@ -1567,7 +1567,7 @@
       <model>Коврик для мыши Havit MP865 / Black / 203020006999643; PC series-Mousepad</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="30"/>
+        <availability available="yes" storeId="PP11" stockCount="30"/>
       </availabilities>
       <price>1610</price>
     </offer>
@@ -1575,7 +1575,7 @@
       <model>Экзоскелет Hypershell X Go</model>
       <brand>Hypershell</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="1"/>
+        <availability available="yes" storeId="PP11" stockCount="1"/>
       </availabilities>
       <price>398750</price>
     </offer>
@@ -1583,7 +1583,7 @@
       <model>Экзоскелет Hypershell X Pro</model>
       <brand>Hypershell</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="20"/>
+        <availability available="yes" storeId="PP11" stockCount="20"/>
       </availabilities>
       <price>506250</price>
     </offer>
@@ -1591,7 +1591,7 @@
       <model>Экзоскелет Hypershell X Ultra</model>
       <brand>Hypershell</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="6"/>
+        <availability available="yes" storeId="PP11" stockCount="6"/>
       </availabilities>
       <price>1013750</price>
     </offer>
@@ -1599,7 +1599,7 @@
       <model>KODAK CHARMERA Keychain Digital Camera Blind Box</model>
       <brand>KODAK</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="1066"/>
+        <availability available="yes" storeId="PP11" stockCount="1066"/>
       </availabilities>
       <price>20000</price>
     </offer>
@@ -1607,7 +1607,7 @@
       <model>65W GaN Technology+TURBO, POWER ENGINE, Support PPS/PD3.0/QC3.0/QC2.0/SCP/AFC and other fast charging protocols EU plug</model>
       <brand>LDNIO</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="571"/>
+        <availability available="yes" storeId="PP11" stockCount="571"/>
       </availabilities>
       <price>6320</price>
     </offer>
@@ -1615,7 +1615,7 @@
       <model>POWER SOCKET (4 port ), 100-250V, 10A, 2500W, USB PORT (4 port), OUT PUT:5V/3.4A (Charger)</model>
       <brand>LDNIO</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="19"/>
+        <availability available="yes" storeId="PP11" stockCount="19"/>
       </availabilities>
       <price>4576</price>
     </offer>
@@ -1623,7 +1623,7 @@
       <model>Компьютерная мышь LAMZU INCA/BLACK/6975637430039</model>
       <brand>Lamzu</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="30"/>
+        <availability available="yes" storeId="PP11" stockCount="30"/>
       </availabilities>
       <price>44303</price>
     </offer>
@@ -1631,7 +1631,7 @@
       <model>Компьютерная мышь LAMZU INCA/WHITE/6975637430046</model>
       <brand>Lamzu</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="15"/>
+        <availability available="yes" storeId="PP11" stockCount="15"/>
       </availabilities>
       <price>44303</price>
     </offer>
@@ -1639,7 +1639,7 @@
       <model>LAMZU Maya X Mouse, Cloud Grey</model>
       <brand>Lamzu</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="59"/>
+        <availability available="yes" storeId="PP11" stockCount="59"/>
       </availabilities>
       <price>44303</price>
     </offer>
@@ -1647,7 +1647,7 @@
       <model>Компьютерная мышь LAMZU PARO AURORA/WHITE/6975637430244</model>
       <brand>Lamzu</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="29"/>
+        <availability available="yes" storeId="PP11" stockCount="29"/>
       </availabilities>
       <price>44303</price>
     </offer>
@@ -1655,7 +1655,7 @@
       <model>Компьютерная мышь LAMZU PARO AURORA/BLACK/6975637430251</model>
       <brand>Lamzu</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="45"/>
+        <availability available="yes" storeId="PP11" stockCount="45"/>
       </availabilities>
       <price>44303</price>
     </offer>
@@ -1663,7 +1663,7 @@
       <model>LAMZU Maya Mouse Pad, 490x420x3mm, Cloth Pad</model>
       <brand>Lamzu</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="9"/>
+        <availability available="yes" storeId="PP11" stockCount="9"/>
       </availabilities>
       <price>20246</price>
     </offer>
@@ -1671,7 +1671,7 @@
       <model>Компьютерная мышь SCYROX V8 /WHITE/6977902640112 Mouse, White</model>
       <brand>Lamzu</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="13"/>
+        <availability available="yes" storeId="PP11" stockCount="13"/>
       </availabilities>
       <price>30641</price>
     </offer>
@@ -1679,7 +1679,7 @@
       <model>Компьютерная мышь SCYROX V8 /BLACK/6977902640129</model>
       <brand>Lamzu</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="9"/>
+        <availability available="yes" storeId="PP11" stockCount="9"/>
       </availabilities>
       <price>30641</price>
     </offer>
@@ -1687,7 +1687,7 @@
       <model>Компьютерная мышь SCYROX V8 /YELLOW/6977902640136</model>
       <brand>Lamzu</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="52"/>
+        <availability available="yes" storeId="PP11" stockCount="52"/>
       </availabilities>
       <price>30641</price>
     </offer>
@@ -1695,7 +1695,7 @@
       <model>LAMZU Grip, Grey, Maya</model>
       <brand>Lamzu</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="17"/>
+        <availability available="yes" storeId="PP11" stockCount="17"/>
       </availabilities>
       <price>2574</price>
     </offer>
@@ -1703,7 +1703,7 @@
       <model>LAMZU Grip, Grey, Thorn</model>
       <brand>Lamzu</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="18"/>
+        <availability available="yes" storeId="PP11" stockCount="18"/>
       </availabilities>
       <price>2574</price>
     </offer>
@@ -1711,7 +1711,7 @@
       <model>LAMZU Grip, Grey, Mini</model>
       <brand>Lamzu</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="18"/>
+        <availability available="yes" storeId="PP11" stockCount="18"/>
       </availabilities>
       <price>2574</price>
     </offer>
@@ -1719,7 +1719,7 @@
       <model>LAMZU КОМПЬЮТЕРНАЯ МЫШЬ LAMZU MAYA 4K CHARCOAL BLACK, Charcoal Black, 4K Nordic solution, 4K dongle</model>
       <brand>Lamzu</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="19"/>
+        <availability available="yes" storeId="PP11" stockCount="19"/>
       </availabilities>
       <price>45144</price>
     </offer>
@@ -1727,7 +1727,7 @@
       <model>LAMZU Atlantis КОМПЬЮТЕРНАЯ МЫШЬ LAMZU ATLANTIS MINI PRO MATCHA GREEN, Matcha green, 1K Nordic solution, 1K dongle</model>
       <brand>Lamzu</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="20"/>
+        <availability available="yes" storeId="PP11" stockCount="20"/>
       </availabilities>
       <price>42075</price>
     </offer>
@@ -1735,7 +1735,7 @@
       <model>LAMZU Grip, Grey, OG V2</model>
       <brand>Lamzu</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="18"/>
+        <availability available="yes" storeId="PP11" stockCount="18"/>
       </availabilities>
       <price>2574</price>
     </offer>
@@ -1743,7 +1743,7 @@
       <model>LAMZU Glass Skate, Multicolor, Thorn</model>
       <brand>Lamzu</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="55"/>
+        <availability available="yes" storeId="PP11" stockCount="55"/>
       </availabilities>
       <price>4752</price>
     </offer>
@@ -1751,7 +1751,7 @@
       <model>СТЕКЛЯННЫЕ ГЛАЙДЫ (НОЖКИ) ДЛЯ МЫШЕК LAMZU ATLANTIS OG V2 GLASS SKATE</model>
       <brand>Lamzu</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="35"/>
+        <availability available="yes" storeId="PP11" stockCount="35"/>
       </availabilities>
       <price>4752</price>
     </offer>
@@ -1759,7 +1759,7 @@
       <model>СТЕКЛЯННЫЕ ГЛАЙДЫ (НОЖКИ) ДЛЯ МЫШЕК LAMZU ATLANTIS OG V2 SAPPHIRE SKATE</model>
       <brand>Lamzu</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="25"/>
+        <availability available="yes" storeId="PP11" stockCount="25"/>
       </availabilities>
       <price>11732</price>
     </offer>
@@ -1767,7 +1767,7 @@
       <model>КОМПЬЮТЕРНАЯ МЫШЬ LAMZU ATLANTIS MINI 4K CHARCOAL BLACK</model>
       <brand>Lamzu</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="36"/>
+        <availability available="yes" storeId="PP11" stockCount="36"/>
       </availabilities>
       <price>43857</price>
     </offer>
@@ -1775,7 +1775,7 @@
       <model>КОМПЬЮТЕРНАЯ МЫШЬ LAMZU ATLANTIS MINI PRO POLAR WHITE</model>
       <brand>Lamzu</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="28"/>
+        <availability available="yes" storeId="PP11" stockCount="28"/>
       </availabilities>
       <price>42075</price>
     </offer>
@@ -1783,7 +1783,7 @@
       <model>LAMZU КОВРИК ДЛЯ МЫШИ LAMZU ENERGON PRO/500*500mm/JAPAN PORON BASE 766157388780, Black, 500x500mm, Japan Poron base</model>
       <brand>Lamzu</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="2"/>
+        <availability available="yes" storeId="PP11" stockCount="2"/>
       </availabilities>
       <price>20246</price>
     </offer>
@@ -1791,7 +1791,7 @@
       <model>LAMZU Glass Skate, Multicolor, Maya</model>
       <brand>Lamzu</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="35"/>
+        <availability available="yes" storeId="PP11" stockCount="35"/>
       </availabilities>
       <price>4752</price>
     </offer>
@@ -1799,7 +1799,7 @@
       <model>КОВРИК ДЛЯ МЫШИ LAMZU ENERGON/470*410mm/SCR base/787996936000</model>
       <brand>Lamzu</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="29"/>
+        <availability available="yes" storeId="PP11" stockCount="29"/>
       </availabilities>
       <price>9009</price>
     </offer>
@@ -1807,7 +1807,7 @@
       <model>LAMZU Atlantis Mini, sapphire skate, 2 piecs in 1 set, retail package</model>
       <brand>Lamzu</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="35"/>
+        <availability available="yes" storeId="PP11" stockCount="35"/>
       </availabilities>
       <price>11732</price>
     </offer>
@@ -1815,7 +1815,7 @@
       <model>Моноблок LENOVO THINKCENTRE NEO 50A 27 GEN 5 (12SA000-KRU) i5-13420H 16GB 512GB</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="56"/>
+        <availability available="yes" storeId="PP11" stockCount="56"/>
       </availabilities>
       <price>555450</price>
     </offer>
@@ -1823,7 +1823,7 @@
       <model>Моноблок Lenovo ThinkCentre neo 50a 27 Gen 5 i5-13420H 8GB 512GB</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="102"/>
+        <availability available="yes" storeId="PP11" stockCount="102"/>
       </availabilities>
       <price>472500</price>
     </offer>
@@ -1831,7 +1831,7 @@
       <model>12SA0028RU Моноблок Lenovo ThinkCentre neo 50a 27 Gen 5 Core 7 240H 16GB 512GB Intel Graphics</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="152"/>
+        <availability available="yes" storeId="PP11" stockCount="152"/>
       </availabilities>
       <price>632100</price>
     </offer>
@@ -1839,7 +1839,7 @@
       <model>Моноблок LenovoThinkCentre neo 50a 27 Gen 5</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="1"/>
+        <availability available="yes" storeId="PP11" stockCount="1"/>
       </availabilities>
       <price>479655</price>
     </offer>
@@ -1847,7 +1847,7 @@
       <model>12SC00GXGW Моноблок Lenovo ThinkCentre neo 50a 24 Gen 5 Core i5-13420H 8GB 512GB UHD Graphics</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="46"/>
+        <availability available="yes" storeId="PP11" stockCount="46"/>
       </availabilities>
       <price>464100</price>
     </offer>
@@ -1855,7 +1855,7 @@
       <model>Системный блок Lenovo ThinkCentre Neo 50t Gen 5</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="8"/>
+        <availability available="yes" storeId="PP11" stockCount="8"/>
       </availabilities>
       <price>488905</price>
     </offer>
@@ -1863,7 +1863,7 @@
       <model>13QF0038GV Моноблок Lenovo ThinkCentre neo 50a 27 Gen 6 Core Ultra 7 256V 16GB 512GB Arc Graphics 140V</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="28"/>
+        <availability available="yes" storeId="PP11" stockCount="28"/>
       </availabilities>
       <price>493500</price>
     </offer>
@@ -1871,7 +1871,7 @@
       <model>Ноутбук Lenovo ThinkPad X1 Carbon G13 21NTSAAX00</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="1"/>
+        <availability available="yes" storeId="PP11" stockCount="1"/>
       </availabilities>
       <price>1158221</price>
     </offer>
@@ -1879,7 +1879,7 @@
       <model>Ноутбук Lenovo ThinkBook 14 Gen 8 IAL Ultra 5 225U 16GB 512GB</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="59"/>
+        <availability available="yes" storeId="PP11" stockCount="59"/>
       </availabilities>
       <price>470250</price>
     </offer>
@@ -1887,7 +1887,7 @@
       <model>21T0004QFW Ноутбук Lenovo ThinkPad E14 Gen 7 Ryzen 5 220 16GB 512GB</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="8"/>
+        <availability available="yes" storeId="PP11" stockCount="8"/>
       </availabilities>
       <price>568160</price>
     </offer>
@@ -1895,7 +1895,7 @@
       <model>Ноутбук Lenovo ThinkBook 16 G9 IRL Core i5-13420H 16GB 512GB UHD Graphics</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="39"/>
+        <availability available="yes" storeId="PP11" stockCount="39"/>
       </availabilities>
       <price>480830</price>
     </offer>
@@ -1903,7 +1903,7 @@
       <model>Ноутбук Lenovo ThinkBook 14 G9 IRL Core i5 210H/8GB/512GB SSD/Integrated Graphics</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="16"/>
+        <availability available="yes" storeId="PP11" stockCount="16"/>
       </availabilities>
       <price>345900</price>
     </offer>
@@ -1911,7 +1911,7 @@
       <model>21V700BGFW Ноутбук Lenovo ThinkPad X1 Carbon Gen 14 Ultra 5 325 32GB 512GB Intel Graphics Win 11 Pro</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="7"/>
+        <availability available="yes" storeId="PP11" stockCount="7"/>
       </availabilities>
       <price>1392840</price>
     </offer>
@@ -1919,7 +1919,7 @@
       <model>Ноутбук Lenovo ThinkPad T14 Gen 7 Core Ultra 7 355 21WN004NFW 32GB 1TB</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="58"/>
+        <availability available="yes" storeId="PP11" stockCount="58"/>
       </availabilities>
       <price>1230000</price>
     </offer>
@@ -1927,7 +1927,7 @@
       <model>Ноутбук Lenovo ThinkPad T14 Gen 7 Core Ultra 5/32GB/512GB SSD/Integrated Graphics/14" WUXGA/Windows</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="42"/>
+        <availability available="yes" storeId="PP11" stockCount="42"/>
       </availabilities>
       <price>1173420</price>
     </offer>
@@ -1935,7 +1935,7 @@
       <model>21WN005UFW Ноутбук Lenovo ThinkPad T14 Gen 7 Ultra 5 325 32GB 512GB Intel Graphics Win 11 Pro</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="13"/>
+        <availability available="yes" storeId="PP11" stockCount="13"/>
       </availabilities>
       <price>1104300</price>
     </offer>
@@ -1943,7 +1943,7 @@
       <model>21WN00ATFW Ноутбук Lenovo ThinkPad T14 Gen 7</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="48"/>
+        <availability available="yes" storeId="PP11" stockCount="48"/>
       </availabilities>
       <price>804540</price>
     </offer>
@@ -1951,7 +1951,7 @@
       <model>21WN00AUFW Ноутбук Lenovo ThinkPad T14 Gen 7 Core Ultra 7/16GB/512GB</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="12"/>
+        <availability available="yes" storeId="PP11" stockCount="12"/>
       </availabilities>
       <price>840000</price>
     </offer>
@@ -1959,7 +1959,7 @@
       <model>21WT0056FW Ноутбук Lenovo ThinkPad T16 Gen 5 Core Ultra 7/32GB/1TB</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="22"/>
+        <availability available="yes" storeId="PP11" stockCount="22"/>
       </availabilities>
       <price>1118250</price>
     </offer>
@@ -1967,7 +1967,7 @@
       <model>21WT0059FW Ноутбук Lenovo ThinkPad T16 Gen 5</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="1"/>
+        <availability available="yes" storeId="PP11" stockCount="1"/>
       </availabilities>
       <price>795900</price>
     </offer>
@@ -1975,7 +1975,7 @@
       <model>21WV0014FW Ноутбук Lenovo ThinkPad T14 Gen 7 Ryzen AI 7 PRO 450 16GB 512GB Radeon 860M</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="10"/>
+        <availability available="yes" storeId="PP11" stockCount="10"/>
       </availabilities>
       <price>812800</price>
     </offer>
@@ -1983,7 +1983,7 @@
       <model>Ноутбук Lenovo ThinkPad E14 Gen 8 AMD Ryzen™ AI 7 445 21Y20054FW 16GB 512GB</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="95"/>
+        <availability available="yes" storeId="PP11" stockCount="95"/>
       </availabilities>
       <price>640060</price>
     </offer>
@@ -1991,7 +1991,7 @@
       <model>Ноутбук Lenovo ThinkPad E14 Gen 8 Core 7/16GB/512GB SSD/Integrated Graphics/14" WUXGA/no OS/21Y8006H</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="112"/>
+        <availability available="yes" storeId="PP11" stockCount="112"/>
       </availabilities>
       <price>717600</price>
     </offer>
@@ -1999,7 +1999,7 @@
       <model>Ноутбук Lenovo ThinkPad E14 Gen 8 Core™ 5 320 21Y8006JFW 16GB 512GB</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="7"/>
+        <availability available="yes" storeId="PP11" stockCount="7"/>
       </availabilities>
       <price>584060</price>
     </offer>
@@ -2007,7 +2007,7 @@
       <model>Ноутбук Lenovo ThinkPad E14 Gen 8 Core 7/24GB/1TB SSD/Integrated Graphics/14" WUXGA/no OS/21Y8009YFW</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="112"/>
+        <availability available="yes" storeId="PP11" stockCount="112"/>
       </availabilities>
       <price>810160</price>
     </offer>
@@ -2015,7 +2015,7 @@
       <model>21YC003TFW Ноутбук Lenovo ThinkPad E16 Gen 4 Core Ultra 7 355 16GB 512GB Intel Graphics</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="1"/>
+        <availability available="yes" storeId="PP11" stockCount="1"/>
       </availabilities>
       <price>662500</price>
     </offer>
@@ -2023,7 +2023,7 @@
       <model>21YW003NFW Ноутбук Lenovo ThinkPad T14s Gen 7 AMD Ryzen™ AI 7 445 32GB 512GB</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="29"/>
+        <availability available="yes" storeId="PP11" stockCount="29"/>
       </availabilities>
       <price>1022010</price>
     </offer>
@@ -2031,7 +2031,7 @@
       <model>22BG0053KJ Ноутбук Lenovo ThinkBook 14x ILL Intel Core Ultra 7 256V 16GB 512GB</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="63"/>
+        <availability available="yes" storeId="PP11" stockCount="63"/>
       </availabilities>
       <price>558160</price>
     </offer>
@@ -2039,7 +2039,7 @@
       <model>22BG0054KJ Ноутбук Lenovo ThinkBook 14x ILL Intel Core Ultra 5 226V 16G 512GB</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="89"/>
+        <availability available="yes" storeId="PP11" stockCount="89"/>
       </availabilities>
       <price>486400</price>
     </offer>
@@ -2047,7 +2047,7 @@
       <model>Док-станция Lenovo ThinkPad USB4 Dock 40BF0135EU</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="1"/>
+        <availability available="yes" storeId="PP11" stockCount="1"/>
       </availabilities>
       <price>92220</price>
     </offer>
@@ -2055,7 +2055,7 @@
       <model>Док-станция Lenovo USB-C Slim Travel Dock 4X11N40212</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="22"/>
+        <availability available="yes" storeId="PP11" stockCount="22"/>
       </availabilities>
       <price>22628</price>
     </offer>
@@ -2063,7 +2063,7 @@
       <model>Комплект клавиатуры и мыши Lenovo Essential Wired Keyboard and Mouse Combo AI Russian / Cyrillic w/c</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="19"/>
+        <availability available="yes" storeId="PP11" stockCount="19"/>
       </availabilities>
       <price>12730</price>
     </offer>
@@ -2071,7 +2071,7 @@
       <model>Комплект клавиатуры и мыши Lenovo KB MICE_BO Eos3 2.4G KM BLK RU_CY AI 4X31R64481</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="57"/>
+        <availability available="yes" storeId="PP11" stockCount="57"/>
       </availabilities>
       <price>14840</price>
     </offer>
@@ -2079,7 +2079,7 @@
       <model>Рюкзак Lenovo 16-inch Laptop Backpack B210 Black (ECO) 4X40T84059</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="40"/>
+        <availability available="yes" storeId="PP11" stockCount="40"/>
       </availabilities>
       <price>6980</price>
     </offer>
@@ -2087,7 +2087,7 @@
       <model>Чехол Lenovo ThinkPad Professional Sleeve 14" 4X41L51716</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="6"/>
+        <availability available="yes" storeId="PP11" stockCount="6"/>
       </availabilities>
       <price>12730</price>
     </offer>
@@ -2095,7 +2095,7 @@
       <model>Сумка Lenovo ThinkPad Professional 16 inch Topload Gen 2 4X41M69795</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="17"/>
+        <availability available="yes" storeId="PP11" stockCount="17"/>
       </availabilities>
       <price>28830</price>
     </offer>
@@ -2103,7 +2103,7 @@
       <model>Рюкзак Lenovo ThinkPad 16-inch Executive Backpack 4X41P80268</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="20"/>
+        <availability available="yes" storeId="PP11" stockCount="20"/>
       </availabilities>
       <price>76650</price>
     </offer>
@@ -2111,7 +2111,7 @@
       <model>64A5MAT-6EU Монитор Lenovo ThinkVision T27-40 Частота обновления 48120 Гц</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="8"/>
+        <availability available="yes" storeId="PP11" stockCount="8"/>
       </availabilities>
       <price>116600</price>
     </offer>
@@ -2119,7 +2119,7 @@
       <model>64A6GAT6EU Монитор Lenovo T27Q-40 Тип матрицы IPS Максимальное разрешение 2560x1440 Частота при мак</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="40"/>
+        <availability available="yes" storeId="PP11" stockCount="40"/>
       </availabilities>
       <price>125460</price>
     </offer>
@@ -2127,7 +2127,7 @@
       <model>64A7GAT6EU Монитор Lenovo ThinkVision P27Q-40 Диагональ: 27 Тип панели: IPS Частота обновления 24–1</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="30"/>
+        <availability available="yes" storeId="PP11" stockCount="30"/>
       </availabilities>
       <price>145860</price>
     </offer>
@@ -2135,7 +2135,7 @@
       <model>Монитор Lenovo ThinkVision E24-40 Разрешение: 1920 × 1080, Full HD (64BAMAT-1EU)</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="107"/>
+        <availability available="yes" storeId="PP11" stockCount="107"/>
       </availabilities>
       <price>49343</price>
     </offer>
@@ -2143,7 +2143,7 @@
       <model>82YU00UGRU Ноутбук Lenovo V15 G4 AMN Ryzen 37320U 8GB 256GB Radeon 610M</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="9"/>
+        <availability available="yes" storeId="PP11" stockCount="9"/>
       </availabilities>
       <price>255120</price>
     </offer>
@@ -2151,7 +2151,7 @@
       <model>82YU0161RK Ноутбук Lenovo V15 G4 AMN Ryzen 3 7320U 8GB 512GB Radeon 610M Graphics</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="94"/>
+        <availability available="yes" storeId="PP11" stockCount="94"/>
       </availabilities>
       <price>272532</price>
     </offer>
@@ -2159,7 +2159,7 @@
       <model>Ноутбук Lenovo V15 G4 AMN Ryzen 5 7520U/16GB/512GB SSD/Radeon 610M/15.6" FHD/no OS</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="21"/>
+        <availability available="yes" storeId="PP11" stockCount="21"/>
       </availabilities>
       <price>363240</price>
     </offer>
@@ -2167,7 +2167,7 @@
       <model>82YY006HRU Ноутбук Lenovo V15 G4 ABP Ryzen 5 5625U 8GB 512GB Radeon Graphics</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="70"/>
+        <availability available="yes" storeId="PP11" stockCount="70"/>
       </availabilities>
       <price>277950</price>
     </offer>
@@ -2175,7 +2175,7 @@
       <model>Ноутбук Lenovo V15 G5 IRL Core i5-13420H/8GB/512GB SSD/UHD Graphics/15.6" FHD/Windows 11/83GW00NMKJ</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="128"/>
+        <availability available="yes" storeId="PP11" stockCount="128"/>
       </availabilities>
       <price>396780</price>
     </offer>
@@ -2183,7 +2183,7 @@
       <model>Ноутбук Lenovo V15 G5 IRL Core i5-13420H/16GB/512GB SSD/UHD Graphics/15.6" FHD/Windows 11/83GW00NNKJ</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="20"/>
+        <availability available="yes" storeId="PP11" stockCount="20"/>
       </availabilities>
       <price>476340</price>
     </offer>
@@ -2191,7 +2191,7 @@
       <model>83VD003LKJ Ноутбук Lenovo V15 G6 AMN AMD Ryzen™ 5 40 8GB 512GB</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="64"/>
+        <availability available="yes" storeId="PP11" stockCount="64"/>
       </availabilities>
       <price>314320</price>
     </offer>
@@ -2199,7 +2199,7 @@
       <model>83VD0079KJ Ноутбук Lenovo V15 G6 AMN Ryzen 3/8GB/256GB</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="84"/>
+        <availability available="yes" storeId="PP11" stockCount="84"/>
       </availabilities>
       <price>273980</price>
     </offer>
@@ -2207,7 +2207,7 @@
       <model>Ноутбук Lenovo V15 G7 IWC Core 7/16GB/512GB SSD/Integrated Graphics/15.6" FHD/Windows 11/83VF00LFKJ</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="56"/>
+        <availability available="yes" storeId="PP11" stockCount="56"/>
       </availabilities>
       <price>510000</price>
     </offer>
@@ -2215,7 +2215,7 @@
       <model>NZXT Vertical GPU Mounting Kit - Black</model>
       <brand>NZXT</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="8"/>
+        <availability available="yes" storeId="PP11" stockCount="8"/>
       </availabilities>
       <price>38518</price>
     </offer>
@@ -2223,7 +2223,7 @@
       <model>NZXT Vertical GPU Mounting Kit - White</model>
       <brand>NZXT</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="3"/>
+        <availability available="yes" storeId="PP11" stockCount="3"/>
       </availabilities>
       <price>38518</price>
     </offer>
@@ -2231,7 +2231,7 @@
       <model>NZXT RGB &amp; Fan Controller Retail Version - Black</model>
       <brand>NZXT</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="24"/>
+        <availability available="yes" storeId="PP11" stockCount="24"/>
       </availabilities>
       <price>15656</price>
     </offer>
@@ -2239,7 +2239,7 @@
       <model>Internal USB Hub 3</model>
       <brand>NZXT</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="29"/>
+        <availability available="yes" storeId="PP11" stockCount="29"/>
       </availabilities>
       <price>8897</price>
     </offer>
@@ -2247,7 +2247,7 @@
       <model>H Series H5 Flow RGB 2023 All Black Edition ATX Mid Tower Chassis All Black color</model>
       <brand>NZXT</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="50"/>
+        <availability available="yes" storeId="PP11" stockCount="50"/>
       </availabilities>
       <price>47365</price>
     </offer>
@@ -2255,7 +2255,7 @@
       <model>H Series H5 Flow RGB 2023 All white Edition ATX Mid Tower Chassis All White color</model>
       <brand>NZXT</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="40"/>
+        <availability available="yes" storeId="PP11" stockCount="40"/>
       </availabilities>
       <price>47365</price>
     </offer>
@@ -2263,7 +2263,7 @@
       <model>NZXT H7 Flow (2024) Mid-Tower ATX Case - All Black</model>
       <brand>NZXT</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="1"/>
+        <availability available="yes" storeId="PP11" stockCount="1"/>
       </availabilities>
       <price>64263</price>
     </offer>
@@ -2271,7 +2271,7 @@
       <model>C Series ATX 1000 Watt 80 Plus Gold Version1 Analog Full-modular Power Supply, EU Power Cord</model>
       <brand>NZXT</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="8"/>
+        <availability available="yes" storeId="PP11" stockCount="8"/>
       </availabilities>
       <price>81906</price>
     </offer>
@@ -2279,7 +2279,7 @@
       <model>C Series ATX 1200 Watt 80 Plus Gold Full-modular Power Supply, EU Power Cord</model>
       <brand>NZXT</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="7"/>
+        <availability available="yes" storeId="PP11" stockCount="7"/>
       </availabilities>
       <price>111030</price>
     </offer>
@@ -2287,7 +2287,7 @@
       <model>C Series ATX 750 Watt 80 Plus Gold Version1 Analog Full-modular Power Supply, EU Power Cord</model>
       <brand>NZXT</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="63"/>
+        <availability available="yes" storeId="PP11" stockCount="63"/>
       </availabilities>
       <price>57006</price>
     </offer>
@@ -2295,7 +2295,7 @@
       <model>NZXT T120 - Black</model>
       <brand>NZXT</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="17"/>
+        <availability available="yes" storeId="PP11" stockCount="17"/>
       </availabilities>
       <price>23558</price>
     </offer>
@@ -2303,7 +2303,7 @@
       <model>NZXT T120 - White</model>
       <brand>NZXT</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="16"/>
+        <availability available="yes" storeId="PP11" stockCount="16"/>
       </availabilities>
       <price>23558</price>
     </offer>
@@ -2311,7 +2311,7 @@
       <model>NZXT T120 RGB - Black</model>
       <brand>NZXT</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="14"/>
+        <availability available="yes" storeId="PP11" stockCount="14"/>
       </availabilities>
       <price>26391</price>
     </offer>
@@ -2319,7 +2319,7 @@
       <model>NZXT T120 RGB - White</model>
       <brand>NZXT</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="17"/>
+        <availability available="yes" storeId="PP11" stockCount="17"/>
       </availabilities>
       <price>26391</price>
     </offer>
@@ -2327,7 +2327,7 @@
       <model>F120RGB Core - 120mm Hub-mounted RGB Fan - Single Pack (Black)</model>
       <brand>NZXT</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="23"/>
+        <availability available="yes" storeId="PP11" stockCount="23"/>
       </availabilities>
       <price>7853</price>
     </offer>
@@ -2335,7 +2335,7 @@
       <model>F120RGB Core - 120mm Hub-mounted RGB Fan - Single Pack (White)</model>
       <brand>NZXT</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="19"/>
+        <availability available="yes" storeId="PP11" stockCount="19"/>
       </availabilities>
       <price>7853</price>
     </offer>
@@ -2343,7 +2343,7 @@
       <model>F120RGB Core - 120mm Hub-mounted RGB Fan - Triple Pack (Black) w/RGB Controller</model>
       <brand>NZXT</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="6"/>
+        <availability available="yes" storeId="PP11" stockCount="6"/>
       </availabilities>
       <price>27087</price>
     </offer>
@@ -2351,7 +2351,7 @@
       <model>F120RGB Core - 120mm Hub-mounted RGB Fan - Triple Pack (White) w/RGB Controller</model>
       <brand>NZXT</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="10"/>
+        <availability available="yes" storeId="PP11" stockCount="10"/>
       </availabilities>
       <price>27087</price>
     </offer>
@@ -2359,7 +2359,7 @@
       <model>F140RGB Core - 140mm Hub-mounted RGB Fan - Twin Pack (Black) w/RGB Controller</model>
       <brand>NZXT</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="10"/>
+        <availability available="yes" storeId="PP11" stockCount="10"/>
       </availabilities>
       <price>22813</price>
     </offer>
@@ -2367,7 +2367,7 @@
       <model>F140RGB Core - 140mm Hub-mounted RGB Fan - Twin Pack (White) w/RGB Controller</model>
       <brand>NZXT</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="11"/>
+        <availability available="yes" storeId="PP11" stockCount="11"/>
       </availabilities>
       <price>22813</price>
     </offer>
@@ -2375,7 +2375,7 @@
       <model>F140RGB Core - 140mm Hub-mounted RGB Fan - Single Pack (Black)</model>
       <brand>NZXT</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="24"/>
+        <availability available="yes" storeId="PP11" stockCount="24"/>
       </availabilities>
       <price>7853</price>
     </offer>
@@ -2383,7 +2383,7 @@
       <model>F140RGB Core - 140mm Hub-mounted RGB Fan - Single Pack (White)</model>
       <brand>NZXT</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="24"/>
+        <availability available="yes" storeId="PP11" stockCount="24"/>
       </availabilities>
       <price>7853</price>
     </offer>
@@ -2391,7 +2391,7 @@
       <model>F120RGB Duo - 120mm Dual-sided RGB Fan - Single Pack (Black)</model>
       <brand>NZXT</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="19"/>
+        <availability available="yes" storeId="PP11" stockCount="19"/>
       </availabilities>
       <price>12276</price>
     </offer>
@@ -2399,7 +2399,7 @@
       <model>F120RGB Duo - 120mm Dual-sided RGB Fan - Single Pack (White)</model>
       <brand>NZXT</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="23"/>
+        <availability available="yes" storeId="PP11" stockCount="23"/>
       </availabilities>
       <price>12276</price>
     </offer>
@@ -2407,7 +2407,7 @@
       <model>F120RGB Duo - 120mm Dual-sided RGB Fan - Triple Pack (White) w/RGB Controller</model>
       <brand>NZXT</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="11"/>
+        <availability available="yes" storeId="PP11" stockCount="11"/>
       </availabilities>
       <price>43389</price>
     </offer>
@@ -2415,7 +2415,7 @@
       <model>F140RGB Duo - 140mm Dual-sided RGB Fan - Twin Pack (Black) w/RGB Controller</model>
       <brand>NZXT</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="9"/>
+        <availability available="yes" storeId="PP11" stockCount="9"/>
       </availabilities>
       <price>31560</price>
     </offer>
@@ -2423,7 +2423,7 @@
       <model>F140RGB Duo - 140mm Dual-sided RGB Fan - Twin Pack (White) w/RGB Controller</model>
       <brand>NZXT</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="9"/>
+        <availability available="yes" storeId="PP11" stockCount="9"/>
       </availabilities>
       <price>31560</price>
     </offer>
@@ -2431,7 +2431,7 @@
       <model>F140RGB Duo - 140mm Dual-sided RGB Fan - Single Pack (Black)</model>
       <brand>NZXT</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="23"/>
+        <availability available="yes" storeId="PP11" stockCount="23"/>
       </availabilities>
       <price>12972</price>
     </offer>
@@ -2439,7 +2439,7 @@
       <model>F140RGB Duo - 140mm Dual-sided RGB Fan - Single Pack (White)</model>
       <brand>NZXT</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="26"/>
+        <availability available="yes" storeId="PP11" stockCount="26"/>
       </availabilities>
       <price>12972</price>
     </offer>
@@ -2447,7 +2447,7 @@
       <model>Электронная книга ONYX BOOX Note Max</model>
       <brand>ONYX</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="8"/>
+        <availability available="yes" storeId="PP11" stockCount="8"/>
       </availabilities>
       <price>249826</price>
     </offer>
@@ -2455,7 +2455,7 @@
       <model>Электронная книга ONYX BOOX Palma 2 Pro Black PALMA2PRO-B</model>
       <brand>ONYX</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="18"/>
+        <availability available="yes" storeId="PP11" stockCount="18"/>
       </availabilities>
       <price>169234</price>
     </offer>
@@ -2463,7 +2463,7 @@
       <model>Электронная книга ONYX BOOX Go 10.3 Gen II Go10.3-II</model>
       <brand>ONYX</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="5"/>
+        <availability available="yes" storeId="PP11" stockCount="5"/>
       </availabilities>
       <price>174662</price>
     </offer>
@@ -2471,7 +2471,7 @@
       <model>Электронная книга ONYX BOOX Note Air6 C NoteAir6C</model>
       <brand>ONYX</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="6"/>
+        <availability available="yes" storeId="PP11" stockCount="6"/>
       </availabilities>
       <price>236670</price>
     </offer>
@@ -2479,7 +2479,7 @@
       <model>AirFiber 24GHz, HD, EU</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="4"/>
+        <availability available="yes" storeId="PP11" stockCount="4"/>
       </availabilities>
       <price>1627572</price>
     </offer>
@@ -2487,7 +2487,7 @@
       <model>airFiber Dish, 5GHz 23dBi, Slant45</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="6"/>
+        <availability available="yes" storeId="PP11" stockCount="6"/>
       </availabilities>
       <price>60092</price>
     </offer>
@@ -2495,7 +2495,7 @@
       <model>airFiber Dish, 5GHz 30dBi, Slant 45</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="4"/>
+        <availability available="yes" storeId="PP11" stockCount="4"/>
       </availabilities>
       <price>67482</price>
     </offer>
@@ -2503,7 +2503,7 @@
       <model>airFiber, 5GHz Upper band EU</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="6"/>
+        <availability available="yes" storeId="PP11" stockCount="6"/>
       </availabilities>
       <price>562810</price>
     </offer>
@@ -2511,7 +2511,7 @@
       <model>AirFiber 5XHD 1Gbps+ PTP Radio with LTU Technology EU</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="1"/>
+        <availability available="yes" storeId="PP11" stockCount="1"/>
       </availabilities>
       <price>210772</price>
     </offer>
@@ -2519,7 +2519,7 @@
       <model>airFiber Multiplexer, 8x8</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="6"/>
+        <availability available="yes" storeId="PP11" stockCount="6"/>
       </availabilities>
       <price>64311</price>
     </offer>
@@ -2527,7 +2527,7 @@
       <model>AirFiber Full-Duplex 11GHz Radio System with High Band Support</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="10"/>
+        <availability available="yes" storeId="PP11" stockCount="10"/>
       </availabilities>
       <price>879796</price>
     </offer>
@@ -2535,7 +2535,7 @@
       <model>AirFiber Full-Duplex 11GHz Radio System with Low Band Support</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="2"/>
+        <availability available="yes" storeId="PP11" stockCount="2"/>
       </availabilities>
       <price>858452</price>
     </offer>
@@ -2543,7 +2543,7 @@
       <model>AmpliFi Alien WiFi Kit</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="1"/>
+        <availability available="yes" storeId="PP11" stockCount="1"/>
       </availabilities>
       <price>482624</price>
     </offer>
@@ -2551,7 +2551,7 @@
       <model>AmpliFi Alien Router</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="1"/>
+        <availability available="yes" storeId="PP11" stockCount="1"/>
       </availabilities>
       <price>261706</price>
     </offer>
@@ -2559,7 +2559,7 @@
       <model>2GHz AirMax BaseStation, 16dBi, 90 deg, rocket kit</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="8"/>
+        <availability available="yes" storeId="PP11" stockCount="8"/>
       </availabilities>
       <price>72023</price>
     </offer>
@@ -2567,7 +2567,7 @@
       <model>5GHz AirMax BaseStation, 21dBi, 60 deg, AC</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="1"/>
+        <availability available="yes" storeId="PP11" stockCount="1"/>
       </availabilities>
       <price>104906</price>
     </offer>
@@ -2575,7 +2575,7 @@
       <model>5GHz AirMax BaseStation, 16dBi, 120 deg, rocket kit</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="10"/>
+        <availability available="yes" storeId="PP11" stockCount="10"/>
       </availabilities>
       <price>39652</price>
     </offer>
@@ -2583,7 +2583,7 @@
       <model>5GHz AirMax BaseStation, 17dBi, 90 deg, rocket kit</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="1"/>
+        <availability available="yes" storeId="PP11" stockCount="1"/>
       </availabilities>
       <price>41807</price>
     </offer>
@@ -2591,7 +2591,7 @@
       <model>5GHz AirMax BaseStation, 19dBi, 120 deg, rocket kit</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="32"/>
+        <availability available="yes" storeId="PP11" stockCount="32"/>
       </availabilities>
       <price>69322</price>
     </offer>
@@ -2599,7 +2599,7 @@
       <model>2.4GHz AirMax BaseStation, Variable 60-120, Titanium</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="4"/>
+        <availability available="yes" storeId="PP11" stockCount="4"/>
       </availabilities>
       <price>152096</price>
     </offer>
@@ -2607,7 +2607,7 @@
       <model>5GHz AirMax Omni, 10dBi, rocket kit</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="15"/>
+        <availability available="yes" storeId="PP11" stockCount="15"/>
       </availabilities>
       <price>64311</price>
     </offer>
@@ -2615,7 +2615,7 @@
       <model>airPRISM 5GHz, 3x30 deg, High Density</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="2"/>
+        <availability available="yes" storeId="PP11" stockCount="2"/>
       </availabilities>
       <price>237452</price>
     </offer>
@@ -2623,7 +2623,7 @@
       <model>G2 Cloud Key Rack Mount</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="15"/>
+        <availability available="yes" storeId="PP11" stockCount="15"/>
       </availabilities>
       <price>61935</price>
     </offer>
@@ -2631,7 +2631,7 @@
       <model>EdgeRouter 12, EU</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="13"/>
+        <availability available="yes" storeId="PP11" stockCount="13"/>
       </availabilities>
       <price>130999</price>
     </offer>
@@ -2639,7 +2639,7 @@
       <model>EdgeRouter 6-port, EU</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="11"/>
+        <availability available="yes" storeId="PP11" stockCount="11"/>
       </availabilities>
       <price>126391</price>
     </offer>
@@ -2647,7 +2647,7 @@
       <model>EdgeRouter X, 5-port , EU</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="18"/>
+        <availability available="yes" storeId="PP11" stockCount="18"/>
       </availabilities>
       <price>27742</price>
     </offer>
@@ -2655,7 +2655,7 @@
       <model>EdgeRouter X, 6-port, POE, SFP, EU</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="7"/>
+        <availability available="yes" storeId="PP11" stockCount="7"/>
       </availabilities>
       <price>42050</price>
     </offer>
@@ -2663,7 +2663,7 @@
       <model>Edge Switch, 48 port, 500W EU</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="14"/>
+        <availability available="yes" storeId="PP11" stockCount="14"/>
       </availabilities>
       <price>431747</price>
     </offer>
@@ -2671,7 +2671,7 @@
       <model>Ethernet Surge Protector</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="451"/>
+        <availability available="yes" storeId="PP11" stockCount="451"/>
       </availabilities>
       <price>6762</price>
     </offer>
@@ -2679,7 +2679,7 @@
       <model>AirMax 60GHz Gigabit PTP and Subscriber Radio</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="2"/>
+        <availability available="yes" storeId="PP11" stockCount="2"/>
       </availabilities>
       <price>107767</price>
     </offer>
@@ -2687,7 +2687,7 @@
       <model>Instant 802.3AF to USB adaptor</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="142"/>
+        <availability available="yes" storeId="PP11" stockCount="142"/>
       </availabilities>
       <price>9361</price>
     </offer>
@@ -2695,7 +2695,7 @@
       <model>LiteBeam 5AC, 16dbi 120 deg, EU</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="4"/>
+        <availability available="yes" storeId="PP11" stockCount="4"/>
       </availabilities>
       <price>48484</price>
     </offer>
@@ -2703,7 +2703,7 @@
       <model>Ubiquiti LiteBeam 5AC, 17dBi 90 deg, GPS, EU</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="20"/>
+        <availability available="yes" storeId="PP11" stockCount="20"/>
       </availabilities>
       <price>51383</price>
     </offer>
@@ -2711,7 +2711,7 @@
       <model>Extreme-range 30km+ AirMax subscriber radio</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="10"/>
+        <availability available="yes" storeId="PP11" stockCount="10"/>
       </availabilities>
       <price>76970</price>
     </offer>
@@ -2719,7 +2719,7 @@
       <model>LiteBeam M5, 23dBi, AirMax CPE, EU</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="50"/>
+        <availability available="yes" storeId="PP11" stockCount="50"/>
       </availabilities>
       <price>26772</price>
     </offer>
@@ -2727,7 +2727,7 @@
       <model>5GHz LTU Client Radio</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="111"/>
+        <availability available="yes" storeId="PP11" stockCount="111"/>
       </availabilities>
       <price>54514</price>
     </offer>
@@ -2735,7 +2735,7 @@
       <model>5GHz LTU Client Radio with Advanced RF Performance</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="5"/>
+        <availability available="yes" storeId="PP11" stockCount="5"/>
       </availabilities>
       <price>102287</price>
     </offer>
@@ -2743,7 +2743,7 @@
       <model>NanoLocoM2 MIMO CPE, AirMax , EU</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="60"/>
+        <availability available="yes" storeId="PP11" stockCount="60"/>
       </availabilities>
       <price>25511</price>
     </offer>
@@ -2751,7 +2751,7 @@
       <model>NanoLocoM5 MIMO CPE, AirMax, EU</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="80"/>
+        <availability available="yes" storeId="PP11" stockCount="80"/>
       </availabilities>
       <price>33659</price>
     </offer>
@@ -2759,7 +2759,7 @@
       <model>NanoStation2 MIMO CPE, AirMax, EU</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="8"/>
+        <availability available="yes" storeId="PP11" stockCount="8"/>
       </availabilities>
       <price>46075</price>
     </offer>
@@ -2767,7 +2767,7 @@
       <model>PowerBeam 5AC, 500mm, EU</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="23"/>
+        <availability available="yes" storeId="PP11" stockCount="23"/>
       </availabilities>
       <price>91448</price>
     </offer>
@@ -2775,7 +2775,7 @@
       <model>PowerBeam 5AC, 620mm, EU</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="4"/>
+        <availability available="yes" storeId="PP11" stockCount="4"/>
       </availabilities>
       <price>132066</price>
     </offer>
@@ -2783,7 +2783,7 @@
       <model>PowerBeam 5AC Gen2, EU</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="105"/>
+        <availability available="yes" storeId="PP11" stockCount="105"/>
       </availabilities>
       <price>64998</price>
     </offer>
@@ -2791,7 +2791,7 @@
       <model>PowerBeam 5AC Isolator, Gen 2 EU</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="17"/>
+        <availability available="yes" storeId="PP11" stockCount="17"/>
       </availabilities>
       <price>75164</price>
     </offer>
@@ -2799,7 +2799,7 @@
       <model>PowerBeam M2, 400mm, EU</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="2"/>
+        <availability available="yes" storeId="PP11" stockCount="2"/>
       </availabilities>
       <price>42632</price>
     </offer>
@@ -2807,7 +2807,7 @@
       <model>PowerBeam M5, 400mm, EU</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="60"/>
+        <availability available="yes" storeId="PP11" stockCount="60"/>
       </availabilities>
       <price>51336</price>
     </offer>
@@ -2815,7 +2815,7 @@
       <model>Ubiquiti 24v, .5A Giga POE, white, 5-pack EU</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="91"/>
+        <availability available="yes" storeId="PP11" stockCount="91"/>
       </availabilities>
       <price>21948</price>
     </offer>
@@ -2823,7 +2823,7 @@
       <model>24v, .5A Giga POE, EU</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="267"/>
+        <availability available="yes" storeId="PP11" stockCount="267"/>
       </availabilities>
       <price>6210</price>
     </offer>
@@ -2831,7 +2831,7 @@
       <model>POE Injector, 24VDC, 24W, Gbit, EU</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="165"/>
+        <availability available="yes" storeId="PP11" stockCount="165"/>
       </availabilities>
       <price>6256</price>
     </offer>
@@ -2839,7 +2839,7 @@
       <model>POE Injector, 24VDC, 30W, EU</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="47"/>
+        <availability available="yes" storeId="PP11" stockCount="47"/>
       </availabilities>
       <price>7906</price>
     </offer>
@@ -2847,7 +2847,7 @@
       <model>24v, 1.25A Giga POE, white, EU</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="168"/>
+        <availability available="yes" storeId="PP11" stockCount="168"/>
       </availabilities>
       <price>7954</price>
     </offer>
@@ -2855,7 +2855,7 @@
       <model>POE48V, .5A, GigE, EU</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="81"/>
+        <availability available="yes" storeId="PP11" stockCount="81"/>
       </availabilities>
       <price>8003</price>
     </offer>
@@ -2863,7 +2863,7 @@
       <model>POE 50v, 1.2A, EU Cord</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="57"/>
+        <availability available="yes" storeId="PP11" stockCount="57"/>
       </availabilities>
       <price>15714</price>
     </offer>
@@ -2871,7 +2871,7 @@
       <model>5GHz RocketDish, 30dBi, Rocket Kit</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="9"/>
+        <availability available="yes" storeId="PP11" stockCount="9"/>
       </availabilities>
       <price>82353</price>
     </offer>
@@ -2879,7 +2879,7 @@
       <model>Rocket Prism 5AC Gen2, EU</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="1"/>
+        <availability available="yes" storeId="PP11" stockCount="1"/>
       </availabilities>
       <price>134320</price>
     </offer>
@@ -2887,7 +2887,7 @@
       <model>High-Performance STR MLO WiFi 7 wireless adapter with a super antenna design for multi-gigabit speeds at extended range</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="14"/>
+        <availability available="yes" storeId="PP11" stockCount="14"/>
       </availabilities>
       <price>118910</price>
     </offer>
@@ -2895,7 +2895,7 @@
       <model>Ubiquiti UniFi Patch Cable with bendable booted RJ45, 0.3M, white</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="140"/>
+        <availability available="yes" storeId="PP11" stockCount="140"/>
       </availabilities>
       <price>1349</price>
     </offer>
@@ -2903,7 +2903,7 @@
       <model>Ubiquiti UniFi Patch Cable with bendable booted RJ45, 0.3M, blue</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="240"/>
+        <availability available="yes" storeId="PP11" stockCount="240"/>
       </availabilities>
       <price>1349</price>
     </offer>
@@ -2911,7 +2911,7 @@
       <model>UniFi LTE WAN Backup with 3rd Party SIM Card Support, EU</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="4"/>
+        <availability available="yes" storeId="PP11" stockCount="4"/>
       </availabilities>
       <price>150011</price>
     </offer>
@@ -2919,7 +2919,7 @@
       <model>PoE, 60W, 48V, 1.25A</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="40"/>
+        <availability available="yes" storeId="PP11" stockCount="40"/>
       </availabilities>
       <price>14950</price>
     </offer>
@@ -2927,7 +2927,7 @@
       <model>PoE+, 30W, 48V, 0.65A</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="149"/>
+        <availability available="yes" storeId="PP11" stockCount="149"/>
       </availabilities>
       <price>8234</price>
     </offer>
@@ -2935,7 +2935,7 @@
       <model>UniFi WiFi6 2x2 compact PoE access point</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="337"/>
+        <availability available="yes" storeId="PP11" stockCount="337"/>
       </availabilities>
       <price>60904</price>
     </offer>
@@ -2943,7 +2943,7 @@
       <model>Ceiling-mount WiFi6E AP with 2.5GbE, 10.2Gbps over-the-air speed and 600+ client capacity</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="81"/>
+        <availability available="yes" storeId="PP11" stockCount="81"/>
       </availabilities>
       <price>162281</price>
     </offer>
@@ -2951,7 +2951,7 @@
       <model>Wall-mount WiFi6 AP with 2.5 GbE, built-in POE switch, 10.2 Gbps over-the-air speed and 600+ client capacity</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="14"/>
+        <availability available="yes" storeId="PP11" stockCount="14"/>
       </availabilities>
       <price>181002</price>
     </offer>
@@ -2959,7 +2959,7 @@
       <model>Plug and play wall outlet WiFi6 coverage extender</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="37"/>
+        <availability available="yes" storeId="PP11" stockCount="37"/>
       </availabilities>
       <price>88416</price>
     </offer>
@@ -2967,7 +2967,7 @@
       <model>Wall-mount WiFi6 AP with built-in GbE POE switch, 5.3Gbps over-the-air speed and 300+ client capacity</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="29"/>
+        <availability available="yes" storeId="PP11" stockCount="29"/>
       </availabilities>
       <price>108398</price>
     </offer>
@@ -2975,7 +2975,7 @@
       <model>WiFi6 XMbps Indoor/Outdoor Enterprise Mesh AP</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="40"/>
+        <availability available="yes" storeId="PP11" stockCount="40"/>
       </availabilities>
       <price>107234</price>
     </offer>
@@ -2983,7 +2983,7 @@
       <model>Weatherproof pole- and wall-mountable WiFi 6 access point with a high-performance omnidirectional antenna for long-range, outdoor coverage</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="12"/>
+        <availability available="yes" storeId="PP11" stockCount="12"/>
       </availabilities>
       <price>118082</price>
     </offer>
@@ -2991,7 +2991,7 @@
       <model>Compact, ceiling-mount WiFi 7 AP 3x3 long-range PoE access point with an integrated antenna design</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="127"/>
+        <availability available="yes" storeId="PP11" stockCount="127"/>
       </availabilities>
       <price>91423</price>
     </offer>
@@ -2999,7 +2999,7 @@
       <model>Compact, ceiling-mounted WiFi 7 AP with 4 spatial streams and 2.5 GbE uplink</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="364"/>
+        <availability available="yes" storeId="PP11" stockCount="364"/>
       </availabilities>
       <price>56697</price>
     </offer>
@@ -3007,7 +3007,7 @@
       <model>Indoor/outdoor WiFi 7 AP with integrated directional and included omni antennas</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="65"/>
+        <availability available="yes" storeId="PP11" stockCount="65"/>
       </availabilities>
       <price>117576</price>
     </offer>
@@ -3015,7 +3015,7 @@
       <model>Ceiling-mount WiFi 7 AP with 6 GHz support, 2.5 GbE uplink, 9.3 Gbps over-the-air speed, and 300+ client capacity</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="79"/>
+        <availability available="yes" storeId="PP11" stockCount="79"/>
       </availabilities>
       <price>108330</price>
     </offer>
@@ -3023,7 +3023,7 @@
       <model>Ceiling-mount tri-band WiFi 7 AP with a dedicated scanning radio and 2.5 GbE uplink</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="199"/>
+        <availability available="yes" storeId="PP11" stockCount="199"/>
       </availabilities>
       <price>163530</price>
     </offer>
@@ -3031,7 +3031,7 @@
       <model>All Weather IP67 WiFi 7 AP with 6 spatial streams, integrated directional super antenna, and articulation mounting bracket</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="7"/>
+        <availability available="yes" storeId="PP11" stockCount="7"/>
       </availabilities>
       <price>165600</price>
     </offer>
@@ -3039,7 +3039,7 @@
       <model>Ceiling-mounted 6-stream WiFi7 AP with 1/2.5/5/10GbE support</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="43"/>
+        <availability available="yes" storeId="PP11" stockCount="43"/>
       </availabilities>
       <price>111599</price>
     </offer>
@@ -3047,7 +3047,7 @@
       <model>Ceiling-mounted 8-stream WiFi7 AP with dedicated spectral scanning radio and 1/2.5/5/10GbE support</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="1"/>
+        <availability available="yes" storeId="PP11" stockCount="1"/>
       </availabilities>
       <price>171060</price>
     </offer>
@@ -3055,7 +3055,7 @@
       <model>Ubiquiti UniFi Access Door Hub</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="10"/>
+        <availability available="yes" storeId="PP11" stockCount="10"/>
       </availabilities>
       <price>108159</price>
     </offer>
@@ -3063,7 +3063,7 @@
       <model>UniFi Access Hub</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="3"/>
+        <availability available="yes" storeId="PP11" stockCount="3"/>
       </availabilities>
       <price>106021</price>
     </offer>
@@ -3071,7 +3071,7 @@
       <model>UniFi Access Reader Pro</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="39"/>
+        <availability available="yes" storeId="PP11" stockCount="39"/>
       </availabilities>
       <price>48500</price>
     </offer>
@@ -3079,7 +3079,7 @@
       <model>Wall mount for Professional and Long-Range Flagship WiFi access points</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="11"/>
+        <availability available="yes" storeId="PP11" stockCount="11"/>
       </availabilities>
       <price>18139</price>
     </offer>
@@ -3087,7 +3087,7 @@
       <model>AC-to-DC power adapter for UniFi switches, 210 W, 54V DC, white</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="2"/>
+        <availability available="yes" storeId="PP11" stockCount="2"/>
       </availabilities>
       <price>48161</price>
     </offer>
@@ -3095,7 +3095,7 @@
       <model>Stand Accessory for Cloud Key Gen2 Plus</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="6"/>
+        <availability available="yes" storeId="PP11" stockCount="6"/>
       </availabilities>
       <price>11495</price>
     </offer>
@@ -3103,7 +3103,7 @@
       <model>RJ45 - 1Gbps SFP Module, SFP to RJ45</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="8"/>
+        <availability available="yes" storeId="PP11" stockCount="8"/>
       </availabilities>
       <price>9846</price>
     </offer>
@@ -3111,7 +3111,7 @@
       <model>ESD protection for outdoor high-speed networks</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="46"/>
+        <availability available="yes" storeId="PP11" stockCount="46"/>
       </availabilities>
       <price>10488</price>
     </offer>
@@ -3119,7 +3119,7 @@
       <model>Arm Mount for Lite AP,</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="50"/>
+        <availability available="yes" storeId="PP11" stockCount="50"/>
       </availabilities>
       <price>12465</price>
     </offer>
@@ -3127,7 +3127,7 @@
       <model>Optical Module Multi-Mode, 10Gbps, 2-PACK</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="100"/>
+        <availability available="yes" storeId="PP11" stockCount="100"/>
       </availabilities>
       <price>21680</price>
     </offer>
@@ -3135,7 +3135,7 @@
       <model>Optical Module Multi-Mode, 1Gbps, 2-PACK</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="18"/>
+        <availability available="yes" storeId="PP11" stockCount="18"/>
       </availabilities>
       <price>9846</price>
     </offer>
@@ -3143,7 +3143,7 @@
       <model>Optical Module SFP28, 25Gbps, SR</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="38"/>
+        <availability available="yes" storeId="PP11" stockCount="38"/>
       </availabilities>
       <price>28227</price>
     </offer>
@@ -3151,7 +3151,7 @@
       <model>Optical Module Single-Mode Module, 10Gbps, 2-PACK</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="64"/>
+        <availability available="yes" storeId="PP11" stockCount="64"/>
       </availabilities>
       <price>49858</price>
     </offer>
@@ -3159,7 +3159,7 @@
       <model>Optical Module Single-Mode Module, 10Gbps, 2-PACK</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="33"/>
+        <availability available="yes" storeId="PP11" stockCount="33"/>
       </availabilities>
       <price>93799</price>
     </offer>
@@ -3167,7 +3167,7 @@
       <model>Optical Module Single-Mode Module, 1Gbps, BiDi, 2-PACK</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="51"/>
+        <availability available="yes" storeId="PP11" stockCount="51"/>
       </availabilities>
       <price>13386</price>
     </offer>
@@ -3175,7 +3175,7 @@
       <model>Adapter with 10 GbE support that delivers up to 90 W of PoE</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="30"/>
+        <availability available="yes" storeId="PP11" stockCount="30"/>
       </availabilities>
       <price>26450</price>
     </offer>
@@ -3183,7 +3183,7 @@
       <model>Adapter with 10 GbE support that delivers up to 60 W of PoE</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="120"/>
+        <availability available="yes" storeId="PP11" stockCount="120"/>
       </availabilities>
       <price>21728</price>
     </offer>
@@ -3191,7 +3191,7 @@
       <model>Adapter with 2.5 GbE support that delivers up to 30 W of PoE</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="184"/>
+        <availability available="yes" storeId="PP11" stockCount="184"/>
       </availabilities>
       <price>10258</price>
     </offer>
@@ -3199,7 +3199,7 @@
       <model>Antenna and stand accessory kit that provides omnidirectional, extended range coverage for Swiss Army Knife Ultra</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="5"/>
+        <availability available="yes" storeId="PP11" stockCount="5"/>
       </availabilities>
       <price>10622</price>
     </offer>
@@ -3207,7 +3207,7 @@
       <model>Antenna accessory that provides 90-degree directional, extended range coverage for Swiss Army Knife Ultra</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="74"/>
+        <availability available="yes" storeId="PP11" stockCount="74"/>
       </availabilities>
       <price>22165</price>
     </offer>
@@ -3215,7 +3215,7 @@
       <model>UniFi AC Mesh, EU</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="1"/>
+        <availability available="yes" storeId="PP11" stockCount="1"/>
       </availabilities>
       <price>51556</price>
     </offer>
@@ -3223,7 +3223,7 @@
       <model>UniFi Access Point, AC PRO 5 pack</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="1"/>
+        <availability available="yes" storeId="PP11" stockCount="1"/>
       </availabilities>
       <price>346581</price>
     </offer>
@@ -3231,7 +3231,7 @@
       <model>UniFi Access Point, AC PRO, EU</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="66"/>
+        <availability available="yes" storeId="PP11" stockCount="66"/>
       </availabilities>
       <price>80025</price>
     </offer>
@@ -3239,7 +3239,7 @@
       <model>Powerful multi-WAN UniFi Cloud Gateway with remote SIM support, featuring 10GbE, 2.5GbE PoE+ and 10G PoE++ output, microSD storage options, a full suite of advanced routing features, and complete UniFi application support</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="2"/>
+        <availability available="yes" storeId="PP11" stockCount="2"/>
       </availabilities>
       <price>347760</price>
     </offer>
@@ -3247,7 +3247,7 @@
       <model>Powerful multi-WAN UniFi Cloud Gateway with 2.5 Gbps throughput, a complete suite of advanced routing and security features, and full UniFi application support, 512GB SSD pre-installed</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="23"/>
+        <availability available="yes" storeId="PP11" stockCount="23"/>
       </availabilities>
       <price>162427</price>
     </offer>
@@ -3255,7 +3255,7 @@
       <model>Compact UniFi Console with a pre-installed 1 TB SSD designed to run the full UniFi application suite</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="28"/>
+        <availability available="yes" storeId="PP11" stockCount="28"/>
       </availabilities>
       <price>144627</price>
     </offer>
@@ -3263,7 +3263,7 @@
       <model>Plug-and-play, wireless bridging PoE adapter with integrated UniFi WiFi Auto-Link</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="10"/>
+        <availability available="yes" storeId="PP11" stockCount="10"/>
       </availabilities>
       <price>58006</price>
     </offer>
@@ -3271,7 +3271,7 @@
       <model>1U Rackmount 10Gbps UniFi Multi-Application System with 3.5" HDD Expansion and 8 Port Switch</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="7"/>
+        <availability available="yes" storeId="PP11" stockCount="7"/>
       </availabilities>
       <price>240948</price>
     </offer>
@@ -3279,7 +3279,7 @@
       <model>UniFi Dream Machine Pro Max</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="10"/>
+        <availability available="yes" storeId="PP11" stockCount="10"/>
       </availabilities>
       <price>363814</price>
     </offer>
@@ -3287,7 +3287,7 @@
       <model>Space-efficient UniFi OS Console with integrated hi-density POE switching</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="1"/>
+        <availability available="yes" storeId="PP11" stockCount="1"/>
       </availabilities>
       <price>606056</price>
     </offer>
@@ -3295,7 +3295,7 @@
       <model>UniFi Protect HDMI Live View Appliance</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="6"/>
+        <availability available="yes" storeId="PP11" stockCount="6"/>
       </availabilities>
       <price>121105</price>
     </offer>
@@ -3303,7 +3303,7 @@
       <model>UISP Connector RJ45 Grounded, 20-pack</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="40"/>
+        <availability available="yes" storeId="PP11" stockCount="40"/>
       </availabilities>
       <price>12125</price>
     </offer>
@@ -3311,7 +3311,7 @@
       <model>UISP Connector RJ45 Shielded, 100-pack</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="1"/>
+        <availability available="yes" storeId="PP11" stockCount="1"/>
       </availabilities>
       <price>12416</price>
     </offer>
@@ -3319,7 +3319,7 @@
       <model>UISP console with an integrated, multi-gigabit Ethernet gateway</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="1"/>
+        <availability available="yes" storeId="PP11" stockCount="1"/>
       </availabilities>
       <price>180566</price>
     </offer>
@@ -3327,7 +3327,7 @@
       <model>6GHz 1m dish with 30dBi gain and radio direct connect</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="10"/>
+        <availability available="yes" storeId="PP11" stockCount="10"/>
       </availabilities>
       <price>114494</price>
     </offer>
@@ -3335,7 +3335,7 @@
       <model>Gigabit, PoE router for MicroPoP applications</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="3"/>
+        <availability available="yes" storeId="PP11" stockCount="3"/>
       </availabilities>
       <price>92490</price>
     </offer>
@@ -3343,7 +3343,7 @@
       <model>10GbE Ethernet router for ISP application</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="3"/>
+        <availability available="yes" storeId="PP11" stockCount="3"/>
       </availabilities>
       <price>339403</price>
     </offer>
@@ -3351,7 +3351,7 @@
       <model>24-Port PoE Gigabit Switch with SFP+</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="1"/>
+        <availability available="yes" storeId="PP11" stockCount="1"/>
       </availabilities>
       <price>281252</price>
     </offer>
@@ -3359,7 +3359,7 @@
       <model>Incredibly compact indoor/outdoor PoE access point with flexible mounting support and long-range antenna options</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="314"/>
+        <availability available="yes" storeId="PP11" stockCount="314"/>
       </availabilities>
       <price>45784</price>
     </offer>
@@ -3367,7 +3367,7 @@
       <model>2U rack-mount NAS with (8) 2.5/3.5" drive bays, high-availability 10 Gbps networking, USB-C connectivity, expandable NVMe storage, and 16GB DDR memory, designed for large-scale file storage and sharing</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="2"/>
+        <availability available="yes" storeId="PP11" stockCount="2"/>
       </availabilities>
       <price>479872</price>
     </offer>
@@ -3375,7 +3375,7 @@
       <model>UniFi Drive managed 2U NAS with 7xHDD and 10Gbps support</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="6"/>
+        <availability available="yes" storeId="PP11" stockCount="6"/>
       </availabilities>
       <price>315606</price>
     </offer>
@@ -3383,7 +3383,7 @@
       <model>UniFi 4Bay Network Video Recorder</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="1"/>
+        <availability available="yes" storeId="PP11" stockCount="1"/>
       </availabilities>
       <price>182215</price>
     </offer>
@@ -3391,7 +3391,7 @@
       <model>UniFi Protect 7Bay Network Video Recorder</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="2"/>
+        <availability available="yes" storeId="PP11" stockCount="2"/>
       </availabilities>
       <price>306811</price>
     </offer>
@@ -3399,7 +3399,7 @@
       <model>UniFi Wireless plug and play notification and alarm speaker device</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="30"/>
+        <availability available="yes" storeId="PP11" stockCount="30"/>
       </availabilities>
       <price>35939</price>
     </offer>
@@ -3407,7 +3407,7 @@
       <model>UniFi managed 1.5 KVA rackmount uninterruptible power supply with 8 outlets</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="2"/>
+        <availability available="yes" storeId="PP11" stockCount="2"/>
       </availabilities>
       <price>183218</price>
     </offer>
@@ -3415,7 +3415,7 @@
       <model>Ubiquiti UniFi Switch, 24 Port, EU</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="12"/>
+        <availability available="yes" storeId="PP11" stockCount="12"/>
       </availabilities>
       <price>112716</price>
     </offer>
@@ -3423,7 +3423,7 @@
       <model>8-Port Fully Managed Gigabit Switch with 4 IEEE 802.3af Includes 60W Power Supply, EU</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="20"/>
+        <availability available="yes" storeId="PP11" stockCount="20"/>
       </availabilities>
       <price>61838</price>
     </offer>
@@ -3431,7 +3431,7 @@
       <model>UniFi 16Port Gigabit Switch with PoE and SFP</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="3"/>
+        <availability available="yes" storeId="PP11" stockCount="3"/>
       </availabilities>
       <price>178756</price>
     </offer>
@@ -3439,7 +3439,7 @@
       <model>UniFi 24Port Gigabit Switch with SFP</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="11"/>
+        <availability available="yes" storeId="PP11" stockCount="11"/>
       </availabilities>
       <price>135516</price>
     </offer>
@@ -3447,7 +3447,7 @@
       <model>UniFi 48Port Gigabit Switch with SFP</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="6"/>
+        <availability available="yes" storeId="PP11" stockCount="6"/>
       </availabilities>
       <price>229793</price>
     </offer>
@@ -3455,7 +3455,7 @@
       <model>UniFi 48Port Gigabit Switch with PoE and SFP</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="5"/>
+        <availability available="yes" storeId="PP11" stockCount="5"/>
       </availabilities>
       <price>351670</price>
     </offer>
@@ -3463,7 +3463,7 @@
       <model>UniFi 8Port 10 Gigabit SFP+ Aggregation Switch</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="9"/>
+        <availability available="yes" storeId="PP11" stockCount="9"/>
       </availabilities>
       <price>159252</price>
     </offer>
@@ -3471,7 +3471,7 @@
       <model>UniFi 48 port 2.5GbE POE switch with SFP+ uplink</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="7"/>
+        <availability available="yes" storeId="PP11" stockCount="7"/>
       </availabilities>
       <price>880469</price>
     </offer>
@@ -3479,7 +3479,7 @@
       <model>Ubiquiti UniFi 8 port 2.5GbE POE switch with SFP+ uplink</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="2"/>
+        <availability available="yes" storeId="PP11" stockCount="2"/>
       </availabilities>
       <price>261656</price>
     </offer>
@@ -3487,7 +3487,7 @@
       <model>UniFi 24 port 10GbE switch with SFP28 uplink</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="2"/>
+        <availability available="yes" storeId="PP11" stockCount="2"/>
       </availabilities>
       <price>698012</price>
     </offer>
@@ -3495,7 +3495,7 @@
       <model>UniFi Indoor/outdoor 5Port Poe Gigabit Switch with 802.3bt Input Power Support</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="3"/>
+        <availability available="yes" storeId="PP11" stockCount="3"/>
       </availabilities>
       <price>57764</price>
     </offer>
@@ -3503,7 +3503,7 @@
       <model>Compact, 5-port 2.5G switch with that can be powered with PoE or a USB-C adapter</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="15"/>
+        <availability available="yes" storeId="PP11" stockCount="15"/>
       </availabilities>
       <price>30222</price>
     </offer>
@@ -3511,7 +3511,7 @@
       <model>Flexible, 8-port 2.5G switch with a 10G RJ45/SFP+ combo uplink port that can be powered with PoE+ or a USB-C adapter</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="12"/>
+        <availability available="yes" storeId="PP11" stockCount="12"/>
       </availabilities>
       <price>93610</price>
     </offer>
@@ -3519,7 +3519,7 @@
       <model>Flexible, 8-port 2.5G PoE++ switch with a 10G RJ45/SFP+ combo uplink port that can be powered with PoE++ or an AC adapter</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="36"/>
+        <availability available="yes" storeId="PP11" stockCount="36"/>
       </availabilities>
       <price>116932</price>
     </offer>
@@ -3527,7 +3527,7 @@
       <model>UniFi Compact 5Port Gigabit Desktop Switch</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="19"/>
+        <availability available="yes" storeId="PP11" stockCount="19"/>
       </availabilities>
       <price>16836</price>
     </offer>
@@ -3535,7 +3535,7 @@
       <model>UniFi Desktop 16Port Gigabit Switch with PoE</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="49"/>
+        <availability available="yes" storeId="PP11" stockCount="49"/>
       </availabilities>
       <price>120704</price>
     </offer>
@@ -3543,7 +3543,7 @@
       <model>UniFi Low-cost Desktop 8Port Gigabit Switch with POE</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="48"/>
+        <availability available="yes" storeId="PP11" stockCount="48"/>
       </availabilities>
       <price>65734</price>
     </offer>
@@ -3551,7 +3551,7 @@
       <model>UniFi Professional 24Port Gigabit Switch with Layer3 Features and SFP+</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="5"/>
+        <availability available="yes" storeId="PP11" stockCount="5"/>
       </availabilities>
       <price>222421</price>
     </offer>
@@ -3559,7 +3559,7 @@
       <model>UniFi 24Port Gigabit Switch with 802.3bt PoE, Layer3 Features and SFP+</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="7"/>
+        <availability available="yes" storeId="PP11" stockCount="7"/>
       </availabilities>
       <price>412068</price>
     </offer>
@@ -3567,7 +3567,7 @@
       <model>UniFi 48Port Gigabit Switch with 802.3bt PoE, Layer3 Features and SFP+</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="6"/>
+        <availability available="yes" storeId="PP11" stockCount="6"/>
       </availabilities>
       <price>621916</price>
     </offer>
@@ -3575,7 +3575,7 @@
       <model>UniFi 8 port GbE POE++ switch with SFP+ uplink</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="7"/>
+        <availability available="yes" storeId="PP11" stockCount="7"/>
       </availabilities>
       <price>170429</price>
     </offer>
@@ -3583,7 +3583,7 @@
       <model>UniFi 28 Fiber Ports 10 Gigabit Aggregation Switch</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="1"/>
+        <availability available="yes" storeId="PP11" stockCount="1"/>
       </availabilities>
       <price>545528</price>
     </offer>
@@ -3591,7 +3591,7 @@
       <model>Professional-grade, Layer 3 Etherlighting switch with (2) 10 GbE, (22) 2.5 GbE, and (4) 10G SFP+ ports</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="6"/>
+        <availability available="yes" storeId="PP11" stockCount="6"/>
       </availabilities>
       <price>347891</price>
     </offer>
@@ -3599,7 +3599,7 @@
       <model>Professional-grade, Layer 3 Etherlighting switch with (2) 10 GbE PoE++, (22) 2.5 GbE PoE++, and (4) 10G SFP+ ports</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="3"/>
+        <availability available="yes" storeId="PP11" stockCount="3"/>
       </availabilities>
       <price>567208</price>
     </offer>
@@ -3607,7 +3607,7 @@
       <model>UniFi Layer 3 Etherlighting switch with (12) GbE, (4) 2.5 GbE, and (2) 10G SFP+ ports</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="12"/>
+        <availability available="yes" storeId="PP11" stockCount="12"/>
       </availabilities>
       <price>159808</price>
     </offer>
@@ -3615,7 +3615,7 @@
       <model>UniFi 24 port multi-gigabit switch, with layer3 features and etherlighting</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="3"/>
+        <availability available="yes" storeId="PP11" stockCount="3"/>
       </availabilities>
       <price>246429</price>
     </offer>
@@ -3623,7 +3623,7 @@
       <model>UniFi 24 port multi-gigabit PoE++ switch, with layer3 features and etherlighting</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="8"/>
+        <availability available="yes" storeId="PP11" stockCount="8"/>
       </availabilities>
       <price>468326</price>
     </offer>
@@ -3631,7 +3631,7 @@
       <model>UniFi 48 port multi-gigabit switch, with layer3 features and etherlighting</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="10"/>
+        <availability available="yes" storeId="PP11" stockCount="10"/>
       </availabilities>
       <price>383732</price>
     </offer>
@@ -3639,7 +3639,7 @@
       <model>UniFi 48 port multi-gigabit PoE++ switch, with layer3 features and etherlighting</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="9"/>
+        <availability available="yes" storeId="PP11" stockCount="9"/>
       </availabilities>
       <price>751502</price>
     </offer>
@@ -3647,7 +3647,7 @@
       <model>1U, professional-grade 10-port Layer 3 Etherlighting switch with (10) 10 GbE PoE++ and (2) 10G SFP+ ports</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="12"/>
+        <availability available="yes" storeId="PP11" stockCount="12"/>
       </availabilities>
       <price>421498</price>
     </offer>
@@ -3655,7 +3655,7 @@
       <model>Professional-grade, 24-port Layer 3 Etherlightingв„ў switch with (16) 2.5 GbE, (32) 10 GbE, and (4) 25G SFP28 ports</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="2"/>
+        <availability available="yes" storeId="PP11" stockCount="2"/>
       </availabilities>
       <price>653062</price>
     </offer>
@@ -3663,7 +3663,7 @@
       <model>Professional-grade, 24-port Layer 3 Etherlightingв„ў switch with (8) 2.5 GbE PoE++, (16) 10 GbE PoE++, and (2) 25G SFP28 ports</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="4"/>
+        <availability available="yes" storeId="PP11" stockCount="4"/>
       </availabilities>
       <price>1062922</price>
     </offer>
@@ -3671,7 +3671,7 @@
       <model>Professional-grade, 48-port Layer 3 Etherlighting switch with (16) 2.5 GbE, (32) 10 GbE, and (4) 25G SFP28 ports</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="3"/>
+        <availability available="yes" storeId="PP11" stockCount="3"/>
       </availabilities>
       <price>1179578</price>
     </offer>
@@ -3679,7 +3679,7 @@
       <model>Compact desktop/wall-mountable, professional-grade 8-port Layer 3 Etherlightingв„ў switch with (8) 10 GbE PoE++ and (2) 10G SFP+ ports</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="4"/>
+        <availability available="yes" storeId="PP11" stockCount="4"/>
       </availabilities>
       <price>301428</price>
     </offer>
@@ -3687,7 +3687,7 @@
       <model>Professional-grade 32-port, Layer 3 Etherlightingв„ў switch for high-capacity 25G SFP28 connections</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="5"/>
+        <availability available="yes" storeId="PP11" stockCount="5"/>
       </availabilities>
       <price>1472046</price>
     </offer>
@@ -3695,7 +3695,7 @@
       <model>UniFi 8 port GbE PoE+ Switch powered by PoE ++ input</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="20"/>
+        <availability available="yes" storeId="PP11" stockCount="20"/>
       </availabilities>
       <price>60168</price>
     </offer>
@@ -3703,7 +3703,7 @@
       <model>UniFi 8 port GbE PoE+ Switch powered by PoE ++input, 210W power adapter included</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="12"/>
+        <availability available="yes" storeId="PP11" stockCount="12"/>
       </availabilities>
       <price>117392</price>
     </offer>
@@ -3711,7 +3711,7 @@
       <model>UniFi 8 port GbE PoE+ Switch powered by PoE ++ input, 60W power adapter included</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="29"/>
+        <availability available="yes" storeId="PP11" stockCount="29"/>
       </availabilities>
       <price>83122</price>
     </offer>
@@ -3719,7 +3719,7 @@
       <model>UniFi Talk 5" touchscreen phone with HD voice handset and UniFi application integrations</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="13"/>
+        <availability available="yes" storeId="PP11" stockCount="13"/>
       </availabilities>
       <price>121026</price>
     </offer>
@@ -3727,7 +3727,7 @@
       <model>360 degree overhead view camera designed for computer vision applications</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="1"/>
+        <availability available="yes" storeId="PP11" stockCount="1"/>
       </availabilities>
       <price>243810</price>
     </offer>
@@ -3735,7 +3735,7 @@
       <model>Indoor/outdoor 4K PoE camera with 3x optical zoom and long-distance smart detection capability</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="4"/>
+        <availability available="yes" storeId="PP11" stockCount="4"/>
       </availabilities>
       <price>292698</price>
     </offer>
@@ -3743,7 +3743,7 @@
       <model>UniFi Video Camera, G3, Flex</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="10"/>
+        <availability available="yes" storeId="PP11" stockCount="10"/>
       </availabilities>
       <price>41613</price>
     </offer>
@@ -3751,7 +3751,7 @@
       <model>4MP UniFi Protect Camera for ceiling mount applications</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="39"/>
+        <availability available="yes" storeId="PP11" stockCount="39"/>
       </availabilities>
       <price>104954</price>
     </offer>
@@ -3759,7 +3759,7 @@
       <model>4MP UniFi Protect Camera for ceiling mount applications, 3 pack</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="6"/>
+        <availability available="yes" storeId="PP11" stockCount="6"/>
       </availabilities>
       <price>303271</price>
     </offer>
@@ -3767,7 +3767,7 @@
       <model>HD streaming Doorbell Camera with built-in display and UniFi Protect Controller Management</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="37"/>
+        <availability available="yes" storeId="PP11" stockCount="37"/>
       </availabilities>
       <price>109804</price>
     </offer>
@@ -3775,7 +3775,7 @@
       <model>UVC-G4-Doorbell and UVC-G4 Doorbell Pro Power Supply</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="27"/>
+        <availability available="yes" storeId="PP11" stockCount="27"/>
       </availabilities>
       <price>15957</price>
     </offer>
@@ -3783,7 +3783,7 @@
       <model>Plug-and-play wireless camera with 4MP resolution and wideangle lens</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="10"/>
+        <availability available="yes" storeId="PP11" stockCount="10"/>
       </availabilities>
       <price>63632</price>
     </offer>
@@ -3791,7 +3791,7 @@
       <model>Professional Indoor/Outdoor, 4K Video, 3x Optical Zoom, and POE support</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="7"/>
+        <availability available="yes" storeId="PP11" stockCount="7"/>
       </availabilities>
       <price>246623</price>
     </offer>
@@ -3799,7 +3799,7 @@
       <model>UniFi Next-gen 2K HD PoE camera that can be deployed indoors or outside</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="24"/>
+        <availability available="yes" storeId="PP11" stockCount="24"/>
       </availabilities>
       <price>73866</price>
     </offer>
@@ -3807,7 +3807,7 @@
       <model>Next-gen 2K HD PoE ceiling camera designed for high-resolution, overhead surveillance</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="39"/>
+        <availability available="yes" storeId="PP11" stockCount="39"/>
       </availabilities>
       <price>106264</price>
     </offer>
@@ -3815,7 +3815,7 @@
       <model>Next-gen 2K HD PoE ceiling camera with enhanced dynamic range and low-light performance, 3-pack</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="4"/>
+        <availability available="yes" storeId="PP11" stockCount="4"/>
       </availabilities>
       <price>308606</price>
     </offer>
@@ -3823,7 +3823,7 @@
       <model>Next-gen 2K HD PoE camera designed for indoor/outdoor deployment</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="10"/>
+        <availability available="yes" storeId="PP11" stockCount="10"/>
       </availabilities>
       <price>76970</price>
     </offer>
@@ -3831,7 +3831,7 @@
       <model>Full-weatherproof, ultra-fast 2K 4MP PTZ camera featuring optical zoom and flexible mounting options</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="28"/>
+        <availability available="yes" storeId="PP11" stockCount="28"/>
       </availabilities>
       <price>162524</price>
     </offer>
@@ -3839,7 +3839,7 @@
       <model>All-weather 4K PoE camera with an ultra-wide viewing angle and long-range IR night vision, white</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="3"/>
+        <availability available="yes" storeId="PP11" stockCount="3"/>
       </availabilities>
       <price>124430</price>
     </offer>
@@ -3847,7 +3847,7 @@
       <model>Plug &amp; play scalable WiFi6 mesh system with integrated UniFi Gateway and up to 1500+ sqft coverage</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="20"/>
+        <availability available="yes" storeId="PP11" stockCount="20"/>
       </availabilities>
       <price>72799</price>
     </offer>
@@ -3855,7 +3855,7 @@
       <model>UniFi Next-Generation Gateway Professional</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="3"/>
+        <availability available="yes" storeId="PP11" stockCount="3"/>
       </availabilities>
       <price>277760</price>
     </offer>
@@ -3863,7 +3863,7 @@
       <model>60GHz AP featuring full-duplex 1Gbps throughput, 5km+ range, and 16 client capacity</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="5"/>
+        <availability available="yes" storeId="PP11" stockCount="5"/>
       </availabilities>
       <price>294783</price>
     </offer>
@@ -3871,7 +3871,7 @@
       <model>60GHz+5GHz multipoint base station with 90 degree sectoral coverage, 15 client capacity, and 2.7Gbps symmetrical speed</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="4"/>
+        <availability available="yes" storeId="PP11" stockCount="4"/>
       </availabilities>
       <price>279166</price>
     </offer>
@@ -3879,7 +3879,7 @@
       <model>60 GHz and 5 GHz client with 1 Gbps symmetrical speed and 1+ km range</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="4"/>
+        <availability available="yes" storeId="PP11" stockCount="4"/>
       </availabilities>
       <price>104081</price>
     </offer>
@@ -3887,7 +3887,7 @@
       <model>Lure VBM108</model>
       <brand>Varmilo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="1"/>
+        <availability available="yes" storeId="PP11" stockCount="1"/>
       </availabilities>
       <price>79972</price>
     </offer>
@@ -3895,7 +3895,7 @@
       <model>Lure VBM108</model>
       <brand>Varmilo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="3"/>
+        <availability available="yes" storeId="PP11" stockCount="3"/>
       </availabilities>
       <price>86522</price>
     </offer>
@@ -3903,7 +3903,7 @@
       <model>VEM87</model>
       <brand>Varmilo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="2"/>
+        <availability available="yes" storeId="PP11" stockCount="2"/>
       </availabilities>
       <price>76380</price>
     </offer>
@@ -3911,7 +3911,7 @@
       <model>VEM87</model>
       <brand>Varmilo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="1"/>
+        <availability available="yes" storeId="PP11" stockCount="1"/>
       </availabilities>
       <price>57503</price>
     </offer>
@@ -3919,7 +3919,7 @@
       <model>VEM87</model>
       <brand>Varmilo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="2"/>
+        <availability available="yes" storeId="PP11" stockCount="2"/>
       </availabilities>
       <price>74176</price>
     </offer>
@@ -3927,7 +3927,7 @@
       <model>VEM87</model>
       <brand>Varmilo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="2"/>
+        <availability available="yes" storeId="PP11" stockCount="2"/>
       </availabilities>
       <price>69829</price>
     </offer>
@@ -3935,7 +3935,7 @@
       <model>VEM87</model>
       <brand>Varmilo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="1"/>
+        <availability available="yes" storeId="PP11" stockCount="1"/>
       </availabilities>
       <price>61812</price>
     </offer>
@@ -3943,7 +3943,7 @@
       <model>VEM108</model>
       <brand>Varmilo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="2"/>
+        <availability available="yes" storeId="PP11" stockCount="2"/>
       </availabilities>
       <price>83616</price>
     </offer>
@@ -3951,7 +3951,7 @@
       <model>VEM108</model>
       <brand>Varmilo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="3"/>
+        <availability available="yes" storeId="PP11" stockCount="3"/>
       </availabilities>
       <price>83616</price>
     </offer>
@@ -3959,7 +3959,7 @@
       <model>VEM108</model>
       <brand>Varmilo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="5"/>
+        <availability available="yes" storeId="PP11" stockCount="5"/>
       </availabilities>
       <price>71834</price>
     </offer>
@@ -3967,7 +3967,7 @@
       <model>VEM108</model>
       <brand>Varmilo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="1"/>
+        <availability available="yes" storeId="PP11" stockCount="1"/>
       </availabilities>
       <price>63693</price>
     </offer>
@@ -3975,7 +3975,7 @@
       <model>VEM108</model>
       <brand>Varmilo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="1"/>
+        <availability available="yes" storeId="PP11" stockCount="1"/>
       </availabilities>
       <price>68075</price>
     </offer>
@@ -3983,7 +3983,7 @@
       <model>VEM108</model>
       <brand>Varmilo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="3"/>
+        <availability available="yes" storeId="PP11" stockCount="3"/>
       </availabilities>
       <price>59969</price>
     </offer>
@@ -3991,7 +3991,7 @@
       <model>VEM108</model>
       <brand>Varmilo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="4"/>
+        <availability available="yes" storeId="PP11" stockCount="4"/>
       </availabilities>
       <price>69829</price>
     </offer>
@@ -3999,7 +3999,7 @@
       <model>VEM108</model>
       <brand>Varmilo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="5"/>
+        <availability available="yes" storeId="PP11" stockCount="5"/>
       </availabilities>
       <price>59956</price>
     </offer>
@@ -4007,7 +4007,7 @@
       <model>VEM108</model>
       <brand>Varmilo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="2"/>
+        <availability available="yes" storeId="PP11" stockCount="2"/>
       </availabilities>
       <price>71795</price>
     </offer>
@@ -4015,7 +4015,7 @@
       <model>VEM108</model>
       <brand>Varmilo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="3"/>
+        <availability available="yes" storeId="PP11" stockCount="3"/>
       </availabilities>
       <price>71795</price>
     </offer>
@@ -4023,7 +4023,7 @@
       <model>VEM108</model>
       <brand>Varmilo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="1"/>
+        <availability available="yes" storeId="PP11" stockCount="1"/>
       </availabilities>
       <price>71995</price>
     </offer>
@@ -4031,7 +4031,7 @@
       <model>VEM108</model>
       <brand>Varmilo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="2"/>
+        <availability available="yes" storeId="PP11" stockCount="2"/>
       </availabilities>
       <price>61831</price>
     </offer>
@@ -4039,7 +4039,7 @@
       <model>VEM108</model>
       <brand>Varmilo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="2"/>
+        <availability available="yes" storeId="PP11" stockCount="2"/>
       </availabilities>
       <price>61831</price>
     </offer>
@@ -4047,7 +4047,7 @@
       <model>VEM108</model>
       <brand>Varmilo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="4"/>
+        <availability available="yes" storeId="PP11" stockCount="4"/>
       </availabilities>
       <price>71995</price>
     </offer>
@@ -4055,7 +4055,7 @@
       <model>VEM108</model>
       <brand>Varmilo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="2"/>
+        <availability available="yes" storeId="PP11" stockCount="2"/>
       </availabilities>
       <price>86205</price>
     </offer>
@@ -4063,7 +4063,7 @@
       <model>VEM108</model>
       <brand>Varmilo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="2"/>
+        <availability available="yes" storeId="PP11" stockCount="2"/>
       </availabilities>
       <price>71995</price>
     </offer>
@@ -4071,7 +4071,7 @@
       <model>VEM108</model>
       <brand>Varmilo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="2"/>
+        <availability available="yes" storeId="PP11" stockCount="2"/>
       </availabilities>
       <price>61869</price>
     </offer>
@@ -4079,7 +4079,7 @@
       <model>VEM108</model>
       <brand>Varmilo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="2"/>
+        <availability available="yes" storeId="PP11" stockCount="2"/>
       </availabilities>
       <price>61869</price>
     </offer>
@@ -4087,7 +4087,7 @@
       <model>VEM108</model>
       <brand>Varmilo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="2"/>
+        <availability available="yes" storeId="PP11" stockCount="2"/>
       </availabilities>
       <price>70057</price>
     </offer>
@@ -4095,7 +4095,7 @@
       <model>VEM108</model>
       <brand>Varmilo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="1"/>
+        <availability available="yes" storeId="PP11" stockCount="1"/>
       </availabilities>
       <price>69829</price>
     </offer>
@@ -4103,7 +4103,7 @@
       <model>VEM108</model>
       <brand>Varmilo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="2"/>
+        <availability available="yes" storeId="PP11" stockCount="2"/>
       </availabilities>
       <price>68075</price>
     </offer>
@@ -4111,7 +4111,7 @@
       <model>Minilo VXT67 HOTSWAP</model>
       <brand>Varmilo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="2"/>
+        <availability available="yes" storeId="PP11" stockCount="2"/>
       </availabilities>
       <price>46973</price>
     </offer>
@@ -4119,7 +4119,7 @@
       <model>Minilo VXT67 HOTSWAP</model>
       <brand>Varmilo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP_SDS" stockCount="2"/>
+        <availability available="yes" storeId="PP11" stockCount="2"/>
       </availabilities>
       <price>46973</price>
     </offer>
