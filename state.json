@@ -1,0 +1,3100 @@
+{
+ "last_message_id": "<02cf01dd87ad$aaac8d70$0005a850$@sdcit.com>",
+ "last_file": "прайс0912.xlsx",
+ "last_email_date": "2026-12-09T12:19:38+05:00",
+ "built_at": "2026-12-09T13:56:03.025026+00:00",
+ "in_stock": 515,
+ "out_of_stock": 0,
+ "known": [
+  {
+   "sku": "12SA000KRU",
+   "brand": "Lenovo",
+   "name": "Моноблок LENOVO THINKCENTRE NEO 50A 27 GEN 5 (12SA000-KRU) i5-13420H 16GB 512GB",
+   "price": 555450
+  },
+  {
+   "sku": "12SA000PRU",
+   "brand": "Lenovo",
+   "name": "Моноблок Lenovo ThinkCentre neo 50a 27 Gen 5 i5-13420H 8GB 512GB",
+   "price": 472500
+  },
+  {
+   "sku": "12SA0028RU",
+   "brand": "Lenovo",
+   "name": "12SA0028RU Моноблок Lenovo ThinkCentre neo 50a 27 Gen 5 Core 7 240H 16GB 512GB Intel Graphics",
+   "price": 632100
+  },
+  {
+   "sku": "12SAZD1VWW",
+   "brand": "Lenovo",
+   "name": "Моноблок LenovoThinkCentre neo 50a 27 Gen 5",
+   "price": 479655
+  },
+  {
+   "sku": "12SC00GXGW",
+   "brand": "Lenovo",
+   "name": "12SC00GXGW Моноблок Lenovo ThinkCentre neo 50a 24 Gen 5 Core i5-13420H 8GB 512GB UHD Graphics",
+   "price": 464100
+  },
+  {
+   "sku": "12UAS0YG00",
+   "brand": "Lenovo",
+   "name": "Системный блок Lenovo ThinkCentre Neo 50t Gen 5",
+   "price": 488905
+  },
+  {
+   "sku": "13QF0038GV",
+   "brand": "Lenovo",
+   "name": "13QF0038GV Моноблок Lenovo ThinkCentre neo 50a 27 Gen 6 Core Ultra 7 256V 16GB 512GB Arc Graphics 140V",
+   "price": 493500
+  },
+  {
+   "sku": "2020120032100820",
+   "brand": "Havit",
+   "name": "Наушники Havit беспроводные H670BT / Silver",
+   "price": 19964
+  },
+  {
+   "sku": "2020120032101190",
+   "brand": "Havit",
+   "name": "Наушники Havit беспроводные H635BT / Grey",
+   "price": 10718
+  },
+  {
+   "sku": "2020120032102810",
+   "brand": "Havit",
+   "name": "Наушники Havit беспроводные H670BT / Green",
+   "price": 19964
+  },
+  {
+   "sku": "202012003211446",
+   "brand": "Havit",
+   "name": "Наушники Havit беспроводные H633BT / Black",
+   "price": 4554
+  },
+  {
+   "sku": "202012003292659",
+   "brand": "Havit",
+   "name": "Наушники Havit беспроводные H630BT / Butter",
+   "price": 5336
+  },
+  {
+   "sku": "202012003294762",
+   "brand": "Havit",
+   "name": "Наушники Havit беспроводные H633BT / Blue",
+   "price": 4554
+  },
+  {
+   "sku": "202012003294763",
+   "brand": "Havit",
+   "name": "Наушники Havit беспроводные H633BT / Beige",
+   "price": 4554
+  },
+  {
+   "sku": "202012003294764",
+   "brand": "Havit",
+   "name": "Наушники Havit беспроводные H630BT PRO / Black",
+   "price": 9982
+  },
+  {
+   "sku": "202012003299392",
+   "brand": "Havit",
+   "name": "Наушники Havit беспроводные H612BT PRO / Beige",
+   "price": 5796
+  },
+  {
+   "sku": "203012003900002",
+   "brand": "Havit",
+   "name": "Наушники Havit проводные Fuxi-H5d/ Black",
+   "price": 4968
+  },
+  {
+   "sku": "203012003900030",
+   "brand": "Havit",
+   "name": "Наушники Havit проводные Fuxi-H5d / White+Black",
+   "price": 4968
+  },
+  {
+   "sku": "203012003902796",
+   "brand": "Havit",
+   "name": "Наушники Havit проводные H2002P Black+Ochre",
+   "price": 14582
+  },
+  {
+   "sku": "203012003993994",
+   "brand": "Havit",
+   "name": "Наушники Havit проводные H2038U/ White+Black",
+   "price": 7866
+  },
+  {
+   "sku": "203012003994895",
+   "brand": "Havit",
+   "name": "Наушники Havit проводные H2040d/ Black",
+   "price": 4002
+  },
+  {
+   "sku": "203012003995566",
+   "brand": "Havit",
+   "name": "Наушники Havit проводные H2042d/Black",
+   "price": 4738
+  },
+  {
+   "sku": "2030120040102050",
+   "brand": "Havit",
+   "name": "Наушники Havit Fuxi-H3 Plus / black / 2030120040102052 Plus; Gaming series-2.4G Gaming headphone",
+   "price": 12604
+  },
+  {
+   "sku": "203012004097105",
+   "brand": "Havit",
+   "name": "Наушники Havit проводные Fuxi-H7 / White+Black",
+   "price": 18446
+  },
+  {
+   "sku": "203012004097887",
+   "brand": "Havit",
+   "name": "Наушники Havit проводные Fuxi-H7 / Black",
+   "price": 18446
+  },
+  {
+   "sku": "203015004501111",
+   "brand": "Havit",
+   "name": "Клавиатура Havit KB903L / white / 203015004501111; Gaming series-Gaming keyboard",
+   "price": 8740
+  },
+  {
+   "sku": "203015004501210",
+   "brand": "Havit",
+   "name": "Клавиатура Havit KB903L / black / 203015004501210",
+   "price": 8740
+  },
+  {
+   "sku": "2030150045100880",
+   "brand": "Havit",
+   "name": "Клавиатура Havit KB922L / white / 2030150045100881; Gaming series-Gaming keyboard",
+   "price": 11960
+  },
+  {
+   "sku": "2030150045101030",
+   "brand": "Havit",
+   "name": "Клавиатура Havit KB922L / black / 2030150045101034; Gaming series-Gaming keyboard",
+   "price": 11132
+  },
+  {
+   "sku": "203015004597101",
+   "brand": "Havit",
+   "name": "Клавиатура Havit KB893L / Black+green / 203015004597101; Gaming series-Gaming keyboard",
+   "price": 11868
+  },
+  {
+   "sku": "203015004597104",
+   "brand": "Havit",
+   "name": "Клавиатура Havit KB896L x VKS / Ochre+black / 203015004597104 x VKS; Gaming series-Gaming keyboard",
+   "price": 33028
+  },
+  {
+   "sku": "203015004597129",
+   "brand": "Havit",
+   "name": "Клавиатура Havit KB897CM / white+blue / 203015004597129; Gaming series-Gaming keyboard",
+   "price": 6302
+  },
+  {
+   "sku": "203015005099373",
+   "brand": "Havit",
+   "name": "Комплект клавиатуры и компьютерной мыши Havit KB271WB / black+grey /203015005099373; PC series-Wireless keyboard+mouse combo",
+   "price": 6808
+  },
+  {
+   "sku": "203016005500023",
+   "brand": "Havit",
+   "name": "Компьютерная мышь Havit HV-MS753 / Black / 203016005500023 ; PC series-USB mouse",
+   "price": 782
+  },
+  {
+   "sku": "203016005500047",
+   "brand": "Havit",
+   "name": "Компьютерная мышь Havit MS72 / Black / 203016005500047; PC series-USB mouse",
+   "price": 1242
+  },
+  {
+   "sku": "203016005599668",
+   "brand": "Havit",
+   "name": "MS1037CM; Gaming series-Gaming mouse and mouse pad combo",
+   "price": 4140
+  },
+  {
+   "sku": "2030160056100790",
+   "brand": "Havit",
+   "name": "Компьютерная мышь Havit MS1001S V2 / Black+Gray",
+   "price": 2990
+  },
+  {
+   "sku": "2030160056102490",
+   "brand": "Havit",
+   "name": "Компьютерная мышь Havit MS1040 / black / 2030160056102499; Gaming series-Gaming mouse",
+   "price": 3404
+  },
+  {
+   "sku": "203016005700026",
+   "brand": "Havit",
+   "name": "Компьютерная мышь Havit MS78GT / purple / 203016005700026; PC series-Wireless mouse",
+   "price": 1886
+  },
+  {
+   "sku": "203016005700027",
+   "brand": "Havit",
+   "name": "Компьютерная мышь Havit MS78GT / green / 203016005700027; PC series-Wireless mouse",
+   "price": 1886
+  },
+  {
+   "sku": "203016005700036",
+   "brand": "Havit",
+   "name": "Компьютерная мышь Havit MS626GT / Black+Red / 203016005700036; PC series-Wireless mouse",
+   "price": 1380
+  },
+  {
+   "sku": "203016005700037",
+   "brand": "Havit",
+   "name": "Компьютерная мышь Havit MS626GT / Black+Blue /203016005700037; PC series-Wireless mouse",
+   "price": 1380
+  },
+  {
+   "sku": "203016005700038",
+   "brand": "Havit",
+   "name": "Компьютерная мышь Havit MS626GT / Gray / 203016005700038; PC series-Wireless mouse",
+   "price": 1380
+  },
+  {
+   "sku": "203016005700041",
+   "brand": "Havit",
+   "name": "Компьютерная мышь Havit MS626GT / Black / 203016005700041; PC series-Wireless mouse",
+   "price": 1380
+  },
+  {
+   "sku": "203016005700052",
+   "brand": "Havit",
+   "name": "Компьютерная мышь Havit MS550GT / black / 203016005700052; PC series-Wireless mouse",
+   "price": 2852
+  },
+  {
+   "sku": "2030160057101290",
+   "brand": "Havit",
+   "name": "Компьютерная мышь Havit MS51WB / white+silver / 2030160057101292; PC series-Wireless mouse",
+   "price": 2392
+  },
+  {
+   "sku": "2030160057101310",
+   "brand": "Havit",
+   "name": "Компьютерная мышь Havit MS51WB / black+silver / 2030160057101311; PC series-Wireless mouse",
+   "price": 2392
+  },
+  {
+   "sku": "2030160057103760",
+   "brand": "Havit",
+   "name": "Компьютерная мышь Havit MS44GT / black / 2030160057103762 ; PC series-Wireless mouse",
+   "price": 1472
+  },
+  {
+   "sku": "203016005796825",
+   "brand": "Havit",
+   "name": "Компьютерная мышь Havit MS54GT / black / 203016005796825; PC series-Wireless mouse",
+   "price": 1564
+  },
+  {
+   "sku": "203016005796826",
+   "brand": "Havit",
+   "name": "Компьютерная мышь Havit MS54GT / green / 203016005796826; PC series-Wireless mouse",
+   "price": 1564
+  },
+  {
+   "sku": "203016005796827",
+   "brand": "Havit",
+   "name": "Компьютерная мышь Havit MS54GT / blue / 203016005796827; PC series-Wireless mouse",
+   "price": 1564
+  },
+  {
+   "sku": "203016005796829",
+   "brand": "Havit",
+   "name": "Компьютерная мышь Havit MS57GT / black / 203016005796829; PC series-Wireless mouse",
+   "price": 1564
+  },
+  {
+   "sku": "203016005796830",
+   "brand": "Havit",
+   "name": "Компьютерная мышь Havit MS57GT / Light Blue / 203016005796830; PC series-Wireless mouse",
+   "price": 1564
+  },
+  {
+   "sku": "2030160058101520",
+   "brand": "Havit",
+   "name": "Компьютерная мышь Havit MS967WB / black / 2030160058101523; Gaming series-Wirelss gaming mouse",
+   "price": 7866
+  },
+  {
+   "sku": "2030160058103720",
+   "brand": "Havit",
+   "name": "Компьютерная мышь Havit Houyi-M2 Pro / white+black / 2030160058103720; Gaming series-Wirelss gaming mouse",
+   "price": 6900
+  },
+  {
+   "sku": "203016005897512",
+   "brand": "Havit",
+   "name": "Компьютерная мышь Havit MS966WB / black / 203016005897512; Gaming series-Wirelss gaming mouse",
+   "price": 10212
+  },
+  {
+   "sku": "203016005897513",
+   "brand": "Havit",
+   "name": "Компьютерная мышь Havit MS966WB / white+blue /203016005897513; Gaming series-Wirelss gaming mouse",
+   "price": 10212
+  },
+  {
+   "sku": "203018006500010",
+   "brand": "Havit",
+   "name": "Подставка для ноутбука Havit F2067 / black / 203018006500010; PC series-Laptop cooling pad",
+   "price": 5198
+  },
+  {
+   "sku": "203018006502020",
+   "brand": "Havit",
+   "name": "Подставка для ноутбука Havit F2075 / black / 203018006502020; PC series-Laptop cooling pad",
+   "price": 3082
+  },
+  {
+   "sku": "203018006502205",
+   "brand": "Havit",
+   "name": "Подставка для ноутбука Havit F2076 / black / 203018006502205; PC series-Laptop cooling pad",
+   "price": 4462
+  },
+  {
+   "sku": "203018006594647",
+   "brand": "Havit",
+   "name": "Подставка для ноутбука Havit F2069 / black / 203018006594647; PC series-Laptop cooling pad",
+   "price": 6486
+  },
+  {
+   "sku": "2030190067100010",
+   "brand": "Havit",
+   "name": "Микрофон Havit GK65 / white / 2030190067100017; PC series-Live microphone",
+   "price": 9062
+  },
+  {
+   "sku": "2030190067101800",
+   "brand": "Havit",
+   "name": "Микрофон Havit GK71 / black / 2030190067101802; PC series-Live microphone",
+   "price": 12236
+  },
+  {
+   "sku": "203019006793578",
+   "brand": "Havit",
+   "name": "Микрофон Havit GK61 / Black + ochre / 203019006793578; PC series-Live microphone",
+   "price": 10258
+  },
+  {
+   "sku": "203020006900004",
+   "brand": "Havit",
+   "name": "Коврик для мыши Havit HV-MP830 / Black / 203020006900004; PC series-Mousepad",
+   "price": 2070
+  },
+  {
+   "sku": "203020006901658",
+   "brand": "Havit",
+   "name": "Коврик для мыши Havit MP843 / black / 203020006901658; PC series-Mousepad",
+   "price": 506
+  },
+  {
+   "sku": "2030200069101190",
+   "brand": "Havit",
+   "name": "Коврик для мыши Havit MP867 / black / 2030200069101191; PC series-Mousepad",
+   "price": 2852
+  },
+  {
+   "sku": "203020006999643",
+   "brand": "Havit",
+   "name": "Коврик для мыши Havit MP865 / Black / 203020006999643; PC series-Mousepad",
+   "price": 1610
+  },
+  {
+   "sku": "21NTSAAX00",
+   "brand": "Lenovo",
+   "name": "Ноутбук Lenovo ThinkPad X1 Carbon G13 21NTSAAX00",
+   "price": 1158221
+  },
+  {
+   "sku": "21SJA0P4FW",
+   "brand": "Lenovo",
+   "name": "Ноутбук Lenovo ThinkBook 14 Gen 8 IAL Ultra 5 225U 16GB 512GB",
+   "price": 470250
+  },
+  {
+   "sku": "21T0004QFW",
+   "brand": "Lenovo",
+   "name": "21T0004QFW Ноутбук Lenovo ThinkPad E14 Gen 7 Ryzen 5 220 16GB 512GB",
+   "price": 568160
+  },
+  {
+   "sku": "21US000CFW",
+   "brand": "Lenovo",
+   "name": "Ноутбук Lenovo ThinkBook 16 G9 IRL Core i5-13420H 16GB 512GB UHD Graphics",
+   "price": 480830
+  },
+  {
+   "sku": "21UY000UFW",
+   "brand": "Lenovo",
+   "name": "Ноутбук Lenovo ThinkBook 14 G9 IRL Core i5 210H/8GB/512GB SSD/Integrated Graphics",
+   "price": 345900
+  },
+  {
+   "sku": "21V700BGFW",
+   "brand": "Lenovo",
+   "name": "21V700BGFW Ноутбук Lenovo ThinkPad X1 Carbon Gen 14 Ultra 5 325 32GB 512GB Intel Graphics Win 11 Pro",
+   "price": 1392840
+  },
+  {
+   "sku": "21WN004NFW",
+   "brand": "Lenovo",
+   "name": "Ноутбук Lenovo ThinkPad T14 Gen 7 Core Ultra 7 355 21WN004NFW 32GB 1TB",
+   "price": 1230000
+  },
+  {
+   "sku": "21WN004SFW",
+   "brand": "Lenovo",
+   "name": "Ноутбук Lenovo ThinkPad T14 Gen 7 Core Ultra 5/32GB/512GB SSD/Integrated Graphics/14\" WUXGA/Windows",
+   "price": 1173420
+  },
+  {
+   "sku": "21WN005UFW",
+   "brand": "Lenovo",
+   "name": "21WN005UFW Ноутбук Lenovo ThinkPad T14 Gen 7 Ultra 5 325 32GB 512GB Intel Graphics Win 11 Pro",
+   "price": 1104300
+  },
+  {
+   "sku": "21WN00ATFW",
+   "brand": "Lenovo",
+   "name": "21WN00ATFW Ноутбук Lenovo ThinkPad T14 Gen 7",
+   "price": 804540
+  },
+  {
+   "sku": "21WN00AUFW",
+   "brand": "Lenovo",
+   "name": "21WN00AUFW Ноутбук Lenovo ThinkPad T14 Gen 7 Core Ultra 7/16GB/512GB",
+   "price": 840000
+  },
+  {
+   "sku": "21WT0056FW",
+   "brand": "Lenovo",
+   "name": "21WT0056FW Ноутбук Lenovo ThinkPad T16 Gen 5 Core Ultra 7/32GB/1TB",
+   "price": 1118250
+  },
+  {
+   "sku": "21WT0059FW",
+   "brand": "Lenovo",
+   "name": "21WT0059FW Ноутбук Lenovo ThinkPad T16 Gen 5",
+   "price": 795900
+  },
+  {
+   "sku": "21WV0014FW",
+   "brand": "Lenovo",
+   "name": "21WV0014FW Ноутбук Lenovo ThinkPad T14 Gen 7 Ryzen AI 7 PRO 450 16GB 512GB Radeon 860M",
+   "price": 812800
+  },
+  {
+   "sku": "21Y20054FW",
+   "brand": "Lenovo",
+   "name": "Ноутбук Lenovo ThinkPad E14 Gen 8 AMD Ryzen™ AI 7 445 21Y20054FW 16GB 512GB",
+   "price": 640060
+  },
+  {
+   "sku": "21Y8006HFW",
+   "brand": "Lenovo",
+   "name": "Ноутбук Lenovo ThinkPad E14 Gen 8 Core 7/16GB/512GB SSD/Integrated Graphics/14\" WUXGA/no OS/21Y8006H",
+   "price": 717600
+  },
+  {
+   "sku": "21Y8006JFW",
+   "brand": "Lenovo",
+   "name": "Ноутбук Lenovo ThinkPad E14 Gen 8 Core™ 5 320 21Y8006JFW 16GB 512GB",
+   "price": 584060
+  },
+  {
+   "sku": "21Y8009YFW",
+   "brand": "Lenovo",
+   "name": "Ноутбук Lenovo ThinkPad E14 Gen 8 Core 7/24GB/1TB SSD/Integrated Graphics/14\" WUXGA/no OS/21Y8009YFW",
+   "price": 810160
+  },
+  {
+   "sku": "21YC003TFW",
+   "brand": "Lenovo",
+   "name": "21YC003TFW Ноутбук Lenovo ThinkPad E16 Gen 4 Core Ultra 7 355 16GB 512GB Intel Graphics",
+   "price": 662500
+  },
+  {
+   "sku": "21YW003NFW",
+   "brand": "Lenovo",
+   "name": "21YW003NFW Ноутбук Lenovo ThinkPad T14s Gen 7 AMD Ryzen™ AI 7 445 32GB 512GB",
+   "price": 1022010
+  },
+  {
+   "sku": "22BG0053KJ",
+   "brand": "Lenovo",
+   "name": "22BG0053KJ Ноутбук Lenovo ThinkBook 14x ILL Intel Core Ultra 7 256V 16GB 512GB",
+   "price": 558160
+  },
+  {
+   "sku": "22BG0054KJ",
+   "brand": "Lenovo",
+   "name": "22BG0054KJ Ноутбук Lenovo ThinkBook 14x ILL Intel Core Ultra 5 226V 16G 512GB",
+   "price": 486400
+  },
+  {
+   "sku": "40BF0135EU",
+   "brand": "Lenovo",
+   "name": "Док-станция Lenovo ThinkPad USB4 Dock 40BF0135EU",
+   "price": 92220
+  },
+  {
+   "sku": "4X11N40212",
+   "brand": "Lenovo",
+   "name": "Док-станция Lenovo USB-C Slim Travel Dock 4X11N40212",
+   "price": 22628
+  },
+  {
+   "sku": "4X31R64429",
+   "brand": "Lenovo",
+   "name": "Комплект клавиатуры и мыши Lenovo Essential Wired Keyboard and Mouse Combo AI Russian / Cyrillic w/c",
+   "price": 12730
+  },
+  {
+   "sku": "4X31R64481",
+   "brand": "Lenovo",
+   "name": "Комплект клавиатуры и мыши Lenovo KB MICE_BO Eos3 2.4G KM BLK RU_CY AI 4X31R64481",
+   "price": 14840
+  },
+  {
+   "sku": "4X40T84059",
+   "brand": "Lenovo",
+   "name": "Рюкзак Lenovo 16-inch Laptop Backpack B210 Black (ECO) 4X40T84059",
+   "price": 6980
+  },
+  {
+   "sku": "4X41L51716",
+   "brand": "Lenovo",
+   "name": "Чехол Lenovo ThinkPad Professional Sleeve 14\" 4X41L51716",
+   "price": 12730
+  },
+  {
+   "sku": "4X41M69795",
+   "brand": "Lenovo",
+   "name": "Сумка Lenovo ThinkPad Professional 16 inch Topload Gen 2 4X41M69795",
+   "price": 28830
+  },
+  {
+   "sku": "4X41P80268",
+   "brand": "Lenovo",
+   "name": "Рюкзак Lenovo ThinkPad 16-inch Executive Backpack 4X41P80268",
+   "price": 76650
+  },
+  {
+   "sku": "580-AJRW",
+   "brand": "Dell",
+   "name": "Dell Pro Wireless Keyboard and Mouse - KM5221W - Kazakh (QWERTY)",
+   "price": 16275
+  },
+  {
+   "sku": "580-AKGO",
+   "brand": "Dell",
+   "name": "Dell Wireless Keyboard and Mouse-KM3322W - Kazakh (QWERTY)",
+   "price": 10695
+  },
+  {
+   "sku": "64A5MAT6EU",
+   "brand": "Lenovo",
+   "name": "64A5MAT-6EU Монитор Lenovo ThinkVision T27-40 Частота обновления 48120 Гц",
+   "price": 116600
+  },
+  {
+   "sku": "64A6GAT6EU",
+   "brand": "Lenovo",
+   "name": "64A6GAT6EU Монитор Lenovo T27Q-40 Тип матрицы IPS Максимальное разрешение 2560x1440 Частота при мак",
+   "price": 125460
+  },
+  {
+   "sku": "64A7GAT6EU",
+   "brand": "Lenovo",
+   "name": "64A7GAT6EU Монитор Lenovo ThinkVision P27Q-40 Диагональ: 27 Тип панели: IPS Частота обновления 24–1",
+   "price": 145860
+  },
+  {
+   "sku": "64BAMAT1EU",
+   "brand": "Lenovo",
+   "name": "Монитор Lenovo ThinkVision E24-40 Разрешение: 1920 × 1080, Full HD (64BAMAT-1EU)",
+   "price": 49343
+  },
+  {
+   "sku": "6949710310099",
+   "brand": "ONYX",
+   "name": "Электронная книга ONYX BOOX Note Max",
+   "price": 249826
+  },
+  {
+   "sku": "6949710311249",
+   "brand": "ONYX",
+   "name": "Электронная книга ONYX BOOX Palma 2 Pro Black PALMA2PRO-B",
+   "price": 169234
+  },
+  {
+   "sku": "6949710311874",
+   "brand": "ONYX",
+   "name": "Электронная книга ONYX BOOX Go 10.3 Gen II Go10.3-II",
+   "price": 174662
+  },
+  {
+   "sku": "6949710312215",
+   "brand": "ONYX",
+   "name": "Электронная книга ONYX BOOX Note Air6 C NoteAir6C",
+   "price": 236670
+  },
+  {
+   "sku": "6975637430039",
+   "brand": "Lamzu",
+   "name": "Компьютерная мышь LAMZU INCA/BLACK/6975637430039",
+   "price": 44303
+  },
+  {
+   "sku": "6975637430046",
+   "brand": "Lamzu",
+   "name": "Компьютерная мышь LAMZU INCA/WHITE/6975637430046",
+   "price": 44303
+  },
+  {
+   "sku": "6975637430107",
+   "brand": "Lamzu",
+   "name": "LAMZU Maya X Mouse, Cloud Grey",
+   "price": 44303
+  },
+  {
+   "sku": "6975637430244",
+   "brand": "Lamzu",
+   "name": "Компьютерная мышь LAMZU PARO AURORA/WHITE/6975637430244",
+   "price": 44303
+  },
+  {
+   "sku": "6975637430251",
+   "brand": "Lamzu",
+   "name": "Компьютерная мышь LAMZU PARO AURORA/BLACK/6975637430251",
+   "price": 44303
+  },
+  {
+   "sku": "6975637430657",
+   "brand": "Lamzu",
+   "name": "LAMZU Maya Mouse Pad, 490x420x3mm, Cloth Pad",
+   "price": 20246
+  },
+  {
+   "sku": "6977902640112",
+   "brand": "Lamzu",
+   "name": "Компьютерная мышь SCYROX V8 /WHITE/6977902640112 Mouse, White",
+   "price": 30641
+  },
+  {
+   "sku": "6977902640129",
+   "brand": "Lamzu",
+   "name": "Компьютерная мышь SCYROX V8 /BLACK/6977902640129",
+   "price": 30641
+  },
+  {
+   "sku": "6977902640136",
+   "brand": "Lamzu",
+   "name": "Компьютерная мышь SCYROX V8 /YELLOW/6977902640136",
+   "price": 30641
+  },
+  {
+   "sku": "720118111756",
+   "brand": "Lamzu",
+   "name": "LAMZU Grip, Grey, Maya",
+   "price": 2574
+  },
+  {
+   "sku": "720118111770",
+   "brand": "Lamzu",
+   "name": "LAMZU Grip, Grey, Thorn",
+   "price": 2574
+  },
+  {
+   "sku": "720118111787",
+   "brand": "Lamzu",
+   "name": "LAMZU Grip, Grey, Mini",
+   "price": 2574
+  },
+  {
+   "sku": "720118111800",
+   "brand": "Lamzu",
+   "name": "LAMZU КОМПЬЮТЕРНАЯ МЫШЬ LAMZU MAYA 4K CHARCOAL BLACK, Charcoal Black, 4K Nordic solution, 4K dongle",
+   "price": 45144
+  },
+  {
+   "sku": "728683116763",
+   "brand": "Lamzu",
+   "name": "LAMZU Atlantis КОМПЬЮТЕРНАЯ МЫШЬ LAMZU ATLANTIS MINI PRO MATCHA GREEN, Matcha green, 1K Nordic solution, 1K dongle",
+   "price": 42075
+  },
+  {
+   "sku": "728683116824",
+   "brand": "Lamzu",
+   "name": "LAMZU Grip, Grey, OG V2",
+   "price": 2574
+  },
+  {
+   "sku": "739804114209",
+   "brand": "Lamzu",
+   "name": "LAMZU Glass Skate, Multicolor, Thorn",
+   "price": 4752
+  },
+  {
+   "sku": "751501425365",
+   "brand": "Lamzu",
+   "name": "СТЕКЛЯННЫЕ ГЛАЙДЫ (НОЖКИ) ДЛЯ МЫШЕК LAMZU ATLANTIS OG V2 GLASS SKATE",
+   "price": 4752
+  },
+  {
+   "sku": "751501425372",
+   "brand": "Lamzu",
+   "name": "СТЕКЛЯННЫЕ ГЛАЙДЫ (НОЖКИ) ДЛЯ МЫШЕК LAMZU ATLANTIS OG V2 SAPPHIRE SKATE",
+   "price": 11732
+  },
+  {
+   "sku": "751501425396",
+   "brand": "Lamzu",
+   "name": "КОМПЬЮТЕРНАЯ МЫШЬ LAMZU ATLANTIS MINI 4K CHARCOAL BLACK",
+   "price": 43857
+  },
+  {
+   "sku": "751501425419",
+   "brand": "Lamzu",
+   "name": "КОМПЬЮТЕРНАЯ МЫШЬ LAMZU ATLANTIS MINI PRO POLAR WHITE",
+   "price": 42075
+  },
+  {
+   "sku": "766157388780",
+   "brand": "Lamzu",
+   "name": "LAMZU КОВРИК ДЛЯ МЫШИ LAMZU ENERGON PRO/500*500mm/JAPAN PORON BASE 766157388780, Black, 500x500mm, Japan Poron base",
+   "price": 20246
+  },
+  {
+   "sku": "766157388834",
+   "brand": "Lamzu",
+   "name": "LAMZU Glass Skate, Multicolor, Maya",
+   "price": 4752
+  },
+  {
+   "sku": "787996936000",
+   "brand": "Lamzu",
+   "name": "КОВРИК ДЛЯ МЫШИ LAMZU ENERGON/470*410mm/SCR base/787996936000",
+   "price": 9009
+  },
+  {
+   "sku": "787996936048",
+   "brand": "Lamzu",
+   "name": "LAMZU Atlantis Mini, sapphire skate, 2 piecs in 1 set, retail package",
+   "price": 11732
+  },
+  {
+   "sku": "82YU00UGRU",
+   "brand": "Lenovo",
+   "name": "82YU00UGRU Ноутбук Lenovo V15 G4 AMN Ryzen 37320U 8GB 256GB Radeon 610M",
+   "price": 255120
+  },
+  {
+   "sku": "82YU0161RK",
+   "brand": "Lenovo",
+   "name": "82YU0161RK Ноутбук Lenovo V15 G4 AMN Ryzen 3 7320U 8GB 512GB Radeon 610M Graphics",
+   "price": 272532
+  },
+  {
+   "sku": "82YU0172RU",
+   "brand": "Lenovo",
+   "name": "Ноутбук Lenovo V15 G4 AMN Ryzen 5 7520U/16GB/512GB SSD/Radeon 610M/15.6\" FHD/no OS",
+   "price": 363240
+  },
+  {
+   "sku": "82YY006HRU",
+   "brand": "Lenovo",
+   "name": "82YY006HRU Ноутбук Lenovo V15 G4 ABP Ryzen 5 5625U 8GB 512GB Radeon Graphics",
+   "price": 277950
+  },
+  {
+   "sku": "83GW00NMKJ",
+   "brand": "Lenovo",
+   "name": "Ноутбук Lenovo V15 G5 IRL Core i5-13420H/8GB/512GB SSD/UHD Graphics/15.6\" FHD/Windows 11/83GW00NMKJ",
+   "price": 396780
+  },
+  {
+   "sku": "83GW00NNKJ",
+   "brand": "Lenovo",
+   "name": "Ноутбук Lenovo V15 G5 IRL Core i5-13420H/16GB/512GB SSD/UHD Graphics/15.6\" FHD/Windows 11/83GW00NNKJ",
+   "price": 476340
+  },
+  {
+   "sku": "83VD003LKJ",
+   "brand": "Lenovo",
+   "name": "83VD003LKJ Ноутбук Lenovo V15 G6 AMN AMD Ryzen™ 5 40 8GB 512GB",
+   "price": 314320
+  },
+  {
+   "sku": "83VD0079KJ",
+   "brand": "Lenovo",
+   "name": "83VD0079KJ Ноутбук Lenovo V15 G6 AMN Ryzen 3/8GB/256GB",
+   "price": 273980
+  },
+  {
+   "sku": "83VF00LFKJ",
+   "brand": "Lenovo",
+   "name": "Ноутбук Lenovo V15 G7 IWC Core 7/16GB/512GB SSD/Integrated Graphics/15.6\" FHD/Windows 11/83VF00LFKJ",
+   "price": 510000
+  },
+  {
+   "sku": "A01A003A9A4A01A005",
+   "brand": "Varmilo",
+   "name": "Lure VBM108",
+   "price": 79972
+  },
+  {
+   "sku": "A01A037A8A4A01A031",
+   "brand": "Varmilo",
+   "name": "Lure VBM108",
+   "price": 86522
+  },
+  {
+   "sku": "A33A001A9A3A01A001",
+   "brand": "Varmilo",
+   "name": "VEM87",
+   "price": 76380
+  },
+  {
+   "sku": "A33A007B0A3A06A008",
+   "brand": "Varmilo",
+   "name": "VEM87",
+   "price": 57503
+  },
+  {
+   "sku": "A33A039A8A3A01A034",
+   "brand": "Varmilo",
+   "name": "VEM87",
+   "price": 74176
+  },
+  {
+   "sku": "A33A042A8A3A01A036",
+   "brand": "Varmilo",
+   "name": "VEM87",
+   "price": 69829
+  },
+  {
+   "sku": "A33A050A9A3A06A007",
+   "brand": "Varmilo",
+   "name": "VEM87",
+   "price": 61812
+  },
+  {
+   "sku": "A36A001A9A3A01A001",
+   "brand": "Varmilo",
+   "name": "VEM108",
+   "price": 83616
+  },
+  {
+   "sku": "A36A002A8A3A01A003",
+   "brand": "Varmilo",
+   "name": "VEM108",
+   "price": 83616
+  },
+  {
+   "sku": "A36A002B0A3A06A003",
+   "brand": "Varmilo",
+   "name": "VEM108",
+   "price": 71834
+  },
+  {
+   "sku": "A36A007B0A3A06A008",
+   "brand": "Varmilo",
+   "name": "VEM108",
+   "price": 63693
+  },
+  {
+   "sku": "A36A023A8A3A01A007",
+   "brand": "Varmilo",
+   "name": "VEM108",
+   "price": 68075
+  },
+  {
+   "sku": "A36A023B0A3A06A007",
+   "brand": "Varmilo",
+   "name": "VEM108",
+   "price": 59969
+  },
+  {
+   "sku": "A36A024A9A3A01A007",
+   "brand": "Varmilo",
+   "name": "VEM108",
+   "price": 69829
+  },
+  {
+   "sku": "A36A024B0A3A06A007",
+   "brand": "Varmilo",
+   "name": "VEM108",
+   "price": 59956
+  },
+  {
+   "sku": "A36A028A9A3A06A025",
+   "brand": "Varmilo",
+   "name": "VEM108",
+   "price": 71795
+  },
+  {
+   "sku": "A36A028B0A3A06A025",
+   "brand": "Varmilo",
+   "name": "VEM108",
+   "price": 71795
+  },
+  {
+   "sku": "A36A029A8A3A01A026",
+   "brand": "Varmilo",
+   "name": "VEM108",
+   "price": 71995
+  },
+  {
+   "sku": "A36A029A9A3A06A026",
+   "brand": "Varmilo",
+   "name": "VEM108",
+   "price": 61831
+  },
+  {
+   "sku": "A36A029B0A3A06A026",
+   "brand": "Varmilo",
+   "name": "VEM108",
+   "price": 61831
+  },
+  {
+   "sku": "A36A030A9A3A01A028",
+   "brand": "Varmilo",
+   "name": "VEM108",
+   "price": 71995
+  },
+  {
+   "sku": "A36A036A8A3A01A032",
+   "brand": "Varmilo",
+   "name": "VEM108",
+   "price": 86205
+  },
+  {
+   "sku": "A36A038A8A3A01A033",
+   "brand": "Varmilo",
+   "name": "VEM108",
+   "price": 71995
+  },
+  {
+   "sku": "A36A038A9A3A06A033",
+   "brand": "Varmilo",
+   "name": "VEM108",
+   "price": 61869
+  },
+  {
+   "sku": "A36A038B0A3A06A033",
+   "brand": "Varmilo",
+   "name": "VEM108",
+   "price": 61869
+  },
+  {
+   "sku": "A36A039A9A3A06A034",
+   "brand": "Varmilo",
+   "name": "VEM108",
+   "price": 70057
+  },
+  {
+   "sku": "A36A042A8A3A01A036",
+   "brand": "Varmilo",
+   "name": "VEM108",
+   "price": 69829
+  },
+  {
+   "sku": "A36A050A9A3A06A007",
+   "brand": "Varmilo",
+   "name": "VEM108",
+   "price": 68075
+  },
+  {
+   "sku": "A42A046F6A5A01A039",
+   "brand": "Varmilo",
+   "name": "Minilo VXT67 HOTSWAP",
+   "price": 46973
+  },
+  {
+   "sku": "A42A062E3A5A01A039",
+   "brand": "Varmilo",
+   "name": "Minilo VXT67 HOTSWAP",
+   "price": 46973
+  },
+  {
+   "sku": "AB-RH175-B1",
+   "brand": "NZXT",
+   "name": "NZXT Vertical GPU Mounting Kit - Black",
+   "price": 38518
+  },
+  {
+   "sku": "AB-RH175-W1",
+   "brand": "NZXT",
+   "name": "NZXT Vertical GPU Mounting Kit - White",
+   "price": 38518
+  },
+  {
+   "sku": "AC-CRFR0-B1",
+   "brand": "NZXT",
+   "name": "NZXT RGB & Fan Controller Retail Version - Black",
+   "price": 15656
+  },
+  {
+   "sku": "AC-IUSBH-M3",
+   "brand": "NZXT",
+   "name": "Internal USB Hub 3",
+   "price": 8897
+  },
+  {
+   "sku": "AD-D-DD1-1600L-01-B",
+   "brand": "AndaSeat",
+   "name": "Terminator",
+   "price": 154230
+  },
+  {
+   "sku": "AD-D-PT-1600-01-B",
+   "brand": "AndaSeat",
+   "name": "Wind seeker",
+   "price": 109610
+  },
+  {
+   "sku": "AD-WY-01-BBB",
+   "brand": "AndaSeat",
+   "name": "Gaming mesh chair X-Air",
+   "price": 104275
+  },
+  {
+   "sku": "AD-WY-01-BBB-B01",
+   "brand": "AndaSeat",
+   "name": "Gaming mesh chair X-Air Pro",
+   "price": 125615
+  },
+  {
+   "sku": "AD-WY-01-GGSP",
+   "brand": "AndaSeat",
+   "name": "Gaming mesh chair X-Air",
+   "price": 116885
+  },
+  {
+   "sku": "AD-WY-01-GGSP-G01",
+   "brand": "AndaSeat",
+   "name": "Gaming mesh chair X-Air Pro",
+   "price": 133860
+  },
+  {
+   "sku": "AD12XL-FNC-PV/F",
+   "brand": "AndaSeat",
+   "name": "Fnatic Edition",
+   "price": 175910
+  },
+  {
+   "sku": "AD12XLLA-01-B-F",
+   "brand": "AndaSeat",
+   "name": "T-Pro 2",
+   "price": 146020
+  },
+  {
+   "sku": "AD12YDC-XL-01-P-PVC",
+   "brand": "AndaSeat",
+   "name": "Kaiser Series 3 Premium Gaming Chair",
+   "price": 205155
+  },
+  {
+   "sku": "AD12YDDC-XLL-20-A-PV/C",
+   "brand": "AndaSeat",
+   "name": "Kaiser 4 XL",
+   "price": 204185
+  },
+  {
+   "sku": "AD12YDDC-XLL-20-B-PV/C",
+   "brand": "AndaSeat",
+   "name": "Kaiser 4 XL",
+   "price": 204185
+  },
+  {
+   "sku": "AD12YDDC-XLL-20-E-PV/C",
+   "brand": "AndaSeat",
+   "name": "Kaiser 4 XL",
+   "price": 204185
+  },
+  {
+   "sku": "AD12YDDC-XLL-20-P-PV/C",
+   "brand": "AndaSeat",
+   "name": "Kaiser 4 XL",
+   "price": 204185
+  },
+  {
+   "sku": "AD12YDDC-XLL-20-V-PV/C",
+   "brand": "AndaSeat",
+   "name": "Kaiser 4 XL",
+   "price": 204185
+  },
+  {
+   "sku": "AD12YXL-17-B-PV",
+   "brand": "AndaSeat",
+   "name": "Kaiser Frontier XL",
+   "price": 132890
+  },
+  {
+   "sku": "AD14-03-B-L/C-B01",
+   "brand": "AndaSeat",
+   "name": "Dracula",
+   "price": 276450
+  },
+  {
+   "sku": "AD18-44-B-F",
+   "brand": "AndaSeat",
+   "name": "Luna series",
+   "price": 81480
+  },
+  {
+   "sku": "AD18-44-BR-PV",
+   "brand": "AndaSeat",
+   "name": "Luna series",
+   "price": 86330
+  },
+  {
+   "sku": "AD18-44-BS-PV",
+   "brand": "AndaSeat",
+   "name": "Luna series",
+   "price": 86330
+  },
+  {
+   "sku": "AD18-44-G-F",
+   "brand": "AndaSeat",
+   "name": "Luna series",
+   "price": 81480
+  },
+  {
+   "sku": "AD19-05-Y-PV",
+   "brand": "AndaSeat",
+   "name": "Navi Edition",
+   "price": 143560
+  },
+  {
+   "sku": "AD5T-03-B-PVF",
+   "brand": "AndaSeat",
+   "name": "Jungle 2",
+   "price": 103305
+  },
+  {
+   "sku": "AF-24HD-EU",
+   "brand": "Ubiquiti",
+   "name": "AirFiber 24GHz, HD, EU",
+   "price": 1627572
+  },
+  {
+   "sku": "AF-5G23-S45",
+   "brand": "Ubiquiti",
+   "name": "airFiber Dish, 5GHz 23dBi, Slant45",
+   "price": 60092
+  },
+  {
+   "sku": "AF-5G30-S45",
+   "brand": "Ubiquiti",
+   "name": "airFiber Dish, 5GHz 30dBi, Slant 45",
+   "price": 67482
+  },
+  {
+   "sku": "AF-5U EU",
+   "brand": "Ubiquiti",
+   "name": "airFiber, 5GHz Upper band EU",
+   "price": 562810
+  },
+  {
+   "sku": "AF-5XHD-EU",
+   "brand": "Ubiquiti",
+   "name": "AirFiber 5XHD 1Gbps+ PTP Radio with LTU Technology EU",
+   "price": 210772
+  },
+  {
+   "sku": "AF-MPx8",
+   "brand": "Ubiquiti",
+   "name": "airFiber Multiplexer, 8x8",
+   "price": 64311
+  },
+  {
+   "sku": "AF11-Complete-HB-EU",
+   "brand": "Ubiquiti",
+   "name": "AirFiber Full-Duplex 11GHz Radio System with High Band Support",
+   "price": 879796
+  },
+  {
+   "sku": "AF11-Complete-LB-EU",
+   "brand": "Ubiquiti",
+   "name": "AirFiber Full-Duplex 11GHz Radio System with Low Band Support",
+   "price": 858452
+  },
+  {
+   "sku": "AFi-ALN-EU",
+   "brand": "Ubiquiti",
+   "name": "AmpliFi Alien WiFi Kit",
+   "price": 482624
+  },
+  {
+   "sku": "AFi-ALN-R-EU",
+   "brand": "Ubiquiti",
+   "name": "AmpliFi Alien Router",
+   "price": 261706
+  },
+  {
+   "sku": "AM-2G16-90",
+   "brand": "Ubiquiti",
+   "name": "2GHz AirMax BaseStation, 16dBi, 90 deg, rocket kit",
+   "price": 72023
+  },
+  {
+   "sku": "AM-5AC21-60",
+   "brand": "Ubiquiti",
+   "name": "5GHz AirMax BaseStation, 21dBi, 60 deg, AC",
+   "price": 104906
+  },
+  {
+   "sku": "AM-5G16-120",
+   "brand": "Ubiquiti",
+   "name": "5GHz AirMax BaseStation, 16dBi, 120 deg, rocket kit",
+   "price": 39652
+  },
+  {
+   "sku": "AM-5G17-90",
+   "brand": "Ubiquiti",
+   "name": "5GHz AirMax BaseStation, 17dBi, 90 deg, rocket kit",
+   "price": 41807
+  },
+  {
+   "sku": "AM-5G19-120",
+   "brand": "Ubiquiti",
+   "name": "5GHz AirMax BaseStation, 19dBi, 120 deg, rocket kit",
+   "price": 69322
+  },
+  {
+   "sku": "AM-V2G-Ti",
+   "brand": "Ubiquiti",
+   "name": "2.4GHz AirMax BaseStation, Variable 60-120, Titanium",
+   "price": 152096
+  },
+  {
+   "sku": "AMO-5G10",
+   "brand": "Ubiquiti",
+   "name": "5GHz AirMax Omni, 10dBi, rocket kit",
+   "price": 64311
+  },
+  {
+   "sku": "AP-5AC-90-HD",
+   "brand": "Ubiquiti",
+   "name": "airPRISM 5GHz, 3x30 deg, High Density",
+   "price": 237452
+  },
+  {
+   "sku": "AUC005btWH",
+   "brand": "Belkin",
+   "name": "SOUNDFORM PLAY TRUE WIRELESS EARBUDS, WHITE",
+   "price": 15800
+  },
+  {
+   "sku": "AW2524HF",
+   "brand": "Dell",
+   "name": "ALIENWARE 500HZ GAMING MONITOR",
+   "price": 312945
+  },
+  {
+   "sku": "AW2525HM",
+   "brand": "Dell",
+   "name": "Монитор 25\" DELL Alienware AW2525HM (210-BRYJ)",
+   "price": 134850
+  },
+  {
+   "sku": "AW2724HF",
+   "brand": "Dell",
+   "name": "ALIENWARE 27 GAMING MONITOR",
+   "price": 176700
+  },
+  {
+   "sku": "AW2725DM",
+   "brand": "Dell",
+   "name": "Alienware 27 Gaming Monitor - AW2725DM",
+   "price": 134850
+  },
+  {
+   "sku": "AW2725QF",
+   "brand": "Dell",
+   "name": "Alienware 27 4K Dual-Resolution Gaming Monitor - AW2725QF",
+   "price": 246450
+  },
+  {
+   "sku": "AW3425DW",
+   "brand": "Dell",
+   "name": "Alienware 34 240Hz QD-OLED Gaming Monitor - AW3425DW",
+   "price": 462210
+  },
+  {
+   "sku": "BPB002btBK",
+   "brand": "Belkin",
+   "name": "20,000 MAH 30W POWER DELIVERY POWER BANK",
+   "price": 23400
+  },
+  {
+   "sku": "BPB006btBLK",
+   "brand": "Belkin",
+   "name": "10K PD POWER BANK WITH INTEGRATED CABLES,BLACK",
+   "price": 21200
+  },
+  {
+   "sku": "BPB006btBLU",
+   "brand": "Belkin",
+   "name": "10K PD POWER BANK WITH INTEGRATED CABLES,BLUE",
+   "price": 21550
+  },
+  {
+   "sku": "BPB011btBK",
+   "brand": "Belkin",
+   "name": "10K Power Bank with USB-C 15W, Dual USB-A, 15cm USB-A to C Cable",
+   "price": 8700
+  },
+  {
+   "sku": "BPB011btBL",
+   "brand": "Belkin",
+   "name": "10K Power Bank with USB-C 15W, Dual USB-A, 15cm USB-A to C Cable",
+   "price": 8700
+  },
+  {
+   "sku": "BPB012btBK",
+   "brand": "Belkin",
+   "name": "20K Power Bank, USB-A & C 15w, Black",
+   "price": 13050
+  },
+  {
+   "sku": "BPB012btBL",
+   "brand": "Belkin",
+   "name": "20K Power Bank, USB-A & C 15w, Blue",
+   "price": 13050
+  },
+  {
+   "sku": "BPB012btRG",
+   "brand": "Belkin",
+   "name": "20K POWER BANK, USB-A & C 15W, ROSE GOLD",
+   "price": 13800
+  },
+  {
+   "sku": "BPD001btBK",
+   "brand": "Belkin",
+   "name": "Magnetic Wireless Power Bank (10,000 mAh) + 18W PD + 15W USB-A B",
+   "price": 18950
+  },
+  {
+   "sku": "BPD004btBK",
+   "brand": "Belkin",
+   "name": "5K MAGNETIC WIRELESS POWER BANK + KICK STAND, BLACK",
+   "price": 16000
+  },
+  {
+   "sku": "BPD004btWT",
+   "brand": "Belkin",
+   "name": "5K MAGNETIC WIRELESS POWER BANK + KICK STAND, WHITE",
+   "price": 16000
+  },
+  {
+   "sku": "CAA001bt1MBK",
+   "brand": "Belkin",
+   "name": "BOOST CHARGE™ Lightning to USB-A Cable, 1M, Black",
+   "price": 1813
+  },
+  {
+   "sku": "CAA001bt1MWH",
+   "brand": "Belkin",
+   "name": "BOOST CHARGE™ Lightning to USB-A Cable, 1M, White",
+   "price": 1813
+  },
+  {
+   "sku": "CAA001bt2MBK",
+   "brand": "Belkin",
+   "name": "BOOST CHARGE™ Lightning to USB-A Cable, 2M, Black",
+   "price": 1963
+  },
+  {
+   "sku": "CAA001bt2MWH",
+   "brand": "Belkin",
+   "name": "BOOST CHARGE™ Lightning to USB-A Cable, 2M, White",
+   "price": 1963
+  },
+  {
+   "sku": "CAA002bt1MBK",
+   "brand": "Belkin",
+   "name": "BOOST CHARGE™ Lightning to USB-A Cable_Braided, 1M, Black",
+   "price": 1863
+  },
+  {
+   "sku": "CAA002bt1MWH",
+   "brand": "Belkin",
+   "name": "BOOST CHARGE™ Lightning to USB-A Cable_Braided, 1M, White",
+   "price": 1863
+  },
+  {
+   "sku": "CAA002bt2MBK",
+   "brand": "Belkin",
+   "name": "BOOST CHARGE™ Lightning to USB-A Cable_Braided, 2M, Black",
+   "price": 2063
+  },
+  {
+   "sku": "CAA002bt2MWH",
+   "brand": "Belkin",
+   "name": "BOOST CHARGE™ Lightning to USB-A Cable_Braided, 2M, White",
+   "price": 2063
+  },
+  {
+   "sku": "CAA004bt2MBK",
+   "brand": "Belkin",
+   "name": "BOOST CHARGE™ Lightning to USB-C Cable_Braided, 2M, Black",
+   "price": 2063
+  },
+  {
+   "sku": "CAA010bt3MWH",
+   "brand": "Belkin",
+   "name": "BOOST CHARGE™ USB-A to LTG_Braided Silicon, 3M, White",
+   "price": 3038
+  },
+  {
+   "sku": "CAB001bt2MBK",
+   "brand": "Belkin",
+   "name": "BOOST CHARGE™ USB-A to USB-C Cable, 2M, Black",
+   "price": 1625
+  },
+  {
+   "sku": "CAB001bt2MWH",
+   "brand": "Belkin",
+   "name": "BOOST CHARGE™ USB-A to USB-C Cable, 2M, White",
+   "price": 1625
+  },
+  {
+   "sku": "CAB002bt1MBK",
+   "brand": "Belkin",
+   "name": "BOOST CHARGE™ USB-A to USB-C Cable_Braided, 1M, Black",
+   "price": 1350
+  },
+  {
+   "sku": "CAB002bt1MWH",
+   "brand": "Belkin",
+   "name": "BOOST CHARGE™ USB-A to USB-C Cable_Braided, 1M, White",
+   "price": 1350
+  },
+  {
+   "sku": "CAB002bt2MBK",
+   "brand": "Belkin",
+   "name": "BOOST CHARGE™ USB-A to USB-C Cable_Braided, 2M, Black",
+   "price": 1725
+  },
+  {
+   "sku": "CAB002bt2MWH",
+   "brand": "Belkin",
+   "name": "BOOST CHARGE™ USB-A to USB-C Cable_Braided, 2M, White",
+   "price": 1725
+  },
+  {
+   "sku": "CAB003bt1MBK",
+   "brand": "Belkin",
+   "name": "BOOST CHARGE™ USB-C® to USB-C Cable, 1M, Black",
+   "price": 1700
+  },
+  {
+   "sku": "CAB005bt1MBK",
+   "brand": "Belkin",
+   "name": "BOOST CHARGE™ Micro-USB to USB-A Cable, 1M, Black",
+   "price": 1200
+  },
+  {
+   "sku": "CC-H51FB-R1",
+   "brand": "NZXT",
+   "name": "H Series H5 Flow RGB 2023 All Black Edition ATX Mid Tower Chassis All Black color",
+   "price": 47365
+  },
+  {
+   "sku": "CC-H51FW-R1",
+   "brand": "NZXT",
+   "name": "H Series H5 Flow RGB 2023 All white Edition ATX Mid Tower Chassis All White color",
+   "price": 47365
+  },
+  {
+   "sku": "CCA003btBK",
+   "brand": "Belkin",
+   "name": "20W PD Car Charger",
+   "price": 5400
+  },
+  {
+   "sku": "CCA004btBK",
+   "brand": "Belkin",
+   "name": "30W USB PD CAR CHARGER WITH PPS, BLK",
+   "price": 5050
+  },
+  {
+   "sku": "CCB001btBK",
+   "brand": "Belkin",
+   "name": "Dual USB-A Car Charger, 12W X2, BLK",
+   "price": 4500
+  },
+  {
+   "sku": "CCB004btBK",
+   "brand": "Belkin",
+   "name": "37W - 25W USB-C PD PPS + 12W USB-A Dual Car Charger",
+   "price": 7400
+  },
+  {
+   "sku": "CCD001bt1MBK",
+   "brand": "Belkin",
+   "name": "Dual USB-A Car Charger w/ 1M PVC A-LTG, 24W, BLK",
+   "price": 8800
+  },
+  {
+   "sku": "CCE001bt1MBK",
+   "brand": "Belkin",
+   "name": "Dual USB-A Car Charger w/ 1M PVC A-C, 24W, BLK",
+   "price": 5250
+  },
+  {
+   "sku": "CKG2-RM",
+   "brand": "Ubiquiti",
+   "name": "G2 Cloud Key Rack Mount",
+   "price": 61935
+  },
+  {
+   "sku": "CM-H72FB-01",
+   "brand": "NZXT",
+   "name": "NZXT H7 Flow (2024) Mid-Tower ATX Case - All Black",
+   "price": 64263
+  },
+  {
+   "sku": "CP5723",
+   "brand": "Dell",
+   "name": "Рюкзак для ноутбука Dell Ecoloop Pro Backpack 15 - CP5723",
+   "price": 26462
+  },
+  {
+   "sku": "CP7625",
+   "brand": "Dell",
+   "name": "Рюкзак DELL EcoLoop Premier Backpack 14-16 (CP7625) / Black",
+   "price": 46500
+  },
+  {
+   "sku": "CP7625S",
+   "brand": "Dell",
+   "name": "Рюкзак DELL Pro EcoLoop Premium Slim Backpack 14-16 (CP7625S) / Black",
+   "price": 36735
+  },
+  {
+   "sku": "DA305",
+   "brand": "Dell",
+   "name": "Докстанция Dell 6-in-1 USB-C Multiport Adapter- DA305",
+   "price": 34720
+  },
+  {
+   "sku": "ER-12-EU",
+   "brand": "Ubiquiti",
+   "name": "EdgeRouter 12, EU",
+   "price": 130999
+  },
+  {
+   "sku": "ER-6P-EU",
+   "brand": "Ubiquiti",
+   "name": "EdgeRouter 6-port, EU",
+   "price": 126391
+  },
+  {
+   "sku": "ER-X-EU",
+   "brand": "Ubiquiti",
+   "name": "EdgeRouter X, 5-port , EU",
+   "price": 27742
+  },
+  {
+   "sku": "ER-X-SFP-EU",
+   "brand": "Ubiquiti",
+   "name": "EdgeRouter X, 6-port, POE, SFP, EU",
+   "price": 42050
+  },
+  {
+   "sku": "ES-48-500W EU",
+   "brand": "Ubiquiti",
+   "name": "Edge Switch, 48 port, 500W EU",
+   "price": 431747
+  },
+  {
+   "sku": "ETH-SP-G2",
+   "brand": "Ubiquiti",
+   "name": "Ethernet Surge Protector",
+   "price": 6762
+  },
+  {
+   "sku": "F2CU012bt2M-BLK",
+   "brand": "Belkin",
+   "name": "MIXIT UP Micro-USB to USB ChargeSync Cable - 2M BLACK",
+   "price": 1200
+  },
+  {
+   "sku": "F2CU012bt2M-WHT",
+   "brand": "Belkin",
+   "name": "MIXIT UP Micro-USB to USB ChargeSync Cable - 2M WHITE",
+   "price": 1200
+  },
+  {
+   "sku": "GBE-Plus-EU",
+   "brand": "Ubiquiti",
+   "name": "AirMax 60GHz Gigabit PTP and Subscriber Radio",
+   "price": 107767
+  },
+  {
+   "sku": "HGX-400W-NYL",
+   "brand": "Hypershell",
+   "name": "Экзоскелет Hypershell X Go",
+   "price": 398750
+  },
+  {
+   "sku": "HPX-800W-NYL",
+   "brand": "Hypershell",
+   "name": "Экзоскелет Hypershell X Pro",
+   "price": 506250
+  },
+  {
+   "sku": "HXU-900W-TPU",
+   "brand": "Hypershell",
+   "name": "Экзоскелет Hypershell X Ultra",
+   "price": 1013750
+  },
+  {
+   "sku": "INS-3AF-USB",
+   "brand": "Ubiquiti",
+   "name": "Instant 802.3AF to USB adaptor",
+   "price": 9361
+  },
+  {
+   "sku": "KDKRK0601",
+   "brand": "KODAK",
+   "name": "KODAK CHARMERA Keychain Digital Camera Blind Box",
+   "price": 20000
+  },
+  {
+   "sku": "KM526",
+   "brand": "Dell",
+   "name": "Комплект клавиатуры и компьютерной мыши DELL KM526 (Russian) / Light Ash",
+   "price": 20925
+  },
+  {
+   "sku": "LAP-120-EU",
+   "brand": "Ubiquiti",
+   "name": "LiteBeam 5AC, 16dbi 120 deg, EU",
+   "price": 48484
+  },
+  {
+   "sku": "LAP-GPS-EU",
+   "brand": "Ubiquiti",
+   "name": "Ubiquiti LiteBeam 5AC, 17dBi 90 deg, GPS, EU",
+   "price": 51383
+  },
+  {
+   "sku": "LBE-5AC-XR-EU",
+   "brand": "Ubiquiti",
+   "name": "Extreme-range 30km+ AirMax subscriber radio",
+   "price": 76970
+  },
+  {
+   "sku": "LBE-M5-23-EU",
+   "brand": "Ubiquiti",
+   "name": "LiteBeam M5, 23dBi, AirMax CPE, EU",
+   "price": 26772
+  },
+  {
+   "sku": "LTU-Lite-EU",
+   "brand": "Ubiquiti",
+   "name": "5GHz LTU Client Radio",
+   "price": 54514
+  },
+  {
+   "sku": "LTU-Pro-EU",
+   "brand": "Ubiquiti",
+   "name": "5GHz LTU Client Radio with Advanced RF Performance",
+   "price": 102287
+  },
+  {
+   "sku": "LocoM2(EU)",
+   "brand": "Ubiquiti",
+   "name": "NanoLocoM2 MIMO CPE, AirMax , EU",
+   "price": 25511
+  },
+  {
+   "sku": "LocoM5(EU)",
+   "brand": "Ubiquiti",
+   "name": "NanoLocoM5 MIMO CPE, AirMax, EU",
+   "price": 33659
+  },
+  {
+   "sku": "MS5120W",
+   "brand": "Dell",
+   "name": "Компьютерная мышь Dell Mobile Pro Wireless Mouse - MS5120W - Titan Gray",
+   "price": 16946
+  },
+  {
+   "sku": "NSM2(EU)",
+   "brand": "Ubiquiti",
+   "name": "NanoStation2 MIMO CPE, AirMax, EU",
+   "price": 46075
+  },
+  {
+   "sku": "OVA037zz",
+   "brand": "Belkin",
+   "name": "ScreenForce UltraGlass Anti-Microbial Screen Protection for iPhone 12/12 Pro",
+   "price": 6950
+  },
+  {
+   "sku": "OVA077zz",
+   "brand": "Belkin",
+   "name": "ScreenForce UltraGlass Anti-Microbial Screen Protection for iPhone 13 Mini",
+   "price": 6900
+  },
+  {
+   "sku": "OVA078zz",
+   "brand": "Belkin",
+   "name": "ScreenForce Pro UltraGlass Anti-Microbial Screen Protection for iPhone 14/13/13 Pro",
+   "price": 6900
+  },
+  {
+   "sku": "OVA079zz",
+   "brand": "Belkin",
+   "name": "ScreenForce Pro UltraGlass Anti-Microbial Screen Protection for iPhone 14 Plus/13 Pro Max",
+   "price": 6950
+  },
+  {
+   "sku": "OVA081zz",
+   "brand": "Belkin",
+   "name": "ScreenForce TemperedGlass Privacy Anti-Microbial Screen Protection for iPhone 14/13/13 Pro",
+   "price": 6500
+  },
+  {
+   "sku": "OVA082zz",
+   "brand": "Belkin",
+   "name": "ScreenForce TemperedGlass Privacy Anti-Microbial Screen Protection for iPhone 14 Plus/13 Pro Max",
+   "price": 6500
+  },
+  {
+   "sku": "OVA115zz",
+   "brand": "Belkin",
+   "name": "ScreenForce TemperedGlass Privacy Anti-Microbial Screen Protection for iPhone 14 Pro",
+   "price": 6500
+  },
+  {
+   "sku": "OVA116zz",
+   "brand": "Belkin",
+   "name": "ScreenForce TemperedGlass Privacy Anti-Microbial Screen Protection for iPhone 14 Pro Max",
+   "price": 6500
+  },
+  {
+   "sku": "OVA131zz",
+   "brand": "Belkin",
+   "name": "ScreenForce Pro UltraGlass2 AM Screen Protection for iPhone 15/14 Pro",
+   "price": 6250
+  },
+  {
+   "sku": "OVA132zz",
+   "brand": "Belkin",
+   "name": "ScreenForce Pro UltraGlass2 AM Screen Protection for iPhone 15 Plus/14 Pro Max",
+   "price": 6250
+  },
+  {
+   "sku": "OVA133zz",
+   "brand": "Belkin",
+   "name": "ScreenForce Pro UltraGlass2 AM Screen Protection for iPhone 15 Pro",
+   "price": 6250
+  },
+  {
+   "sku": "OVA134zz",
+   "brand": "Belkin",
+   "name": "ScreenForce Pro UltraGlass2 AM Screen Protection for iPhone 15 Pro Max",
+   "price": 6250
+  },
+  {
+   "sku": "OVA135zz",
+   "brand": "Belkin",
+   "name": "ScreenForce Pro TemperedGlass AM Screen Protection for iPhone 15/14 Pro",
+   "price": 4350
+  },
+  {
+   "sku": "OVA137zz",
+   "brand": "Belkin",
+   "name": "ScreenForce Pro TemperedGlass AM Screen Protection for iPhone 15 Pro",
+   "price": 4350
+  },
+  {
+   "sku": "OVA138zz",
+   "brand": "Belkin",
+   "name": "ScreenForce Pro TemperedGlass AM Screen Protection for iPhone 15 Pro Max",
+   "price": 4350
+  },
+  {
+   "sku": "OVA147zz",
+   "brand": "Belkin",
+   "name": "ScreenForce Pro TemperedGlass Privacy AM Screen Protection for iPhone 15/14 Pro",
+   "price": 6250
+  },
+  {
+   "sku": "OVA148zz",
+   "brand": "Belkin",
+   "name": "ScreenForce Pro TemperedGlass Privacy AM Screen Protection for iPhone 15 Plus/14 Pro Max",
+   "price": 6250
+  },
+  {
+   "sku": "OVA149zz",
+   "brand": "Belkin",
+   "name": "ScreenForce Pro TemperedGlass Privacy AM Screen Protection for iPhone 15 Pro",
+   "price": 6250
+  },
+  {
+   "sku": "OVA150zz",
+   "brand": "Belkin",
+   "name": "ScreenForce Pro TemperedGlass Privacy AM Screen Protection for iPhone 15 Pro Max",
+   "price": 6250
+  },
+  {
+   "sku": "P2426H",
+   "brand": "Dell",
+   "name": "Монитор 24\" DELL PRO plus P2426H (210-BVKM)",
+   "price": 95325
+  },
+  {
+   "sku": "P2725HE",
+   "brand": "Dell",
+   "name": "Dell Pro 27 Plus USB-C Hub Monitor - P2725HE",
+   "price": 132990
+  },
+  {
+   "sku": "P2726H",
+   "brand": "Dell",
+   "name": "Монитор 27\" DELL PRO plus P2726H (210-BVKP)",
+   "price": 111600
+  },
+  {
+   "sku": "PA-0G1BB-EU",
+   "brand": "NZXT",
+   "name": "C Series ATX 1000 Watt 80 Plus Gold Version1 Analog Full-modular Power Supply, EU Power Cord",
+   "price": 81906
+  },
+  {
+   "sku": "PA-2G1BB-EU",
+   "brand": "NZXT",
+   "name": "C Series ATX 1200 Watt 80 Plus Gold Full-modular Power Supply, EU Power Cord",
+   "price": 111030
+  },
+  {
+   "sku": "PA-7G1BB-EU",
+   "brand": "NZXT",
+   "name": "C Series ATX 750 Watt 80 Plus Gold Version1 Analog Full-modular Power Supply, EU Power Cord",
+   "price": 57006
+  },
+  {
+   "sku": "PBE-5AC-500-EU",
+   "brand": "Ubiquiti",
+   "name": "PowerBeam 5AC, 500mm, EU",
+   "price": 91448
+  },
+  {
+   "sku": "PBE-5AC-620-EU",
+   "brand": "Ubiquiti",
+   "name": "PowerBeam 5AC, 620mm, EU",
+   "price": 132066
+  },
+  {
+   "sku": "PBE-5AC-Gen2-EU",
+   "brand": "Ubiquiti",
+   "name": "PowerBeam 5AC Gen2, EU",
+   "price": 64998
+  },
+  {
+   "sku": "PBE-5AC-ISO-Gen2-EU",
+   "brand": "Ubiquiti",
+   "name": "PowerBeam 5AC Isolator, Gen 2 EU",
+   "price": 75164
+  },
+  {
+   "sku": "PBE-M2-400-EU",
+   "brand": "Ubiquiti",
+   "name": "PowerBeam M2, 400mm, EU",
+   "price": 42632
+  },
+  {
+   "sku": "PBE-M5-400-EU",
+   "brand": "Ubiquiti",
+   "name": "PowerBeam M5, 400mm, EU",
+   "price": 51336
+  },
+  {
+   "sku": "PN7522W",
+   "brand": "Dell",
+   "name": "Стилус (Активное перо) Dell Premier Rechargeable Active Pen- PN7522W",
+   "price": 61359
+  },
+  {
+   "sku": "POE-24-12W-5P-EU",
+   "brand": "Ubiquiti",
+   "name": "Ubiquiti 24v, .5A Giga POE, white, 5-pack EU",
+   "price": 21948
+  },
+  {
+   "sku": "POE-24-12W-G EU",
+   "brand": "Ubiquiti",
+   "name": "24v, .5A Giga POE, EU",
+   "price": 6210
+  },
+  {
+   "sku": "POE-24-24W-G-EU",
+   "brand": "Ubiquiti",
+   "name": "POE Injector, 24VDC, 24W, Gbit, EU",
+   "price": 6256
+  },
+  {
+   "sku": "POE-24-30W-EU",
+   "brand": "Ubiquiti",
+   "name": "POE Injector, 24VDC, 30W, EU",
+   "price": 7906
+  },
+  {
+   "sku": "POE-24-30W-G-WH-EU",
+   "brand": "Ubiquiti",
+   "name": "24v, 1.25A Giga POE, white, EU",
+   "price": 7954
+  },
+  {
+   "sku": "POE-48-24W-G EU",
+   "brand": "Ubiquiti",
+   "name": "POE48V, .5A, GigE, EU",
+   "price": 8003
+  },
+  {
+   "sku": "POE-50-60W(EU)",
+   "brand": "Ubiquiti",
+   "name": "POE 50v, 1.2A, EU Cord",
+   "price": 15714
+  },
+  {
+   "sku": "Pro 5 KM526",
+   "brand": "Dell",
+   "name": "Комплект клавиатуры и компьютерной мыши DELL Pro 5 KM526 (Russian) / Black",
+   "price": 20925
+  },
+  {
+   "sku": "RC-TN120-B1",
+   "brand": "NZXT",
+   "name": "NZXT T120 - Black",
+   "price": 23558
+  },
+  {
+   "sku": "RC-TN120-W1",
+   "brand": "NZXT",
+   "name": "NZXT T120 - White",
+   "price": 23558
+  },
+  {
+   "sku": "RC-TR120-B1",
+   "brand": "NZXT",
+   "name": "NZXT T120 RGB - Black",
+   "price": 26391
+  },
+  {
+   "sku": "RC-TR120-W1",
+   "brand": "NZXT",
+   "name": "NZXT T120 RGB - White",
+   "price": 26391
+  },
+  {
+   "sku": "RD-5G30",
+   "brand": "Ubiquiti",
+   "name": "5GHz RocketDish, 30dBi, Rocket Kit",
+   "price": 82353
+  },
+  {
+   "sku": "RF-C12SF-B1",
+   "brand": "NZXT",
+   "name": "F120RGB Core - 120mm Hub-mounted RGB Fan - Single Pack (Black)",
+   "price": 7853
+  },
+  {
+   "sku": "RF-C12SF-W1",
+   "brand": "NZXT",
+   "name": "F120RGB Core - 120mm Hub-mounted RGB Fan - Single Pack (White)",
+   "price": 7853
+  },
+  {
+   "sku": "RF-C12TF-B1",
+   "brand": "NZXT",
+   "name": "F120RGB Core - 120mm Hub-mounted RGB Fan - Triple Pack (Black) w/RGB Controller",
+   "price": 27087
+  },
+  {
+   "sku": "RF-C12TF-W1",
+   "brand": "NZXT",
+   "name": "F120RGB Core - 120mm Hub-mounted RGB Fan - Triple Pack (White) w/RGB Controller",
+   "price": 27087
+  },
+  {
+   "sku": "RF-C14DF-B1",
+   "brand": "NZXT",
+   "name": "F140RGB Core - 140mm Hub-mounted RGB Fan - Twin Pack (Black) w/RGB Controller",
+   "price": 22813
+  },
+  {
+   "sku": "RF-C14DF-W1",
+   "brand": "NZXT",
+   "name": "F140RGB Core - 140mm Hub-mounted RGB Fan - Twin Pack (White) w/RGB Controller",
+   "price": 22813
+  },
+  {
+   "sku": "RF-C14SF-B1",
+   "brand": "NZXT",
+   "name": "F140RGB Core - 140mm Hub-mounted RGB Fan - Single Pack (Black)",
+   "price": 7853
+  },
+  {
+   "sku": "RF-C14SF-W1",
+   "brand": "NZXT",
+   "name": "F140RGB Core - 140mm Hub-mounted RGB Fan - Single Pack (White)",
+   "price": 7853
+  },
+  {
+   "sku": "RF-D12SF-B1",
+   "brand": "NZXT",
+   "name": "F120RGB Duo - 120mm Dual-sided RGB Fan - Single Pack (Black)",
+   "price": 12276
+  },
+  {
+   "sku": "RF-D12SF-W1",
+   "brand": "NZXT",
+   "name": "F120RGB Duo - 120mm Dual-sided RGB Fan - Single Pack (White)",
+   "price": 12276
+  },
+  {
+   "sku": "RF-D12TF-W1",
+   "brand": "NZXT",
+   "name": "F120RGB Duo - 120mm Dual-sided RGB Fan - Triple Pack (White) w/RGB Controller",
+   "price": 43389
+  },
+  {
+   "sku": "RF-D14DF-B1",
+   "brand": "NZXT",
+   "name": "F140RGB Duo - 140mm Dual-sided RGB Fan - Twin Pack (Black) w/RGB Controller",
+   "price": 31560
+  },
+  {
+   "sku": "RF-D14DF-W1",
+   "brand": "NZXT",
+   "name": "F140RGB Duo - 140mm Dual-sided RGB Fan - Twin Pack (White) w/RGB Controller",
+   "price": 31560
+  },
+  {
+   "sku": "RF-D14SF-B1",
+   "brand": "NZXT",
+   "name": "F140RGB Duo - 140mm Dual-sided RGB Fan - Single Pack (Black)",
+   "price": 12972
+  },
+  {
+   "sku": "RF-D14SF-W1",
+   "brand": "NZXT",
+   "name": "F140RGB Duo - 140mm Dual-sided RGB Fan - Single Pack (White)",
+   "price": 12972
+  },
+  {
+   "sku": "RP-5AC-Gen2-EU",
+   "brand": "Ubiquiti",
+   "name": "Rocket Prism 5AC Gen2, EU",
+   "price": 134320
+  },
+  {
+   "sku": "S2425H",
+   "brand": "Dell",
+   "name": "Dell 24 Monitor - S2425H - 60.45 cm (23.8”)",
+   "price": 46500
+  },
+  {
+   "sku": "S2725H",
+   "brand": "Dell",
+   "name": "Dell 27 Plus Monitor - S2725H",
+   "price": 79050
+  },
+  {
+   "sku": "SE2425HM",
+   "brand": "Dell",
+   "name": "Dell 24 Monitor - SE2425HM",
+   "price": 59520
+  },
+  {
+   "sku": "SE2725HM",
+   "brand": "Dell",
+   "name": "Dell 27 Monitor - SE2725HM",
+   "price": 77190
+  },
+  {
+   "sku": "SE3436",
+   "brand": "LDNIO",
+   "name": "65W GaN Technology+TURBO, POWER ENGINE, Support PPS/PD3.0/QC3.0/QC2.0/SCP/AFC and other fast charging protocols EU plug",
+   "price": 6320
+  },
+  {
+   "sku": "SE4432",
+   "brand": "LDNIO",
+   "name": "POWER SOCKET (4 port ), 100-250V, 10A, 2500W, USB PORT (4 port), OUT PUT:5V/3.4A (Charger)",
+   "price": 4576
+  },
+  {
+   "sku": "U-AirWire",
+   "brand": "Ubiquiti",
+   "name": "High-Performance STR MLO WiFi 7 wireless adapter with a super antenna design for multi-gigabit speeds at extended range",
+   "price": 118910
+  },
+  {
+   "sku": "U-Cable-Patch-0.3M-RJ45",
+   "brand": "Ubiquiti",
+   "name": "Ubiquiti UniFi Patch Cable with bendable booted RJ45, 0.3M, white",
+   "price": 1349
+  },
+  {
+   "sku": "U-Cable-Patch-0.3M-RJ45-BL",
+   "brand": "Ubiquiti",
+   "name": "Ubiquiti UniFi Patch Cable with bendable booted RJ45, 0.3M, blue",
+   "price": 1349
+  },
+  {
+   "sku": "U-LTE-Pro-EU",
+   "brand": "Ubiquiti",
+   "name": "UniFi LTE WAN Backup with 3rd Party SIM Card Support, EU",
+   "price": 150011
+  },
+  {
+   "sku": "U-PoE++-EU",
+   "brand": "Ubiquiti",
+   "name": "PoE, 60W, 48V, 1.25A",
+   "price": 14950
+  },
+  {
+   "sku": "U-PoE+-EU",
+   "brand": "Ubiquiti",
+   "name": "PoE+, 30W, 48V, 0.65A",
+   "price": 8234
+  },
+  {
+   "sku": "U2422H",
+   "brand": "Dell",
+   "name": "Монитор Dell UltraSharp 24 Monitor - U2422H - 60.47cm (23.8'')",
+   "price": 181126
+  },
+  {
+   "sku": "U2724D",
+   "brand": "Dell",
+   "name": "Монитор 27\" DELL UltraSharp U2724D (210-BKVB)",
+   "price": 201345
+  },
+  {
+   "sku": "U2724DE",
+   "brand": "Dell",
+   "name": "Dell UltraSharp 27 Thunderbolt Hub Monitor - U2724DE, 68.4cm (27\")",
+   "price": 232500
+  },
+  {
+   "sku": "U3425WE",
+   "brand": "Dell",
+   "name": "Монитор 34\" DELL UltraSharp U3425WE (210-BMDW)",
+   "price": 464535
+  },
+  {
+   "sku": "U3824DW",
+   "brand": "Dell",
+   "name": "Монитор 38\" DELL UltraSharp U3824DW (210-BHXB)",
+   "price": 651000
+  },
+  {
+   "sku": "U6+",
+   "brand": "Ubiquiti",
+   "name": "UniFi WiFi6 2x2 compact PoE access point",
+   "price": 60904
+  },
+  {
+   "sku": "U6-Enterprise",
+   "brand": "Ubiquiti",
+   "name": "Ceiling-mount WiFi6E AP with 2.5GbE, 10.2Gbps over-the-air speed and 600+ client capacity",
+   "price": 162281
+  },
+  {
+   "sku": "U6-Enterprise-IW",
+   "brand": "Ubiquiti",
+   "name": "Wall-mount WiFi6 AP with 2.5 GbE, built-in POE switch, 10.2 Gbps over-the-air speed and 600+ client capacity",
+   "price": 181002
+  },
+  {
+   "sku": "U6-Extender-EU",
+   "brand": "Ubiquiti",
+   "name": "Plug and play wall outlet WiFi6 coverage extender",
+   "price": 88416
+  },
+  {
+   "sku": "U6-IW",
+   "brand": "Ubiquiti",
+   "name": "Wall-mount WiFi6 AP with built-in GbE POE switch, 5.3Gbps over-the-air speed and 300+ client capacity",
+   "price": 108398
+  },
+  {
+   "sku": "U6-Mesh-EU",
+   "brand": "Ubiquiti",
+   "name": "WiFi6 XMbps Indoor/Outdoor Enterprise Mesh AP",
+   "price": 107234
+  },
+  {
+   "sku": "U6-Mesh-Pro-EU",
+   "brand": "Ubiquiti",
+   "name": "Weatherproof pole- and wall-mountable WiFi 6 access point with a high-performance omnidirectional antenna for long-range, outdoor coverage",
+   "price": 118082
+  },
+  {
+   "sku": "U7-LR",
+   "brand": "Ubiquiti",
+   "name": "Compact, ceiling-mount WiFi 7 AP 3x3 long-range PoE access point with an integrated antenna design",
+   "price": 91423
+  },
+  {
+   "sku": "U7-Lite",
+   "brand": "Ubiquiti",
+   "name": "Compact, ceiling-mounted WiFi 7 AP with 4 spatial streams and 2.5 GbE uplink",
+   "price": 56697
+  },
+  {
+   "sku": "U7-Outdoor",
+   "brand": "Ubiquiti",
+   "name": "Indoor/outdoor WiFi 7 AP with integrated directional and included omni antennas",
+   "price": 117576
+  },
+  {
+   "sku": "U7-Pro",
+   "brand": "Ubiquiti",
+   "name": "Ceiling-mount WiFi 7 AP with 6 GHz support, 2.5 GbE uplink, 9.3 Gbps over-the-air speed, and 300+ client capacity",
+   "price": 108330
+  },
+  {
+   "sku": "U7-Pro-Max",
+   "brand": "Ubiquiti",
+   "name": "Ceiling-mount tri-band WiFi 7 AP with a dedicated scanning radio and 2.5 GbE uplink",
+   "price": 163530
+  },
+  {
+   "sku": "U7-Pro-Outdoor",
+   "brand": "Ubiquiti",
+   "name": "All Weather IP67 WiFi 7 AP with 6 spatial streams, integrated directional super antenna, and articulation mounting bracket",
+   "price": 165600
+  },
+  {
+   "sku": "U7-Pro-XG",
+   "brand": "Ubiquiti",
+   "name": "Ceiling-mounted 6-stream WiFi7 AP with 1/2.5/5/10GbE support",
+   "price": 111599
+  },
+  {
+   "sku": "U7-Pro-XGS",
+   "brand": "Ubiquiti",
+   "name": "Ceiling-mounted 8-stream WiFi7 AP with dedicated spectral scanning radio and 1/2.5/5/10GbE support",
+   "price": 171060
+  },
+  {
+   "sku": "UA-Hub-Door",
+   "brand": "Ubiquiti",
+   "name": "Ubiquiti UniFi Access Door Hub",
+   "price": 108159
+  },
+  {
+   "sku": "UA-Hub-EU",
+   "brand": "Ubiquiti",
+   "name": "UniFi Access Hub",
+   "price": 106021
+  },
+  {
+   "sku": "UA-Pro",
+   "brand": "Ubiquiti",
+   "name": "UniFi Access Reader Pro",
+   "price": 48500
+  },
+  {
+   "sku": "UACC-AP-AM",
+   "brand": "Ubiquiti",
+   "name": "Wall mount for Professional and Long-Range Flagship WiFi access points",
+   "price": 18139
+  },
+  {
+   "sku": "UACC-Adapter-AC-210W-EU",
+   "brand": "Ubiquiti",
+   "name": "AC-to-DC power adapter for UniFi switches, 210 W, 54V DC, white",
+   "price": 48161
+  },
+  {
+   "sku": "UACC-CKG2-Plus Stand",
+   "brand": "Ubiquiti",
+   "name": "Stand Accessory for Cloud Key Gen2 Plus",
+   "price": 11495
+  },
+  {
+   "sku": "UACC-CM-RJ45-1G",
+   "brand": "Ubiquiti",
+   "name": "RJ45 - 1Gbps SFP Module, SFP to RJ45",
+   "price": 9846
+  },
+  {
+   "sku": "UACC-ETH-SP-Pro",
+   "brand": "Ubiquiti",
+   "name": "ESD protection for outdoor high-speed networks",
+   "price": 10488
+  },
+  {
+   "sku": "UACC-Lite-AP-AM",
+   "brand": "Ubiquiti",
+   "name": "Arm Mount for Lite AP,",
+   "price": 12465
+  },
+  {
+   "sku": "UACC-OM-MM-10G-D-2",
+   "brand": "Ubiquiti",
+   "name": "Optical Module Multi-Mode, 10Gbps, 2-PACK",
+   "price": 21680
+  },
+  {
+   "sku": "UACC-OM-MM-1G-D-2",
+   "brand": "Ubiquiti",
+   "name": "Optical Module Multi-Mode, 1Gbps, 2-PACK",
+   "price": 9846
+  },
+  {
+   "sku": "UACC-OM-SFP28-SR",
+   "brand": "Ubiquiti",
+   "name": "Optical Module SFP28, 25Gbps, SR",
+   "price": 28227
+  },
+  {
+   "sku": "UACC-OM-SM-10G-D-2",
+   "brand": "Ubiquiti",
+   "name": "Optical Module Single-Mode Module, 10Gbps, 2-PACK",
+   "price": 49858
+  },
+  {
+   "sku": "UACC-OM-SM-10G-S-2",
+   "brand": "Ubiquiti",
+   "name": "Optical Module Single-Mode Module, 10Gbps, 2-PACK",
+   "price": 93799
+  },
+  {
+   "sku": "UACC-OM-SM-1G-S-2",
+   "brand": "Ubiquiti",
+   "name": "Optical Module Single-Mode Module, 1Gbps, BiDi, 2-PACK",
+   "price": 13386
+  },
+  {
+   "sku": "UACC-PoE+++-10G-EU",
+   "brand": "Ubiquiti",
+   "name": "Adapter with 10 GbE support that delivers up to 90 W of PoE",
+   "price": 26450
+  },
+  {
+   "sku": "UACC-PoE++-10G-EU",
+   "brand": "Ubiquiti",
+   "name": "Adapter with 10 GbE support that delivers up to 60 W of PoE",
+   "price": 21728
+  },
+  {
+   "sku": "UACC-PoE+-2.5G-EU",
+   "brand": "Ubiquiti",
+   "name": "Adapter with 2.5 GbE support that delivers up to 30 W of PoE",
+   "price": 10258
+  },
+  {
+   "sku": "UACC-UK-Ultra-Omni-Antenna",
+   "brand": "Ubiquiti",
+   "name": "Antenna and stand accessory kit that provides omnidirectional, extended range coverage for Swiss Army Knife Ultra",
+   "price": 10622
+  },
+  {
+   "sku": "UACC-UK-Ultra-Panel-Antenna",
+   "brand": "Ubiquiti",
+   "name": "Antenna accessory that provides 90-degree directional, extended range coverage for Swiss Army Knife Ultra",
+   "price": 22165
+  },
+  {
+   "sku": "UAP-AC-M-EU",
+   "brand": "Ubiquiti",
+   "name": "UniFi AC Mesh, EU",
+   "price": 51556
+  },
+  {
+   "sku": "UAP-AC-PRO-5",
+   "brand": "Ubiquiti",
+   "name": "UniFi Access Point, AC PRO 5 pack",
+   "price": 346581
+  },
+  {
+   "sku": "UAP-AC-PRO-EU",
+   "brand": "Ubiquiti",
+   "name": "UniFi Access Point, AC PRO, EU",
+   "price": 80025
+  },
+  {
+   "sku": "UCG-Industrial-EU",
+   "brand": "Ubiquiti",
+   "name": "Powerful multi-WAN UniFi Cloud Gateway with remote SIM support, featuring 10GbE, 2.5GbE PoE+ and 10G PoE++ output, microSD storage options, a full suite of advanced routing features, and complete UniFi application support",
+   "price": 347760
+  },
+  {
+   "sku": "UCG-Max-EU",
+   "brand": "Ubiquiti",
+   "name": "Powerful multi-WAN UniFi Cloud Gateway with 2.5 Gbps throughput, a complete suite of advanced routing and security features, and full UniFi application support, 512GB SSD pre-installed",
+   "price": 162427
+  },
+  {
+   "sku": "UCK-G2-SSD",
+   "brand": "Ubiquiti",
+   "name": "Compact UniFi Console with a pre-installed 1 TB SSD designed to run the full UniFi application suite",
+   "price": 144627
+  },
+  {
+   "sku": "UDB-EU",
+   "brand": "Ubiquiti",
+   "name": "Plug-and-play, wireless bridging PoE adapter with integrated UniFi WiFi Auto-Link",
+   "price": 58006
+  },
+  {
+   "sku": "UDM-Pro-EU",
+   "brand": "Ubiquiti",
+   "name": "1U Rackmount 10Gbps UniFi Multi-Application System with 3.5\" HDD Expansion and 8 Port Switch",
+   "price": 240948
+  },
+  {
+   "sku": "UDM-Pro-Max-EU",
+   "brand": "Ubiquiti",
+   "name": "UniFi Dream Machine Pro Max",
+   "price": 363814
+  },
+  {
+   "sku": "UDW-EU",
+   "brand": "Ubiquiti",
+   "name": "Space-efficient UniFi OS Console with integrated hi-density POE switching",
+   "price": 606056
+  },
+  {
+   "sku": "UFP-VIEWPORT",
+   "brand": "Ubiquiti",
+   "name": "UniFi Protect HDMI Live View Appliance",
+   "price": 121105
+  },
+  {
+   "sku": "UISP-Connector-GND",
+   "brand": "Ubiquiti",
+   "name": "UISP Connector RJ45 Grounded, 20-pack",
+   "price": 12125
+  },
+  {
+   "sku": "UISP-Connector-SHD",
+   "brand": "Ubiquiti",
+   "name": "UISP Connector RJ45 Shielded, 100-pack",
+   "price": 12416
+  },
+  {
+   "sku": "UISP-Console-EU",
+   "brand": "Ubiquiti",
+   "name": "UISP console with an integrated, multi-gigabit Ethernet gateway",
+   "price": 180566
+  },
+  {
+   "sku": "UISP-Dish",
+   "brand": "Ubiquiti",
+   "name": "6GHz 1m dish with 30dBi gain and radio direct connect",
+   "price": 114494
+  },
+  {
+   "sku": "UISP-R-EU",
+   "brand": "Ubiquiti",
+   "name": "Gigabit, PoE router for MicroPoP applications",
+   "price": 92490
+  },
+  {
+   "sku": "UISP-R-Pro-EU",
+   "brand": "Ubiquiti",
+   "name": "10GbE Ethernet router for ISP application",
+   "price": 339403
+  },
+  {
+   "sku": "UISP-S-Pro-EU",
+   "brand": "Ubiquiti",
+   "name": "24-Port PoE Gigabit Switch with SFP+",
+   "price": 281252
+  },
+  {
+   "sku": "UK-Ultra",
+   "brand": "Ubiquiti",
+   "name": "Incredibly compact indoor/outdoor PoE access point with flexible mounting support and long-range antenna options",
+   "price": 45784
+  },
+  {
+   "sku": "UNAS-Pro-8-EU",
+   "brand": "Ubiquiti",
+   "name": "2U rack-mount NAS with (8) 2.5/3.5\" drive bays, high-availability 10 Gbps networking, USB-C connectivity, expandable NVMe storage, and 16GB DDR memory, designed for large-scale file storage and sharing",
+   "price": 479872
+  },
+  {
+   "sku": "UNAS-Pro-EU",
+   "brand": "Ubiquiti",
+   "name": "UniFi Drive managed 2U NAS with 7xHDD and 10Gbps support",
+   "price": 315606
+  },
+  {
+   "sku": "UNVR-EU",
+   "brand": "Ubiquiti",
+   "name": "UniFi 4Bay Network Video Recorder",
+   "price": 182215
+  },
+  {
+   "sku": "UNVR-Pro-EU",
+   "brand": "Ubiquiti",
+   "name": "UniFi Protect 7Bay Network Video Recorder",
+   "price": 306811
+  },
+  {
+   "sku": "UP-Chime-EU",
+   "brand": "Ubiquiti",
+   "name": "UniFi Wireless plug and play notification and alarm speaker device",
+   "price": 35939
+  },
+  {
+   "sku": "UPS-2U-EU",
+   "brand": "Ubiquiti",
+   "name": "UniFi managed 1.5 KVA rackmount uninterruptible power supply with 8 outlets",
+   "price": 183218
+  },
+  {
+   "sku": "US-24-EU",
+   "brand": "Ubiquiti",
+   "name": "Ubiquiti UniFi Switch, 24 Port, EU",
+   "price": 112716
+  },
+  {
+   "sku": "US-8-60W-EU",
+   "brand": "Ubiquiti",
+   "name": "8-Port Fully Managed Gigabit Switch with 4 IEEE 802.3af Includes 60W Power Supply, EU",
+   "price": 61838
+  },
+  {
+   "sku": "USW-16-POE-EU",
+   "brand": "Ubiquiti",
+   "name": "UniFi 16Port Gigabit Switch with PoE and SFP",
+   "price": 178756
+  },
+  {
+   "sku": "USW-24-EU",
+   "brand": "Ubiquiti",
+   "name": "UniFi 24Port Gigabit Switch with SFP",
+   "price": 135516
+  },
+  {
+   "sku": "USW-48-EU",
+   "brand": "Ubiquiti",
+   "name": "UniFi 48Port Gigabit Switch with SFP",
+   "price": 229793
+  },
+  {
+   "sku": "USW-48-POE-EU",
+   "brand": "Ubiquiti",
+   "name": "UniFi 48Port Gigabit Switch with PoE and SFP",
+   "price": 351670
+  },
+  {
+   "sku": "USW-Aggregation-EU",
+   "brand": "Ubiquiti",
+   "name": "UniFi 8Port 10 Gigabit SFP+ Aggregation Switch",
+   "price": 159252
+  },
+  {
+   "sku": "USW-Enterprise-48-PoE-EU",
+   "brand": "Ubiquiti",
+   "name": "UniFi 48 port 2.5GbE POE switch with SFP+ uplink",
+   "price": 880469
+  },
+  {
+   "sku": "USW-Enterprise-8-PoE-EU",
+   "brand": "Ubiquiti",
+   "name": "Ubiquiti UniFi 8 port 2.5GbE POE switch with SFP+ uplink",
+   "price": 261656
+  },
+  {
+   "sku": "USW-EnterpriseXG-24-EU",
+   "brand": "Ubiquiti",
+   "name": "UniFi 24 port 10GbE switch with SFP28 uplink",
+   "price": 698012
+  },
+  {
+   "sku": "USW-Flex",
+   "brand": "Ubiquiti",
+   "name": "UniFi Indoor/outdoor 5Port Poe Gigabit Switch with 802.3bt Input Power Support",
+   "price": 57764
+  },
+  {
+   "sku": "USW-Flex-2.5G-5-EU",
+   "brand": "Ubiquiti",
+   "name": "Compact, 5-port 2.5G switch with that can be powered with PoE or a USB-C adapter",
+   "price": 30222
+  },
+  {
+   "sku": "USW-Flex-2.5G-8-EU",
+   "brand": "Ubiquiti",
+   "name": "Flexible, 8-port 2.5G switch with a 10G RJ45/SFP+ combo uplink port that can be powered with PoE+ or a USB-C adapter",
+   "price": 93610
+  },
+  {
+   "sku": "USW-Flex-2.5G-8-PoE",
+   "brand": "Ubiquiti",
+   "name": "Flexible, 8-port 2.5G PoE++ switch with a 10G RJ45/SFP+ combo uplink port that can be powered with PoE++ or an AC adapter",
+   "price": 116932
+  },
+  {
+   "sku": "USW-Flex-Mini-EU",
+   "brand": "Ubiquiti",
+   "name": "UniFi Compact 5Port Gigabit Desktop Switch",
+   "price": 16836
+  },
+  {
+   "sku": "USW-Lite-16-POE-EU",
+   "brand": "Ubiquiti",
+   "name": "UniFi Desktop 16Port Gigabit Switch with PoE",
+   "price": 120704
+  },
+  {
+   "sku": "USW-Lite-8-POE-EU",
+   "brand": "Ubiquiti",
+   "name": "UniFi Low-cost Desktop 8Port Gigabit Switch with POE",
+   "price": 65734
+  },
+  {
+   "sku": "USW-Pro-24-EU",
+   "brand": "Ubiquiti",
+   "name": "UniFi Professional 24Port Gigabit Switch with Layer3 Features and SFP+",
+   "price": 222421
+  },
+  {
+   "sku": "USW-Pro-24-POE-EU",
+   "brand": "Ubiquiti",
+   "name": "UniFi 24Port Gigabit Switch with 802.3bt PoE, Layer3 Features and SFP+",
+   "price": 412068
+  },
+  {
+   "sku": "USW-Pro-48-POE-EU",
+   "brand": "Ubiquiti",
+   "name": "UniFi 48Port Gigabit Switch with 802.3bt PoE, Layer3 Features and SFP+",
+   "price": 621916
+  },
+  {
+   "sku": "USW-Pro-8-PoE-EU",
+   "brand": "Ubiquiti",
+   "name": "UniFi 8 port GbE POE++ switch with SFP+ uplink",
+   "price": 170429
+  },
+  {
+   "sku": "USW-Pro-Aggregation-EU",
+   "brand": "Ubiquiti",
+   "name": "UniFi 28 Fiber Ports 10 Gigabit Aggregation Switch",
+   "price": 545528
+  },
+  {
+   "sku": "USW-Pro-HD-24-EU",
+   "brand": "Ubiquiti",
+   "name": "Professional-grade, Layer 3 Etherlighting switch with (2) 10 GbE, (22) 2.5 GbE, and (4) 10G SFP+ ports",
+   "price": 347891
+  },
+  {
+   "sku": "USW-Pro-HD-24-PoE-EU",
+   "brand": "Ubiquiti",
+   "name": "Professional-grade, Layer 3 Etherlighting switch with (2) 10 GbE PoE++, (22) 2.5 GbE PoE++, and (4) 10G SFP+ ports",
+   "price": 567208
+  },
+  {
+   "sku": "USW-Pro-Max-16-EU",
+   "brand": "Ubiquiti",
+   "name": "UniFi Layer 3 Etherlighting switch with (12) GbE, (4) 2.5 GbE, and (2) 10G SFP+ ports",
+   "price": 159808
+  },
+  {
+   "sku": "USW-Pro-Max-24-EU",
+   "brand": "Ubiquiti",
+   "name": "UniFi 24 port multi-gigabit switch, with layer3 features and etherlighting",
+   "price": 246429
+  },
+  {
+   "sku": "USW-Pro-Max-24-PoE-EU",
+   "brand": "Ubiquiti",
+   "name": "UniFi 24 port multi-gigabit PoE++ switch, with layer3 features and etherlighting",
+   "price": 468326
+  },
+  {
+   "sku": "USW-Pro-Max-48-EU",
+   "brand": "Ubiquiti",
+   "name": "UniFi 48 port multi-gigabit switch, with layer3 features and etherlighting",
+   "price": 383732
+  },
+  {
+   "sku": "USW-Pro-Max-48-PoE-EU",
+   "brand": "Ubiquiti",
+   "name": "UniFi 48 port multi-gigabit PoE++ switch, with layer3 features and etherlighting",
+   "price": 751502
+  },
+  {
+   "sku": "USW-Pro-XG-10-PoE-EU",
+   "brand": "Ubiquiti",
+   "name": "1U, professional-grade 10-port Layer 3 Etherlighting switch with (10) 10 GbE PoE++ and (2) 10G SFP+ ports",
+   "price": 421498
+  },
+  {
+   "sku": "USW-Pro-XG-24-EU",
+   "brand": "Ubiquiti",
+   "name": "Professional-grade, 24-port Layer 3 Etherlightingв„ў switch with (16) 2.5 GbE, (32) 10 GbE, and (4) 25G SFP28 ports",
+   "price": 653062
+  },
+  {
+   "sku": "USW-Pro-XG-24-PoE-EU",
+   "brand": "Ubiquiti",
+   "name": "Professional-grade, 24-port Layer 3 Etherlightingв„ў switch with (8) 2.5 GbE PoE++, (16) 10 GbE PoE++, and (2) 25G SFP28 ports",
+   "price": 1062922
+  },
+  {
+   "sku": "USW-Pro-XG-48-EU",
+   "brand": "Ubiquiti",
+   "name": "Professional-grade, 48-port Layer 3 Etherlighting switch with (16) 2.5 GbE, (32) 10 GbE, and (4) 25G SFP28 ports",
+   "price": 1179578
+  },
+  {
+   "sku": "USW-Pro-XG-8-PoE-EU",
+   "brand": "Ubiquiti",
+   "name": "Compact desktop/wall-mountable, professional-grade 8-port Layer 3 Etherlightingв„ў switch with (8) 10 GbE PoE++ and (2) 10G SFP+ ports",
+   "price": 301428
+  },
+  {
+   "sku": "USW-Pro-XG-Aggregation-EU",
+   "brand": "Ubiquiti",
+   "name": "Professional-grade 32-port, Layer 3 Etherlightingв„ў switch for high-capacity 25G SFP28 connections",
+   "price": 1472046
+  },
+  {
+   "sku": "USW-Ultra",
+   "brand": "Ubiquiti",
+   "name": "UniFi 8 port GbE PoE+ Switch powered by PoE ++ input",
+   "price": 60168
+  },
+  {
+   "sku": "USW-Ultra-210W-EU",
+   "brand": "Ubiquiti",
+   "name": "UniFi 8 port GbE PoE+ Switch powered by PoE ++input, 210W power adapter included",
+   "price": 117392
+  },
+  {
+   "sku": "USW-Ultra-60W-EU",
+   "brand": "Ubiquiti",
+   "name": "UniFi 8 port GbE PoE+ Switch powered by PoE ++ input, 60W power adapter included",
+   "price": 83122
+  },
+  {
+   "sku": "UTP-G3-Touch-Pro",
+   "brand": "Ubiquiti",
+   "name": "UniFi Talk 5\" touchscreen phone with HD voice handset and UniFi application integrations",
+   "price": 121026
+  },
+  {
+   "sku": "UVC-AI-360",
+   "brand": "Ubiquiti",
+   "name": "360 degree overhead view camera designed for computer vision applications",
+   "price": 243810
+  },
+  {
+   "sku": "UVC-AI-Pro",
+   "brand": "Ubiquiti",
+   "name": "Indoor/outdoor 4K PoE camera with 3x optical zoom and long-distance smart detection capability",
+   "price": 292698
+  },
+  {
+   "sku": "UVC-G3-FLEX",
+   "brand": "Ubiquiti",
+   "name": "UniFi Video Camera, G3, Flex",
+   "price": 41613
+  },
+  {
+   "sku": "UVC-G4-Dome",
+   "brand": "Ubiquiti",
+   "name": "4MP UniFi Protect Camera for ceiling mount applications",
+   "price": 104954
+  },
+  {
+   "sku": "UVC-G4-Dome-3",
+   "brand": "Ubiquiti",
+   "name": "4MP UniFi Protect Camera for ceiling mount applications, 3 pack",
+   "price": 303271
+  },
+  {
+   "sku": "UVC-G4-Doorbell-EU",
+   "brand": "Ubiquiti",
+   "name": "HD streaming Doorbell Camera with built-in display and UniFi Protect Controller Management",
+   "price": 109804
+  },
+  {
+   "sku": "UVC-G4-Doorbell-PS-EU",
+   "brand": "Ubiquiti",
+   "name": "UVC-G4-Doorbell and UVC-G4 Doorbell Pro Power Supply",
+   "price": 15957
+  },
+  {
+   "sku": "UVC-G4-INS-EU",
+   "brand": "Ubiquiti",
+   "name": "Plug-and-play wireless camera with 4MP resolution and wideangle lens",
+   "price": 63632
+  },
+  {
+   "sku": "UVC-G4-PRO",
+   "brand": "Ubiquiti",
+   "name": "Professional Indoor/Outdoor, 4K Video, 3x Optical Zoom, and POE support",
+   "price": 246623
+  },
+  {
+   "sku": "UVC-G5-Bullet",
+   "brand": "Ubiquiti",
+   "name": "UniFi Next-gen 2K HD PoE camera that can be deployed indoors or outside",
+   "price": 73866
+  },
+  {
+   "sku": "UVC-G5-Dome",
+   "brand": "Ubiquiti",
+   "name": "Next-gen 2K HD PoE ceiling camera designed for high-resolution, overhead surveillance",
+   "price": 106264
+  },
+  {
+   "sku": "UVC-G5-Dome-3",
+   "brand": "Ubiquiti",
+   "name": "Next-gen 2K HD PoE ceiling camera with enhanced dynamic range and low-light performance, 3-pack",
+   "price": 308606
+  },
+  {
+   "sku": "UVC-G5-Flex",
+   "brand": "Ubiquiti",
+   "name": "Next-gen 2K HD PoE camera designed for indoor/outdoor deployment",
+   "price": 76970
+  },
+  {
+   "sku": "UVC-G5-PTZ",
+   "brand": "Ubiquiti",
+   "name": "Full-weatherproof, ultra-fast 2K 4MP PTZ camera featuring optical zoom and flexible mounting options",
+   "price": 162524
+  },
+  {
+   "sku": "UVC-G6-Bullet-W",
+   "brand": "Ubiquiti",
+   "name": "All-weather 4K PoE camera with an ultra-wide viewing angle and long-range IR night vision, white",
+   "price": 124430
+  },
+  {
+   "sku": "UX-EU",
+   "brand": "Ubiquiti",
+   "name": "Plug & play scalable WiFi6 mesh system with integrated UniFi Gateway and up to 1500+ sqft coverage",
+   "price": 72799
+  },
+  {
+   "sku": "UXG-Pro-EU",
+   "brand": "Ubiquiti",
+   "name": "UniFi Next-Generation Gateway Professional",
+   "price": 277760
+  },
+  {
+   "sku": "WCA002vf1MWH",
+   "brand": "Belkin",
+   "name": "Single USB-A Wall Charger, 12W w/ 1M PVC A-LTG, WHT",
+   "price": 4000
+  },
+  {
+   "sku": "WCA003vfWH",
+   "brand": "Belkin",
+   "name": "20W PD Home Charger",
+   "price": 4750
+  },
+  {
+   "sku": "WCA004vf1MWH-B6",
+   "brand": "Belkin",
+   "name": "25W PD PPS Wall Charger - Universal for Samsung and Apple (Bundl",
+   "price": 7400
+  },
+  {
+   "sku": "WCA004vfWH",
+   "brand": "Belkin",
+   "name": "25W PD PPS Wall Charger - Universal for Samsung and Apple (Stand",
+   "price": 5200
+  },
+  {
+   "sku": "WCA005vfWH",
+   "brand": "Belkin",
+   "name": "30w USB-C PD PPS Wall Charger, White",
+   "price": 6500
+  },
+  {
+   "sku": "WCB010vfWH",
+   "brand": "Belkin",
+   "name": "DUAL 30W USB-C WALL CHARGER, PD 60W, WHT",
+   "price": 8600
+  },
+  {
+   "sku": "WCH010vfBK",
+   "brand": "Belkin",
+   "name": "108W 4-Ports USB GaN Desktop Charger (Dual C and Dual A) and 2M Cord",
+   "price": 25600
+  },
+  {
+   "sku": "WCH010vfWH",
+   "brand": "Belkin",
+   "name": "108W 4-Ports USB GaN Desktop Charger (Dual C and Dual A) and 2M Cord",
+   "price": 25600
+  },
+  {
+   "sku": "WCH011vfBK",
+   "brand": "Belkin",
+   "name": "45W PD PPS Dual USB-C GaN Charger Black - Universal",
+   "price": 12150
+  },
+  {
+   "sku": "WCH011vfWH",
+   "brand": "Belkin",
+   "name": "45W PD PPS Dual USB-C GaN Charger - Universal",
+   "price": 12150
+  },
+  {
+   "sku": "WCH013vfBK",
+   "brand": "Belkin",
+   "name": "65W PD PPS Dual USB-C GaN Charger Black - Universal",
+   "price": 13750
+  },
+  {
+   "sku": "WCH013vfWH",
+   "brand": "Belkin",
+   "name": "65W PD PPS Dual USB-C GaN Charger - Universal",
+   "price": 13750
+  },
+  {
+   "sku": "WCH014btWH",
+   "brand": "Belkin",
+   "name": "140w 4-ports USB GaN Wall Charger with UK, EU, US plug tips, White",
+   "price": 40900
+  },
+  {
+   "sku": "WD19DCS",
+   "brand": "Dell",
+   "name": "Докстанция Dell Performance Dock WD19DCS, 240W",
+   "price": 104436
+  },
+  {
+   "sku": "WIA001btBK",
+   "brand": "Belkin",
+   "name": "10W Wireless Charging Pad with Micro USB Cable / No PSU",
+   "price": 7150
+  },
+  {
+   "sku": "WIA001btWH",
+   "brand": "Belkin",
+   "name": "10W Wireless Charging Pad with Micro USB Cable / No PSU (White)",
+   "price": 7150
+  },
+  {
+   "sku": "WIA001vfBK",
+   "brand": "Belkin",
+   "name": "10W Wireless Charging Pad with PSU & Micro USB Cable",
+   "price": 10200
+  },
+  {
+   "sku": "WIA001vfWH",
+   "brand": "Belkin",
+   "name": "10W Wireless Charging Pad with PSU & Micro USB Cable",
+   "price": 10200
+  },
+  {
+   "sku": "WIA002btBK",
+   "brand": "Belkin",
+   "name": "BOOST↑CHARGE™ Wireless Charging Pad 15W (No PSU) BLACK",
+   "price": 7900
+  },
+  {
+   "sku": "WIA002btWH",
+   "brand": "Belkin",
+   "name": "BOOST↑CHARGE™ Wireless Charging Pad 15W (No PSU) WHITE",
+   "price": 7900
+  },
+  {
+   "sku": "WIA002vfBK",
+   "brand": "Belkin",
+   "name": "15W Wireless Charging Pad with EU PSU & USB-C Cable - Black",
+   "price": 12050
+  },
+  {
+   "sku": "WIA002vfWH",
+   "brand": "Belkin",
+   "name": "15W Wireless Charging Pad with EU PSU & USB-C Cable - White",
+   "price": 12050
+  },
+  {
+   "sku": "WIB001vfWH",
+   "brand": "Belkin",
+   "name": "10W Wireless Charging Stand with PSU & Micro USB Cable",
+   "price": 11700
+  },
+  {
+   "sku": "WIB002vfBK",
+   "brand": "Belkin",
+   "name": "BOOST↑CHARGE™ Wireless Charging Stand 15W (EU Power Supply Included), Black",
+   "price": 13000
+  },
+  {
+   "sku": "WIC004btBK",
+   "brand": "Belkin",
+   "name": "Magnetic Wireless Car Vent Mount + Car Charger, CLA",
+   "price": 12350
+  },
+  {
+   "sku": "WIC004btBK-NC",
+   "brand": "Belkin",
+   "name": "Magnetic Wireless Car Vent Mount + Car Charger, No CLA",
+   "price": 10950
+  },
+  {
+   "sku": "WIZ008vfWH",
+   "brand": "Belkin",
+   "name": "BOOST↑CHARGE™ Wireless Charging Dual Pads 15W, (EU Power Supply",
+   "price": 22650
+  },
+  {
+   "sku": "WL7024",
+   "brand": "Dell",
+   "name": "Наушники DELL Pro Premium Wireless WL7024 / Black",
+   "price": 139035
+  },
+  {
+   "sku": "Wave-AP-EU",
+   "brand": "Ubiquiti",
+   "name": "60GHz AP featuring full-duplex 1Gbps throughput, 5km+ range, and 16 client capacity",
+   "price": 294783
+  },
+  {
+   "sku": "Wave-AP-Micro-EU",
+   "brand": "Ubiquiti",
+   "name": "60GHz+5GHz multipoint base station with 90 degree sectoral coverage, 15 client capacity, and 2.7Gbps symmetrical speed",
+   "price": 279166
+  },
+  {
+   "sku": "Wave-Pico-EU",
+   "brand": "Ubiquiti",
+   "name": "60 GHz and 5 GHz client with 1 Gbps symmetrical speed and 1+ km range",
+   "price": 104081
+  }
+ ]
+}
