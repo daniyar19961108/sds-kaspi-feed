@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<kaspi_catalog date="2026-12-09T19:05:55" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
+<kaspi_catalog date="2026-12-12T07:55:53" xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">
   <company>WSP</company>
   <merchantid>30037772</merchantid>
   <offers>
@@ -31,7 +31,7 @@
       <model>Gaming mesh chair X-Air Pro</model>
       <brand>AndaSeat</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="30"/>
+        <availability available="yes" storeId="PP11" stockCount="28"/>
       </availabilities>
       <price>125615</price>
     </offer>
@@ -63,7 +63,7 @@
       <model>T-Pro 2</model>
       <brand>AndaSeat</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="6"/>
+        <availability available="yes" storeId="PP11" stockCount="5"/>
       </availabilities>
       <price>146020</price>
     </offer>
@@ -87,7 +87,7 @@
       <model>Kaiser 4 XL</model>
       <brand>AndaSeat</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="2"/>
+        <availability available="yes" storeId="PP11" stockCount="1"/>
       </availabilities>
       <price>204185</price>
     </offer>
@@ -151,7 +151,7 @@
       <model>Luna series</model>
       <brand>AndaSeat</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="107"/>
+        <availability available="yes" storeId="PP11" stockCount="70"/>
       </availabilities>
       <price>86330</price>
     </offer>
@@ -175,7 +175,7 @@
       <model>Jungle 2</model>
       <brand>AndaSeat</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="19"/>
+        <availability available="yes" storeId="PP11" stockCount="17"/>
       </availabilities>
       <price>103305</price>
     </offer>
@@ -191,7 +191,7 @@
       <model>20,000 MAH 30W POWER DELIVERY POWER BANK</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="69"/>
+        <availability available="yes" storeId="PP11" stockCount="68"/>
       </availabilities>
       <price>23400</price>
     </offer>
@@ -223,7 +223,7 @@
       <model>10K Power Bank with USB-C 15W, Dual USB-A, 15cm USB-A to C Cable</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="54"/>
+        <availability available="yes" storeId="PP11" stockCount="53"/>
       </availabilities>
       <price>8700</price>
     </offer>
@@ -695,7 +695,7 @@
       <model>108W 4-Ports USB GaN Desktop Charger (Dual C and Dual A) and 2M Cord</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="50"/>
+        <availability available="yes" storeId="PP11" stockCount="45"/>
       </availabilities>
       <price>25600</price>
     </offer>
@@ -719,7 +719,7 @@
       <model>65W PD PPS Dual USB-C GaN Charger Black - Universal</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="55"/>
+        <availability available="yes" storeId="PP11" stockCount="54"/>
       </availabilities>
       <price>13750</price>
     </offer>
@@ -831,7 +831,7 @@
       <model>Magnetic Wireless Car Vent Mount + Car Charger, No CLA</model>
       <brand>Belkin</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="25"/>
+        <availability available="yes" storeId="PP11" stockCount="23"/>
       </availabilities>
       <price>10950</price>
     </offer>
@@ -863,7 +863,7 @@
       <model>ALIENWARE 500HZ GAMING MONITOR</model>
       <brand>Dell</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="103"/>
+        <availability available="yes" storeId="PP11" stockCount="88"/>
       </availabilities>
       <price>312945</price>
     </offer>
@@ -991,7 +991,7 @@
       <model>Комплект клавиатуры и компьютерной мыши DELL Pro 5 KM526 (Russian) / Black</model>
       <brand>Dell</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="17"/>
+        <availability available="yes" storeId="PP11" stockCount="16"/>
       </availabilities>
       <price>20925</price>
     </offer>
@@ -1087,7 +1087,7 @@
       <model>Наушники Havit беспроводные H670BT / Silver</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="37"/>
+        <availability available="yes" storeId="PP11" stockCount="36"/>
       </availabilities>
       <price>19964</price>
     </offer>
@@ -1095,7 +1095,7 @@
       <model>Наушники Havit беспроводные H635BT / Grey</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="59"/>
+        <availability available="yes" storeId="PP11" stockCount="58"/>
       </availabilities>
       <price>10718</price>
     </offer>
@@ -1103,7 +1103,7 @@
       <model>Наушники Havit беспроводные H670BT / Green</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="48"/>
+        <availability available="yes" storeId="PP11" stockCount="32"/>
       </availabilities>
       <price>19964</price>
     </offer>
@@ -1111,7 +1111,7 @@
       <model>Наушники Havit беспроводные H633BT / Black</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="151"/>
+        <availability available="yes" storeId="PP11" stockCount="101"/>
       </availabilities>
       <price>4554</price>
     </offer>
@@ -1135,7 +1135,7 @@
       <model>Наушники Havit беспроводные H633BT / Beige</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="78"/>
+        <availability available="yes" storeId="PP11" stockCount="76"/>
       </availabilities>
       <price>4554</price>
     </offer>
@@ -1151,7 +1151,7 @@
       <model>Наушники Havit беспроводные H612BT PRO / Beige</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="31"/>
+        <availability available="yes" storeId="PP11" stockCount="21"/>
       </availabilities>
       <price>5796</price>
     </offer>
@@ -1159,7 +1159,7 @@
       <model>Наушники Havit проводные Fuxi-H5d/ Black</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="17"/>
+        <availability available="yes" storeId="PP11" stockCount="13"/>
       </availabilities>
       <price>4968</price>
     </offer>
@@ -1167,7 +1167,7 @@
       <model>Наушники Havit проводные Fuxi-H5d / White+Black</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="39"/>
+        <availability available="yes" storeId="PP11" stockCount="37"/>
       </availabilities>
       <price>4968</price>
     </offer>
@@ -1207,7 +1207,7 @@
       <model>Наушники Havit Fuxi-H3 Plus / black / 2030120040102052 Plus; Gaming series-2.4G Gaming headphone</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="13"/>
+        <availability available="yes" storeId="PP11" stockCount="12"/>
       </availabilities>
       <price>12604</price>
     </offer>
@@ -1223,7 +1223,7 @@
       <model>Наушники Havit проводные Fuxi-H7 / Black</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="3"/>
+        <availability available="yes" storeId="PP11" stockCount="4"/>
       </availabilities>
       <price>18446</price>
     </offer>
@@ -1287,7 +1287,7 @@
       <model>Комплект клавиатуры и компьютерной мыши Havit KB271WB / black+grey /203015005099373; PC series-Wireless keyboard+mouse combo</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="29"/>
+        <availability available="yes" storeId="PP11" stockCount="28"/>
       </availabilities>
       <price>6808</price>
     </offer>
@@ -1303,7 +1303,7 @@
       <model>Компьютерная мышь Havit MS72 / Black / 203016005500047; PC series-USB mouse</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="33"/>
+        <availability available="yes" storeId="PP11" stockCount="32"/>
       </availabilities>
       <price>1242</price>
     </offer>
@@ -1367,7 +1367,7 @@
       <model>Компьютерная мышь Havit MS626GT / Gray / 203016005700038; PC series-Wireless mouse</model>
       <brand>Havit</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="18"/>
+        <availability available="yes" storeId="PP11" stockCount="17"/>
       </availabilities>
       <price>1380</price>
     </offer>
@@ -1615,7 +1615,7 @@
       <model>POWER SOCKET (4 port ), 100-250V, 10A, 2500W, USB PORT (4 port), OUT PUT:5V/3.4A (Charger)</model>
       <brand>LDNIO</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="19"/>
+        <availability available="yes" storeId="PP11" stockCount="13"/>
       </availabilities>
       <price>4576</price>
     </offer>
@@ -1679,7 +1679,7 @@
       <model>Компьютерная мышь SCYROX V8 /BLACK/6977902640129</model>
       <brand>Lamzu</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="9"/>
+        <availability available="yes" storeId="PP11" stockCount="8"/>
       </availabilities>
       <price>30641</price>
     </offer>
@@ -1795,14 +1795,6 @@
       </availabilities>
       <price>4752</price>
     </offer>
-    <offer sku="787996936000">
-      <model>КОВРИК ДЛЯ МЫШИ LAMZU ENERGON/470*410mm/SCR base/787996936000</model>
-      <brand>Lamzu</brand>
-      <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="29"/>
-      </availabilities>
-      <price>9009</price>
-    </offer>
     <offer sku="787996936048">
       <model>LAMZU Atlantis Mini, sapphire skate, 2 piecs in 1 set, retail package</model>
       <brand>Lamzu</brand>
@@ -1810,30 +1802,6 @@
         <availability available="yes" storeId="PP11" stockCount="35"/>
       </availabilities>
       <price>11732</price>
-    </offer>
-    <offer sku="12SA000KRU">
-      <model>Моноблок LENOVO THINKCENTRE NEO 50A 27 GEN 5 (12SA000-KRU) i5-13420H 16GB 512GB</model>
-      <brand>Lenovo</brand>
-      <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="56"/>
-      </availabilities>
-      <price>555450</price>
-    </offer>
-    <offer sku="12SA000PRU">
-      <model>Моноблок Lenovo ThinkCentre neo 50a 27 Gen 5 i5-13420H 8GB 512GB</model>
-      <brand>Lenovo</brand>
-      <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="102"/>
-      </availabilities>
-      <price>472500</price>
-    </offer>
-    <offer sku="12SA0028RU">
-      <model>12SA0028RU Моноблок Lenovo ThinkCentre neo 50a 27 Gen 5 Core 7 240H 16GB 512GB Intel Graphics</model>
-      <brand>Lenovo</brand>
-      <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="152"/>
-      </availabilities>
-      <price>632100</price>
     </offer>
     <offer sku="12SAZD1VWW">
       <model>Моноблок LenovoThinkCentre neo 50a 27 Gen 5</model>
@@ -1847,7 +1815,7 @@
       <model>12SC00GXGW Моноблок Lenovo ThinkCentre neo 50a 24 Gen 5 Core i5-13420H 8GB 512GB UHD Graphics</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="46"/>
+        <availability available="yes" storeId="PP11" stockCount="1"/>
       </availabilities>
       <price>464100</price>
     </offer>
@@ -1858,14 +1826,6 @@
         <availability available="yes" storeId="PP11" stockCount="8"/>
       </availabilities>
       <price>488905</price>
-    </offer>
-    <offer sku="13QF0038GV">
-      <model>13QF0038GV Моноблок Lenovo ThinkCentre neo 50a 27 Gen 6 Core Ultra 7 256V 16GB 512GB Arc Graphics 140V</model>
-      <brand>Lenovo</brand>
-      <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="28"/>
-      </availabilities>
-      <price>493500</price>
     </offer>
     <offer sku="21NTSAAX00">
       <model>Ноутбук Lenovo ThinkPad X1 Carbon G13 21NTSAAX00</model>
@@ -1879,39 +1839,31 @@
       <model>Ноутбук Lenovo ThinkBook 14 Gen 8 IAL Ultra 5 225U 16GB 512GB</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="59"/>
+        <availability available="yes" storeId="PP11" stockCount="25"/>
       </availabilities>
       <price>470250</price>
+    </offer>
+    <offer sku="21T00037FW">
+      <model>21T00037FW Ноутбук Lenovo ThinkPad E14 Gen 7 Ryzen 7 250 16GB 512GB</model>
+      <brand>Lenovo</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP11" stockCount="8"/>
+      </availabilities>
+      <price>574020</price>
     </offer>
     <offer sku="21T0004QFW">
       <model>21T0004QFW Ноутбук Lenovo ThinkPad E14 Gen 7 Ryzen 5 220 16GB 512GB</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="8"/>
+        <availability available="yes" storeId="PP11" stockCount="9"/>
       </availabilities>
       <price>568160</price>
-    </offer>
-    <offer sku="21US000CFW">
-      <model>Ноутбук Lenovo ThinkBook 16 G9 IRL Core i5-13420H 16GB 512GB UHD Graphics</model>
-      <brand>Lenovo</brand>
-      <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="39"/>
-      </availabilities>
-      <price>480830</price>
-    </offer>
-    <offer sku="21UY000UFW">
-      <model>Ноутбук Lenovo ThinkBook 14 G9 IRL Core i5 210H/8GB/512GB SSD/Integrated Graphics</model>
-      <brand>Lenovo</brand>
-      <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="16"/>
-      </availabilities>
-      <price>345900</price>
     </offer>
     <offer sku="21V700BGFW">
       <model>21V700BGFW Ноутбук Lenovo ThinkPad X1 Carbon Gen 14 Ultra 5 325 32GB 512GB Intel Graphics Win 11 Pro</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="7"/>
+        <availability available="yes" storeId="PP11" stockCount="2"/>
       </availabilities>
       <price>1392840</price>
     </offer>
@@ -1919,7 +1871,7 @@
       <model>Ноутбук Lenovo ThinkPad T14 Gen 7 Core Ultra 7 355 21WN004NFW 32GB 1TB</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="58"/>
+        <availability available="yes" storeId="PP11" stockCount="57"/>
       </availabilities>
       <price>1230000</price>
     </offer>
@@ -1927,7 +1879,7 @@
       <model>Ноутбук Lenovo ThinkPad T14 Gen 7 Core Ultra 5/32GB/512GB SSD/Integrated Graphics/14" WUXGA/Windows</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="42"/>
+        <availability available="yes" storeId="PP11" stockCount="19"/>
       </availabilities>
       <price>1173420</price>
     </offer>
@@ -1935,7 +1887,7 @@
       <model>21WN005UFW Ноутбук Lenovo ThinkPad T14 Gen 7 Ultra 5 325 32GB 512GB Intel Graphics Win 11 Pro</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="13"/>
+        <availability available="yes" storeId="PP11" stockCount="3"/>
       </availabilities>
       <price>1104300</price>
     </offer>
@@ -1943,7 +1895,7 @@
       <model>21WN00ATFW Ноутбук Lenovo ThinkPad T14 Gen 7</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="48"/>
+        <availability available="yes" storeId="PP11" stockCount="49"/>
       </availabilities>
       <price>804540</price>
     </offer>
@@ -1951,7 +1903,7 @@
       <model>21WN00AUFW Ноутбук Lenovo ThinkPad T14 Gen 7 Core Ultra 7/16GB/512GB</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="12"/>
+        <availability available="yes" storeId="PP11" stockCount="11"/>
       </availabilities>
       <price>840000</price>
     </offer>
@@ -1959,7 +1911,7 @@
       <model>21WT0056FW Ноутбук Lenovo ThinkPad T16 Gen 5 Core Ultra 7/32GB/1TB</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="22"/>
+        <availability available="yes" storeId="PP11" stockCount="21"/>
       </availabilities>
       <price>1118250</price>
     </offer>
@@ -1967,7 +1919,7 @@
       <model>21WT0059FW Ноутбук Lenovo ThinkPad T16 Gen 5</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="1"/>
+        <availability available="yes" storeId="PP11" stockCount="51"/>
       </availabilities>
       <price>795900</price>
     </offer>
@@ -1999,7 +1951,7 @@
       <model>Ноутбук Lenovo ThinkPad E14 Gen 8 Core™ 5 320 21Y8006JFW 16GB 512GB</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="7"/>
+        <availability available="yes" storeId="PP11" stockCount="10"/>
       </availabilities>
       <price>584060</price>
     </offer>
@@ -2039,7 +1991,7 @@
       <model>22BG0054KJ Ноутбук Lenovo ThinkBook 14x ILL Intel Core Ultra 5 226V 16G 512GB</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="89"/>
+        <availability available="yes" storeId="PP11" stockCount="88"/>
       </availabilities>
       <price>486400</price>
     </offer>
@@ -2055,7 +2007,7 @@
       <model>Док-станция Lenovo USB-C Slim Travel Dock 4X11N40212</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="22"/>
+        <availability available="yes" storeId="PP11" stockCount="17"/>
       </availabilities>
       <price>22628</price>
     </offer>
@@ -2071,17 +2023,9 @@
       <model>Комплект клавиатуры и мыши Lenovo KB MICE_BO Eos3 2.4G KM BLK RU_CY AI 4X31R64481</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="57"/>
+        <availability available="yes" storeId="PP11" stockCount="27"/>
       </availabilities>
       <price>14840</price>
-    </offer>
-    <offer sku="4X40T84059">
-      <model>Рюкзак Lenovo 16-inch Laptop Backpack B210 Black (ECO) 4X40T84059</model>
-      <brand>Lenovo</brand>
-      <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="40"/>
-      </availabilities>
-      <price>6980</price>
     </offer>
     <offer sku="4X41L51716">
       <model>Чехол Lenovo ThinkPad Professional Sleeve 14" 4X41L51716</model>
@@ -2167,7 +2111,7 @@
       <model>82YY006HRU Ноутбук Lenovo V15 G4 ABP Ryzen 5 5625U 8GB 512GB Radeon Graphics</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="70"/>
+        <availability available="yes" storeId="PP11" stockCount="73"/>
       </availabilities>
       <price>277950</price>
     </offer>
@@ -2191,7 +2135,7 @@
       <model>83VD003LKJ Ноутбук Lenovo V15 G6 AMN AMD Ryzen™ 5 40 8GB 512GB</model>
       <brand>Lenovo</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="64"/>
+        <availability available="yes" storeId="PP11" stockCount="63"/>
       </availabilities>
       <price>314320</price>
     </offer>
@@ -2611,6 +2555,14 @@
       </availabilities>
       <price>64311</price>
     </offer>
+    <offer sku="AMO-5G13">
+      <model>5GHz AirMax Omni, 13dBi, rocket kit</model>
+      <brand>Ubiquiti</brand>
+      <availabilities>
+        <availability available="yes" storeId="PP11" stockCount="18"/>
+      </availabilities>
+      <price>85748</price>
+    </offer>
     <offer sku="AP-5AC-90-HD">
       <model>airPRISM 5GHz, 3x30 deg, High Density</model>
       <brand>Ubiquiti</brand>
@@ -2671,7 +2623,7 @@
       <model>Ethernet Surge Protector</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="451"/>
+        <availability available="yes" storeId="PP11" stockCount="685"/>
       </availabilities>
       <price>6762</price>
     </offer>
@@ -2727,7 +2679,7 @@
       <model>5GHz LTU Client Radio</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="111"/>
+        <availability available="yes" storeId="PP11" stockCount="106"/>
       </availabilities>
       <price>54514</price>
     </offer>
@@ -2743,7 +2695,7 @@
       <model>NanoLocoM2 MIMO CPE, AirMax , EU</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="60"/>
+        <availability available="yes" storeId="PP11" stockCount="57"/>
       </availabilities>
       <price>25511</price>
     </offer>
@@ -2839,7 +2791,7 @@
       <model>POE Injector, 24VDC, 30W, EU</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="47"/>
+        <availability available="yes" storeId="PP11" stockCount="39"/>
       </availabilities>
       <price>7906</price>
     </offer>
@@ -2879,7 +2831,7 @@
       <model>Rocket Prism 5AC Gen2, EU</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="1"/>
+        <availability available="yes" storeId="PP11" stockCount="156"/>
       </availabilities>
       <price>134320</price>
     </offer>
@@ -2919,7 +2871,7 @@
       <model>PoE, 60W, 48V, 1.25A</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="40"/>
+        <availability available="yes" storeId="PP11" stockCount="25"/>
       </availabilities>
       <price>14950</price>
     </offer>
@@ -2927,7 +2879,7 @@
       <model>PoE+, 30W, 48V, 0.65A</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="149"/>
+        <availability available="yes" storeId="PP11" stockCount="134"/>
       </availabilities>
       <price>8234</price>
     </offer>
@@ -2935,7 +2887,7 @@
       <model>UniFi WiFi6 2x2 compact PoE access point</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="337"/>
+        <availability available="yes" storeId="PP11" stockCount="264"/>
       </availabilities>
       <price>60904</price>
     </offer>
@@ -2959,7 +2911,7 @@
       <model>Plug and play wall outlet WiFi6 coverage extender</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="37"/>
+        <availability available="yes" storeId="PP11" stockCount="32"/>
       </availabilities>
       <price>88416</price>
     </offer>
@@ -2991,7 +2943,7 @@
       <model>Compact, ceiling-mount WiFi 7 AP 3x3 long-range PoE access point with an integrated antenna design</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="127"/>
+        <availability available="yes" storeId="PP11" stockCount="112"/>
       </availabilities>
       <price>91423</price>
     </offer>
@@ -2999,7 +2951,7 @@
       <model>Compact, ceiling-mounted WiFi 7 AP with 4 spatial streams and 2.5 GbE uplink</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="364"/>
+        <availability available="yes" storeId="PP11" stockCount="349"/>
       </availabilities>
       <price>56697</price>
     </offer>
@@ -3015,7 +2967,7 @@
       <model>Ceiling-mount WiFi 7 AP with 6 GHz support, 2.5 GbE uplink, 9.3 Gbps over-the-air speed, and 300+ client capacity</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="79"/>
+        <availability available="yes" storeId="PP11" stockCount="69"/>
       </availabilities>
       <price>108330</price>
     </offer>
@@ -3183,7 +3135,7 @@
       <model>Adapter with 10 GbE support that delivers up to 60 W of PoE</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="120"/>
+        <availability available="yes" storeId="PP11" stockCount="110"/>
       </availabilities>
       <price>21728</price>
     </offer>
@@ -3191,7 +3143,7 @@
       <model>Adapter with 2.5 GbE support that delivers up to 30 W of PoE</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="184"/>
+        <availability available="yes" storeId="PP11" stockCount="174"/>
       </availabilities>
       <price>10258</price>
     </offer>
@@ -3210,14 +3162,6 @@
         <availability available="yes" storeId="PP11" stockCount="74"/>
       </availabilities>
       <price>22165</price>
-    </offer>
-    <offer sku="UAP-AC-M-EU">
-      <model>UniFi AC Mesh, EU</model>
-      <brand>Ubiquiti</brand>
-      <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="1"/>
-      </availabilities>
-      <price>51556</price>
     </offer>
     <offer sku="UAP-AC-PRO-5">
       <model>UniFi Access Point, AC PRO 5 pack</model>
@@ -3247,7 +3191,7 @@
       <model>Powerful multi-WAN UniFi Cloud Gateway with 2.5 Gbps throughput, a complete suite of advanced routing and security features, and full UniFi application support, 512GB SSD pre-installed</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="23"/>
+        <availability available="yes" storeId="PP11" stockCount="21"/>
       </availabilities>
       <price>162427</price>
     </offer>
@@ -3383,7 +3327,7 @@
       <model>UniFi 4Bay Network Video Recorder</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="1"/>
+        <availability available="yes" storeId="PP11" stockCount="2"/>
       </availabilities>
       <price>182215</price>
     </offer>
@@ -3455,7 +3399,7 @@
       <model>UniFi 48Port Gigabit Switch with PoE and SFP</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="5"/>
+        <availability available="yes" storeId="PP11" stockCount="3"/>
       </availabilities>
       <price>351670</price>
     </offer>
@@ -3535,7 +3479,7 @@
       <model>UniFi Desktop 16Port Gigabit Switch with PoE</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="49"/>
+        <availability available="yes" storeId="PP11" stockCount="47"/>
       </availabilities>
       <price>120704</price>
     </offer>
@@ -3543,7 +3487,7 @@
       <model>UniFi Low-cost Desktop 8Port Gigabit Switch with POE</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="48"/>
+        <availability available="yes" storeId="PP11" stockCount="40"/>
       </availabilities>
       <price>65734</price>
     </offer>
@@ -3555,19 +3499,11 @@
       </availabilities>
       <price>222421</price>
     </offer>
-    <offer sku="USW-Pro-24-POE-EU">
-      <model>UniFi 24Port Gigabit Switch with 802.3bt PoE, Layer3 Features and SFP+</model>
-      <brand>Ubiquiti</brand>
-      <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="7"/>
-      </availabilities>
-      <price>412068</price>
-    </offer>
     <offer sku="USW-Pro-48-POE-EU">
       <model>UniFi 48Port Gigabit Switch with 802.3bt PoE, Layer3 Features and SFP+</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="6"/>
+        <availability available="yes" storeId="PP11" stockCount="3"/>
       </availabilities>
       <price>621916</price>
     </offer>
@@ -3607,7 +3543,7 @@
       <model>UniFi Layer 3 Etherlighting switch with (12) GbE, (4) 2.5 GbE, and (2) 10G SFP+ ports</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="12"/>
+        <availability available="yes" storeId="PP11" stockCount="10"/>
       </availabilities>
       <price>159808</price>
     </offer>
@@ -3703,7 +3639,7 @@
       <model>UniFi 8 port GbE PoE+ Switch powered by PoE ++input, 210W power adapter included</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="12"/>
+        <availability available="yes" storeId="PP11" stockCount="9"/>
       </availabilities>
       <price>117392</price>
     </offer>
@@ -3711,7 +3647,7 @@
       <model>UniFi 8 port GbE PoE+ Switch powered by PoE ++ input, 60W power adapter included</model>
       <brand>Ubiquiti</brand>
       <availabilities>
-        <availability available="yes" storeId="PP11" stockCount="29"/>
+        <availability available="yes" storeId="PP11" stockCount="26"/>
       </availabilities>
       <price>83122</price>
     </offer>
@@ -4122,6 +4058,86 @@
         <availability available="yes" storeId="PP11" stockCount="2"/>
       </availabilities>
       <price>46973</price>
+    </offer>
+    <offer sku="787996936000">
+      <model>КОВРИК ДЛЯ МЫШИ LAMZU ENERGON/470*410mm/SCR base/787996936000</model>
+      <brand>Lamzu</brand>
+      <availabilities>
+        <availability available="no" storeId="PP11" stockCount="0"/>
+      </availabilities>
+      <price>9009</price>
+    </offer>
+    <offer sku="12SA000KRU">
+      <model>Моноблок LENOVO THINKCENTRE NEO 50A 27 GEN 5 (12SA000-KRU) i5-13420H 16GB 512GB</model>
+      <brand>Lenovo</brand>
+      <availabilities>
+        <availability available="no" storeId="PP11" stockCount="0"/>
+      </availabilities>
+      <price>555450</price>
+    </offer>
+    <offer sku="12SA000PRU">
+      <model>Моноблок Lenovo ThinkCentre neo 50a 27 Gen 5 i5-13420H 8GB 512GB</model>
+      <brand>Lenovo</brand>
+      <availabilities>
+        <availability available="no" storeId="PP11" stockCount="0"/>
+      </availabilities>
+      <price>472500</price>
+    </offer>
+    <offer sku="12SA0028RU">
+      <model>12SA0028RU Моноблок Lenovo ThinkCentre neo 50a 27 Gen 5 Core 7 240H 16GB 512GB Intel Graphics</model>
+      <brand>Lenovo</brand>
+      <availabilities>
+        <availability available="no" storeId="PP11" stockCount="0"/>
+      </availabilities>
+      <price>632100</price>
+    </offer>
+    <offer sku="13QF0038GV">
+      <model>13QF0038GV Моноблок Lenovo ThinkCentre neo 50a 27 Gen 6 Core Ultra 7 256V 16GB 512GB Arc Graphics 140V</model>
+      <brand>Lenovo</brand>
+      <availabilities>
+        <availability available="no" storeId="PP11" stockCount="0"/>
+      </availabilities>
+      <price>493500</price>
+    </offer>
+    <offer sku="21US000CFW">
+      <model>Ноутбук Lenovo ThinkBook 16 G9 IRL Core i5-13420H 16GB 512GB UHD Graphics</model>
+      <brand>Lenovo</brand>
+      <availabilities>
+        <availability available="no" storeId="PP11" stockCount="0"/>
+      </availabilities>
+      <price>480830</price>
+    </offer>
+    <offer sku="21UY000UFW">
+      <model>Ноутбук Lenovo ThinkBook 14 G9 IRL Core i5 210H/8GB/512GB SSD/Integrated Graphics</model>
+      <brand>Lenovo</brand>
+      <availabilities>
+        <availability available="no" storeId="PP11" stockCount="0"/>
+      </availabilities>
+      <price>345900</price>
+    </offer>
+    <offer sku="4X40T84059">
+      <model>Рюкзак Lenovo 16-inch Laptop Backpack B210 Black (ECO) 4X40T84059</model>
+      <brand>Lenovo</brand>
+      <availabilities>
+        <availability available="no" storeId="PP11" stockCount="0"/>
+      </availabilities>
+      <price>6980</price>
+    </offer>
+    <offer sku="UAP-AC-M-EU">
+      <model>UniFi AC Mesh, EU</model>
+      <brand>Ubiquiti</brand>
+      <availabilities>
+        <availability available="no" storeId="PP11" stockCount="0"/>
+      </availabilities>
+      <price>51556</price>
+    </offer>
+    <offer sku="USW-Pro-24-POE-EU">
+      <model>UniFi 24Port Gigabit Switch with 802.3bt PoE, Layer3 Features and SFP+</model>
+      <brand>Ubiquiti</brand>
+      <availabilities>
+        <availability available="no" storeId="PP11" stockCount="0"/>
+      </availabilities>
+      <price>412068</price>
     </offer>
   </offers>
 </kaspi_catalog>
