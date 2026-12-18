@@ -1,28 +1,28 @@
 {
- "last_message_id": "<0abc01dd8c62$22521030$66f63090$@sdcit.com>",
- "last_file": "прайс1512.xlsx",
- "last_email_date": "2026-12-15T12:01:34+05:00",
- "built_at": "2026-12-15T07:08:41.230171+00:00",
- "in_stock": 508,
- "out_of_stock": 12,
+ "last_message_id": "<045a01dd8ec3$f48a1580$dd9e4080$@sdcit.com>",
+ "last_file": "прайс1812.xlsx",
+ "last_email_date": "2026-12-18T12:46:46+05:00",
+ "built_at": "2026-12-18T15:58:08.244642+00:00",
+ "in_stock": 522,
+ "out_of_stock": 17,
  "known": [
   {
    "sku": "12SA000KRU",
    "brand": "Lenovo",
    "name": "Моноблок LENOVO THINKCENTRE NEO 50A 27 GEN 5 (12SA000-KRU) i5-13420H 16GB 512GB",
-   "price": 555450
+   "price": 518090
   },
   {
    "sku": "12SA000PRU",
    "brand": "Lenovo",
    "name": "Моноблок Lenovo ThinkCentre neo 50a 27 Gen 5 i5-13420H 8GB 512GB",
-   "price": 472500
+   "price": 435140
   },
   {
    "sku": "12SA0028RU",
    "brand": "Lenovo",
    "name": "12SA0028RU Моноблок Lenovo ThinkCentre neo 50a 27 Gen 5 Core 7 240H 16GB 512GB Intel Graphics",
-   "price": 632100
+   "price": 585400
   },
   {
    "sku": "12SAZD1VWW",
@@ -34,7 +34,7 @@
    "sku": "12SC00GXGW",
    "brand": "Lenovo",
    "name": "12SC00GXGW Моноблок Lenovo ThinkCentre neo 50a 24 Gen 5 Core i5-13420H 8GB 512GB UHD Graphics",
-   "price": 464100
+   "price": 426740
   },
   {
    "sku": "12UAS0YG00",
@@ -46,7 +46,7 @@
    "sku": "13QF0038GV",
    "brand": "Lenovo",
    "name": "13QF0038GV Моноблок Lenovo ThinkCentre neo 50a 27 Gen 6 Core Ultra 7 256V 16GB 512GB Arc Graphics 140V",
-   "price": 493500
+   "price": 446800
   },
   {
    "sku": "2020120032100820",
@@ -71,6 +71,18 @@
    "brand": "Havit",
    "name": "Наушники Havit беспроводные H633BT / Black",
    "price": 4752
+  },
+  {
+   "sku": "202012003211940",
+   "brand": "Havit",
+   "name": "Наушники Havit беспроводные H2590BT PRO/ Black",
+   "price": 3744
+  },
+  {
+   "sku": "202012003292175",
+   "brand": "Havit",
+   "name": "Наушники Havit беспроводные H630BT / Black",
+   "price": 5568
   },
   {
    "sku": "202012003292659",
@@ -121,6 +133,12 @@
    "price": 12480
   },
   {
+   "sku": "203012003900025",
+   "brand": "Havit",
+   "name": "H2002d; Gaming series-Gaming headphone",
+   "price": 11184
+  },
+  {
    "sku": "203012003900030",
    "brand": "Havit",
    "name": "Наушники Havit проводные Fuxi-H5d / White+Black",
@@ -145,6 +163,12 @@
    "price": 4176
   },
   {
+   "sku": "203012003994938",
+   "brand": "Havit",
+   "name": "Наушники Havit проводные H2042d/Black",
+   "price": 4848
+  },
+  {
    "sku": "203012003995566",
    "brand": "Havit",
    "name": "Наушники Havit проводные H2042d/Black",
@@ -155,6 +179,18 @@
    "brand": "Havit",
    "name": "Наушники Havit Fuxi-H3 Plus / black / 2030120040102052 Plus; Gaming series-2.4G Gaming headphone",
    "price": 13152
+  },
+  {
+   "sku": "2030120040103010",
+   "brand": "Havit",
+   "name": "Наушники Havit Fuxi-H8SE / black / 2030120040103016; Gaming series-2.4G Gaming headphone",
+   "price": 15024
+  },
+  {
+   "sku": "2030120040103500",
+   "brand": "Havit",
+   "name": "Наушники Havit Fuxi-H8SE / white+gray /2030120040103504; Gaming series-2.4G Gaming headphone",
+   "price": 15840
   },
   {
    "sku": "203012004097105",
@@ -235,6 +271,12 @@
    "price": 4320
   },
   {
+   "sku": "203016005600044",
+   "brand": "Havit",
+   "name": "Компьютерная мышь Havit MS 1027 / Black",
+   "price": 1584
+  },
+  {
    "sku": "2030160056100790",
    "brand": "Havit",
    "name": "Компьютерная мышь Havit MS1001S V2 / Black+Gray",
@@ -245,6 +287,12 @@
    "brand": "Havit",
    "name": "Компьютерная мышь Havit MS1040 / black / 2030160056102499; Gaming series-Gaming mouse",
    "price": 3552
+  },
+  {
+   "sku": "203016005700025",
+   "brand": "Havit",
+   "name": "Компьютерная мышь Havit MS78GT / Black",
+   "price": 1680
   },
   {
    "sku": "203016005700026",
@@ -337,6 +385,18 @@
    "price": 1632
   },
   {
+   "sku": "203016005799404",
+   "brand": "Havit",
+   "name": "MS58WB; PC series-Wireless mouse",
+   "price": 2592
+  },
+  {
+   "sku": "203016005799405",
+   "brand": "Havit",
+   "name": "MS58WB; PC series-Wireless mouse",
+   "price": 2592
+  },
+  {
    "sku": "2030160058101520",
    "brand": "Havit",
    "name": "Компьютерная мышь Havit MS967WB / black / 2030160058101523; Gaming series-Wirelss gaming mouse",
@@ -361,10 +421,28 @@
    "price": 10656
   },
   {
+   "sku": "203018006500006",
+   "brand": "Havit",
+   "name": "Подставка для ноутбука Havit HV-F2035 / Black / 203018006500006; PC series-Laptop cooling pad",
+   "price": 3216
+  },
+  {
+   "sku": "203018006500008",
+   "brand": "Havit",
+   "name": "HV-F2051; PC series-Laptop cooling pad",
+   "price": 3936
+  },
+  {
    "sku": "203018006500010",
    "brand": "Havit",
    "name": "Подставка для ноутбука Havit F2067 / black / 203018006500010; PC series-Laptop cooling pad",
    "price": 5424
+  },
+  {
+   "sku": "203018006500012",
+   "brand": "Havit",
+   "name": "Подставка для ноутбука Havit HV-F2083 / black / 203018006500012; PC series-Laptop cooling pad",
+   "price": 3648
   },
   {
    "sku": "203018006502020",
@@ -395,6 +473,12 @@
    "brand": "Havit",
    "name": "Микрофон Havit GK71 / black / 2030190067101802; PC series-Live microphone",
    "price": 12768
+  },
+  {
+   "sku": "203019006793577",
+   "brand": "Havit",
+   "name": "Микрофон Havit GK52 / black / 203019006793577; PC series-Live microphone",
+   "price": 4848
   },
   {
    "sku": "203019006793578",
@@ -451,10 +535,28 @@
    "price": 568160
   },
   {
+   "sku": "21UR00CCKJ",
+   "brand": "Lenovo",
+   "name": "21UR00CCKJ Ноутбук Lenovo ThinkBook 16 G9 IPL Intel Core Ultra 7",
+   "price": 718940
+  },
+  {
    "sku": "21US000CFW",
    "brand": "Lenovo",
    "name": "Ноутбук Lenovo ThinkBook 16 G9 IRL Core i5-13420H 16GB 512GB UHD Graphics",
    "price": 480830
+  },
+  {
+   "sku": "21US00GPKJ",
+   "brand": "Lenovo",
+   "name": "21US00GPKJ Ноутбук Lenovo ThinkBook 16 G9 IRL Core i5-13420H/16GB/512GB",
+   "price": 593280
+  },
+  {
+   "sku": "21US00GSKJ",
+   "brand": "Lenovo",
+   "name": "21US00GSKJ Ноутбук Lenovo ThinkBook 16 G9 IRL Core i5-13420H/8GB/512GB",
+   "price": 500580
   },
   {
    "sku": "21UY000UFW",
@@ -628,7 +730,7 @@
    "sku": "64A5MAT6EU",
    "brand": "Lenovo",
    "name": "64A5MAT-6EU Монитор Lenovo ThinkVision T27-40 Частота обновления 48120 Гц",
-   "price": 116600
+   "price": 104000
   },
   {
    "sku": "64A6GAT6EU",
@@ -643,10 +745,22 @@
    "price": 145860
   },
   {
+   "sku": "64AAGAT2EU",
+   "brand": "Lenovo",
+   "name": "64AAGAT2EU Монитор Lenovo ThinkVision T27QD-40/Диагональ: 27 дюймов ≈ 68,6 см",
+   "price": 147680
+  },
+  {
    "sku": "64BAMAT1EU",
    "brand": "Lenovo",
    "name": "Монитор Lenovo ThinkVision E24-40 Разрешение: 1920 × 1080, Full HD (64BAMAT-1EU)",
    "price": 49343
+  },
+  {
+   "sku": "64BEKAT1EU",
+   "brand": "Lenovo",
+   "name": "64BEKAT1EU Монитор Lenovo ThinkVision S27-4e/Диагональ: 27 дюймов ≈ 68,6 см",
+   "price": 53040
   },
   {
    "sku": "6949710310099",
