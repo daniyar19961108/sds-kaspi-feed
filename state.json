@@ -1,10 +1,10 @@
 {
- "last_message_id": "<045a01dd8ec3$f48a1580$dd9e4080$@sdcit.com>",
- "last_file": "прайс1812.xlsx",
- "last_email_date": "2026-12-18T12:46:46+05:00",
- "built_at": "2026-12-21T06:01:16.523115+00:00",
- "in_stock": 522,
- "out_of_stock": 17,
+ "last_message_id": "<05fc01dd9118$f9e1cb70$eda56250$@sdcit.com>",
+ "last_file": "прайс2112.xlsx",
+ "last_email_date": "2026-12-21T12:00:25+05:00",
+ "built_at": "2026-12-21T10:00:49.801832+00:00",
+ "in_stock": 552,
+ "out_of_stock": 12,
  "known": [
   {
    "sku": "12SA000KRU",
@@ -47,6 +47,12 @@
    "brand": "Lenovo",
    "name": "13QF0038GV Моноблок Lenovo ThinkCentre neo 50a 27 Gen 6 Core Ultra 7 256V 16GB 512GB Arc Graphics 140V",
    "price": 446800
+  },
+  {
+   "sku": "13QH003UGW",
+   "brand": "Lenovo",
+   "name": "Моноблок Lenovo ThinkCentre neo 50a 24 Gen 6 LNL Intel Core Ultra 5 226V/16GB/512GB SSD / Intel Arc",
+   "price": 429450
   },
   {
    "sku": "2020120032100820",
@@ -591,7 +597,7 @@
   {
    "sku": "21WN00ATFW",
    "brand": "Lenovo",
-   "name": "21WN00ATFW Ноутбук Lenovo ThinkPad T14 Gen 7",
+   "name": "21WN00ATFW Ноутбук Lenovo ThinkPad T14 Gen 7 Ultra 5 325 16GB 512GB Intel Graphics",
    "price": 804540
   },
   {
@@ -665,6 +671,12 @@
    "brand": "Lenovo",
    "name": "22BG0054KJ Ноутбук Lenovo ThinkBook 14x ILL Intel Core Ultra 5 226V 16G 512GB",
    "price": 486400
+  },
+  {
+   "sku": "40BF0100EU",
+   "brand": "Lenovo",
+   "name": "Док-станция Lenovo ThinkPad USB4 Dock 40BF0100EU",
+   "price": 87800
   },
   {
    "sku": "40BF0135EU",
@@ -766,25 +778,151 @@
    "sku": "6949710310099",
    "brand": "ONYX",
    "name": "Электронная книга ONYX BOOX Note Max",
-   "price": 260688
+   "price": 252672
+  },
+  {
+   "sku": "6949710310105",
+   "brand": "ONYX",
+   "name": "Электронная книга ONYX BOOX Tab X C",
+   "price": 319083
+  },
+  {
+   "sku": "6949710310631",
+   "brand": "ONYX",
+   "name": "Электронная книга ONYX BOOX Go 7 Black Go7-B",
+   "price": 110826
+  },
+  {
+   "sku": "6949710310648",
+   "brand": "ONYX",
+   "name": "Электронная книга ONYX BOOX Go 7 White Go7-W",
+   "price": 110826
+  },
+  {
+   "sku": "6949710310709",
+   "brand": "ONYX",
+   "name": "Чехол ONYX BOOX для Go 7 Beige (Promo)",
+   "price": 6345
+  },
+  {
+   "sku": "6949710310716",
+   "brand": "ONYX",
+   "name": "Чехол ONYX BOOX для Go 7 Grey (Promo)",
+   "price": 6345
+  },
+  {
+   "sku": "6949710310785",
+   "brand": "ONYX",
+   "name": "Электронная книга ONYX BOOX Go Color 7 Gen II GoColor7-II",
+   "price": 117171
+  },
+  {
+   "sku": "6949710311201",
+   "brand": "ONYX",
+   "name": "Чехол ONYX BOOX для Palma 2 Pro Sand (Promo)",
+   "price": 4465
+  },
+  {
+   "sku": "6949710311218",
+   "brand": "ONYX",
+   "name": "Чехол ONYX BOOX для Palma 2 Pro Blue (Promo)",
+   "price": 4465
+  },
+  {
+   "sku": "6949710311232",
+   "brand": "ONYX",
+   "name": "Электронная книга ONYX BOOX Palma 2 Pro White PALMA2PRO-W",
+   "price": 179164
   },
   {
    "sku": "6949710311249",
    "brand": "ONYX",
    "name": "Электронная книга ONYX BOOX Palma 2 Pro Black PALMA2PRO-B",
-   "price": 176592
+   "price": 179164
+  },
+  {
+   "sku": "6949710311676",
+   "brand": "ONYX",
+   "name": "Электронная книга ONYX BOOX Go 10.3 Gen II Lumi Go10.3-II-Lumi",
+   "price": 188752
   },
   {
    "sku": "6949710311874",
    "brand": "ONYX",
    "name": "Электронная книга ONYX BOOX Go 10.3 Gen II Go10.3-II",
-   "price": 182256
+   "price": 176673
+  },
+  {
+   "sku": "6949710311898",
+   "brand": "ONYX",
+   "name": "Электронная книга ONYX BOOX Go 6 Gen II Stone",
+   "price": 84835
+  },
+  {
+   "sku": "6949710311904",
+   "brand": "ONYX",
+   "name": "Электронная книга ONYX BOOX Go 6 Gen II Plum Go6-II-Plum",
+   "price": 84835
+  },
+  {
+   "sku": "6949710311997",
+   "brand": "ONYX",
+   "name": "Чехол ONYX BOOX для Go 6 Gen II Creamy White (Promo)",
+   "price": 4465
+  },
+  {
+   "sku": "6949710312000",
+   "brand": "ONYX",
+   "name": "Чехол ONYX BOOX для Go 6 Gen II Blue (Promo)",
+   "price": 4465
   },
   {
    "sku": "6949710312215",
    "brand": "ONYX",
    "name": "Электронная книга ONYX BOOX Note Air6 C NoteAir6C",
-   "price": 246960
+   "price": 239371
+  },
+  {
+   "sku": "6949710312284",
+   "brand": "ONYX",
+   "name": "Чехол ONYX BOOX для Note air6 C Graphite (Promo)",
+   "price": 9165
+  },
+  {
+   "sku": "6949710312291",
+   "brand": "ONYX",
+   "name": "Чехол ONYX BOOX для Note air6 C Umber (Promo)",
+   "price": 9165
+  },
+  {
+   "sku": "6949710312390",
+   "brand": "ONYX",
+   "name": "Электронная книга ONYX BOOX Palma 3 Titanium Gray",
+   "price": 142457
+  },
+  {
+   "sku": "6949710312444",
+   "brand": "ONYX",
+   "name": "Чехол ONYX BOOX для Palma 3 Forest (Promo)",
+   "price": 4465
+  },
+  {
+   "sku": "6949710312451",
+   "brand": "ONYX",
+   "name": "Чехол ONYX BOOX для Palma 3 Ivory (Promo)",
+   "price": 4465
+  },
+  {
+   "sku": "6949710312499",
+   "brand": "ONYX",
+   "name": "Электронная книга ONYX BOOX Picco",
+   "price": 36754
+  },
+  {
+   "sku": "6949710312598",
+   "brand": "ONYX",
+   "name": "Чехол ONYX BOOX для PICCO",
+   "price": 2867
   },
   {
    "sku": "6970991299506",
@@ -1843,6 +1981,12 @@
    "price": 50412
   },
   {
+   "sku": "LBE-5AC-Gen2-EU",
+   "brand": "Ubiquiti",
+   "name": "LiteBeam 5AC Gen2, EU",
+   "price": 36302
+  },
+  {
    "sku": "LBE-5AC-XR-EU",
    "brand": "Ubiquiti",
    "name": "Extreme-range 30km+ AirMax subscriber radio",
@@ -2111,6 +2255,12 @@
    "brand": "Ubiquiti",
    "name": "24v, 1.25A Giga POE, white, EU",
    "price": 7714
+  },
+  {
+   "sku": "POE-24-7W-G-WH-EU",
+   "brand": "Ubiquiti",
+   "name": "24v POE, .3A, Giga, EU",
+   "price": 3099
   },
   {
    "sku": "POE-48-24W-G EU",
@@ -2830,7 +2980,7 @@
    "sku": "USW-Pro-24-POE-EU",
    "brand": "Ubiquiti",
    "name": "UniFi 24Port Gigabit Switch with 802.3bt PoE, Layer3 Features and SFP+",
-   "price": 412068
+   "price": 398916
   },
   {
    "sku": "USW-Pro-48-POE-EU",
@@ -2848,7 +2998,7 @@
    "sku": "USW-Pro-Aggregation-EU",
    "brand": "Ubiquiti",
    "name": "UniFi 28 Fiber Ports 10 Gigabit Aggregation Switch",
-   "price": 545528
+   "price": 508689
   },
   {
    "sku": "USW-Pro-HD-24-EU",
