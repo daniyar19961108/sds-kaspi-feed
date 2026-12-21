@@ -164,40 +164,32 @@ def parse_price(data):
 # ---------- XML ----------
 
 def build_xml(items, gone):
+    """Формат как у wsptech kaspi_feed.xml: только товары в наличии, brand из config, price с атрибутом min."""
     store = CONFIG["store_id"]
-    now = dt.datetime.now(dt.timezone(dt.timedelta(hours=5))).strftime("%Y-%m-%dT%H:%M:%S")
+    brand = CONFIG.get("brand", "OMS")
+    model_max = int(CONFIG.get("model_max", 100))
+    now = dt.datetime.now(dt.timezone(dt.timedelta(hours=5))).strftime("%Y-%m-%d %H:%M:%S")
     out = [
-        '<?xml version="1.0" encoding="utf-8"?>',
-        f'<kaspi_catalog date="{now}" xmlns="kaspiShopping" '
-        'xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" '
-        'xsi:schemaLocation="kaspiShopping http://kaspi.kz/kaspishopping.xsd">',
-        f"  <company>{escape(CONFIG['company'])}</company>",
-        f"  <merchantid>{escape(str(CONFIG['merchant_id']))}</merchantid>",
-        "  <offers>",
+        '<?xml version="1.0" encoding="UTF-8"?>',
+        '<kaspi_catalog xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" '
+        f'date="{now}" xsi:schemaLocation="kaspiShopping https://kaspi.kz/kaspishopping.xsd">',
+        f" <company>{escape(CONFIG['company'])}</company>",
+        f" <merchantid>{escape(str(CONFIG['merchant_id']))}</merchantid>",
+        " <offers>",
     ]
-    for it in sorted(items, key=lambda x: (x["brand"], x["sku"])):
+    for it in items:
+        model = (it["name"] or it["sku"])[:model_max]
         out += [
-            f"    <offer sku={quoteattr(it['sku'])}>",
-            f"      <model>{escape(it['name'] or it['sku'])}</model>",
-            f"      <brand>{escape(it['brand'])}</brand>",
-            "      <availabilities>",
-            f'        <availability available="yes" storeId="{store}" stockCount="{it["stock"]}"/>',
-            "      </availabilities>",
-            f"      <price>{it['price']}</price>",
-            "    </offer>",
+            f"  <offer sku={quoteattr(it['sku'])}>",
+            f"   <model>{escape(model)}</model>",
+            f"   <brand>{escape(brand)}</brand>",
+            "   <availabilities>",
+            f'    <availability available="yes" storeId="{store}" stockCount="{it["stock"]}"/>',
+            "   </availabilities>",
+            f'   <price min="{it["price"]}">{it["price"]}</price>',
+            "  </offer>",
         ]
-    for it in sorted(gone, key=lambda x: (x["brand"], x["sku"])):
-        out += [
-            f"    <offer sku={quoteattr(it['sku'])}>",
-            f"      <model>{escape(it['name'] or it['sku'])}</model>",
-            f"      <brand>{escape(it['brand'])}</brand>",
-            "      <availabilities>",
-            f'        <availability available="no" storeId="{store}" stockCount="0"/>',
-            "      </availabilities>",
-            f"      <price>{it['price']}</price>",
-            "    </offer>",
-        ]
-    out += ["  </offers>", "</kaspi_catalog>", ""]
+    out += [" </offers>", "</kaspi_catalog>", ""]
     return "\n".join(out)
 
 
