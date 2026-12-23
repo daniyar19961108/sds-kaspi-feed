@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<kaspi_catalog xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" date="2026-12-21 15:00:49" xsi:schemaLocation="kaspiShopping https://kaspi.kz/kaspishopping.xsd">
+<kaspi_catalog xmlns="kaspiShopping" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" date="2026-12-23 15:01:07" xsi:schemaLocation="kaspiShopping https://kaspi.kz/kaspishopping.xsd">
  <company>ТОО APEX</company>
  <merchantid>30037772</merchantid>
  <offers>
@@ -15,7 +15,7 @@
    <model>82YY006HRU Ноутбук Lenovo V15 G4 ABP Ryzen 5 5625U 8GB 512GB Radeon Graphics</model>
    <brand>OMS</brand>
    <availabilities>
-    <availability available="yes" storeId="PP11" stockCount="72"/>
+    <availability available="yes" storeId="PP11" stockCount="63"/>
    </availabilities>
    <price min="277950">277950</price>
   </offer>
@@ -39,7 +39,7 @@
    <model>Ноутбук Lenovo ThinkBook 16 G9 IRL Core i5-13420H 16GB 512GB UHD Graphics</model>
    <brand>OMS</brand>
    <availabilities>
-    <availability available="yes" storeId="PP11" stockCount="1"/>
+    <availability available="yes" storeId="PP11" stockCount="40"/>
    </availabilities>
    <price min="480830">480830</price>
   </offer>
@@ -55,7 +55,7 @@
    <model>22BG0054KJ Ноутбук Lenovo ThinkBook 14x ILL Intel Core Ultra 5 226V 16G 512GB</model>
    <brand>OMS</brand>
    <availabilities>
-    <availability available="yes" storeId="PP11" stockCount="87"/>
+    <availability available="yes" storeId="PP11" stockCount="86"/>
    </availabilities>
    <price min="486400">486400</price>
   </offer>
@@ -79,7 +79,7 @@
    <model>Ноутбук Lenovo V15 G5 IRL Core i5-13420H/8GB/512GB SSD/UHD Graphics/15.6" FHD/Windows 11/83GW00NMKJ</model>
    <brand>OMS</brand>
    <availabilities>
-    <availability available="yes" storeId="PP11" stockCount="127"/>
+    <availability available="yes" storeId="PP11" stockCount="128"/>
    </availabilities>
    <price min="396780">396780</price>
   </offer>
@@ -95,7 +95,7 @@
    <model>Ноутбук Lenovo ThinkBook 14 Gen 8 IAL Ultra 5 225U 16GB 512GB</model>
    <brand>OMS</brand>
    <availabilities>
-    <availability available="yes" storeId="PP11" stockCount="22"/>
+    <availability available="yes" storeId="PP11" stockCount="52"/>
    </availabilities>
    <price min="470250">470250</price>
   </offer>
@@ -123,11 +123,19 @@
    </availabilities>
    <price min="718940">718940</price>
   </offer>
+  <offer sku="21UY000UFW">
+   <model>Ноутбук Lenovo ThinkBook 14 G9 IRL Core i5 210H/8GB/512GB SSD/Integrated Graphics</model>
+   <brand>OMS</brand>
+   <availabilities>
+    <availability available="yes" storeId="PP11" stockCount="16"/>
+   </availabilities>
+   <price min="345900">345900</price>
+  </offer>
   <offer sku="21T0004QFW">
    <model>21T0004QFW Ноутбук Lenovo ThinkPad E14 Gen 7 Ryzen 5 220 16GB 512GB</model>
    <brand>OMS</brand>
    <availabilities>
-    <availability available="yes" storeId="PP11" stockCount="6"/>
+    <availability available="yes" storeId="PP11" stockCount="8"/>
    </availabilities>
    <price min="568160">568160</price>
   </offer>
@@ -143,7 +151,7 @@
    <model>Ноутбук Lenovo ThinkPad E14 Gen 8 AMD Ryzen™ AI 7 445 21Y20054FW 16GB 512GB</model>
    <brand>OMS</brand>
    <availabilities>
-    <availability available="yes" storeId="PP11" stockCount="93"/>
+    <availability available="yes" storeId="PP11" stockCount="94"/>
    </availabilities>
    <price min="640060">640060</price>
   </offer>
@@ -183,7 +191,7 @@
    <model>21WV0014FW Ноутбук Lenovo ThinkPad T14 Gen 7 Ryzen AI 7 PRO 450 16GB 512GB Radeon 860M</model>
    <brand>OMS</brand>
    <availabilities>
-    <availability available="yes" storeId="PP11" stockCount="10"/>
+    <availability available="yes" storeId="PP11" stockCount="15"/>
    </availabilities>
    <price min="812800">812800</price>
   </offer>
@@ -199,7 +207,7 @@
    <model>Ноутбук Lenovo ThinkPad T14 Gen 7 Core Ultra 7 355 21WN004NFW 32GB 1TB</model>
    <brand>OMS</brand>
    <availabilities>
-    <availability available="yes" storeId="PP11" stockCount="56"/>
+    <availability available="yes" storeId="PP11" stockCount="29"/>
    </availabilities>
    <price min="1230000">1230000</price>
   </offer>
@@ -215,17 +223,9 @@
    <model>21V700BGFW Ноутбук Lenovo ThinkPad X1 Carbon Gen 14 Ultra 5 325 32GB 512GB Intel Graphics Win 11 Pro</model>
    <brand>OMS</brand>
    <availabilities>
-    <availability available="yes" storeId="PP11" stockCount="4"/>
+    <availability available="yes" storeId="PP11" stockCount="2"/>
    </availabilities>
    <price min="1392840">1392840</price>
-  </offer>
-  <offer sku="21NTSAAX00">
-   <model>Ноутбук Lenovo ThinkPad X1 Carbon G13 21NTSAAX00</model>
-   <brand>OMS</brand>
-   <availabilities>
-    <availability available="yes" storeId="PP11" stockCount="1"/>
-   </availabilities>
-   <price min="1158221">1158221</price>
   </offer>
   <offer sku="21WN00AUFW">
    <model>21WN00AUFW Ноутбук Lenovo ThinkPad T14 Gen 7 Core Ultra 7/16GB/512GB</model>
@@ -343,7 +343,7 @@
    <model>12SA0028RU Моноблок Lenovo ThinkCentre neo 50a 27 Gen 5 Core 7 240H 16GB 512GB Intel Graphics</model>
    <brand>OMS</brand>
    <availabilities>
-    <availability available="yes" storeId="PP11" stockCount="152"/>
+    <availability available="yes" storeId="PP11" stockCount="167"/>
    </availabilities>
    <price min="585400">585400</price>
   </offer>
@@ -351,17 +351,9 @@
    <model>13QF0038GV Моноблок Lenovo ThinkCentre neo 50a 27 Gen 6 Core Ultra 7 256V 16GB 512GB Arc Graphics 14</model>
    <brand>OMS</brand>
    <availabilities>
-    <availability available="yes" storeId="PP11" stockCount="52"/>
+    <availability available="yes" storeId="PP11" stockCount="26"/>
    </availabilities>
    <price min="446800">446800</price>
-  </offer>
-  <offer sku="12SA000KRU">
-   <model>Моноблок LENOVO THINKCENTRE NEO 50A 27 GEN 5 (12SA000-KRU) i5-13420H 16GB 512GB</model>
-   <brand>OMS</brand>
-   <availabilities>
-    <availability available="yes" storeId="PP11" stockCount="56"/>
-   </availabilities>
-   <price min="518090">518090</price>
   </offer>
   <offer sku="12SA000PRU">
    <model>Моноблок Lenovo ThinkCentre neo 50a 27 Gen 5 i5-13420H 8GB 512GB</model>
@@ -383,7 +375,7 @@
    <model>Док-станция Lenovo USB-C Slim Travel Dock 4X11N40212</model>
    <brand>OMS</brand>
    <availabilities>
-    <availability available="yes" storeId="PP11" stockCount="17"/>
+    <availability available="yes" storeId="PP11" stockCount="22"/>
    </availabilities>
    <price min="22628">22628</price>
   </offer>
@@ -407,7 +399,7 @@
    <model>Рюкзак Lenovo 16-inch Laptop Backpack B210 Black (ECO) 4X40T84059</model>
    <brand>OMS</brand>
    <availabilities>
-    <availability available="yes" storeId="PP11" stockCount="17"/>
+    <availability available="yes" storeId="PP11" stockCount="40"/>
    </availabilities>
    <price min="6980">6980</price>
   </offer>
@@ -415,17 +407,9 @@
    <model>Комплект клавиатуры и мыши Lenovo Essential Wired Keyboard and Mouse Combo AI Russian / Cyrillic w/c</model>
    <brand>OMS</brand>
    <availabilities>
-    <availability available="yes" storeId="PP11" stockCount="5"/>
+    <availability available="yes" storeId="PP11" stockCount="19"/>
    </availabilities>
    <price min="12730">12730</price>
-  </offer>
-  <offer sku="40BF0100EU">
-   <model>Док-станция Lenovo ThinkPad USB4 Dock 40BF0100EU</model>
-   <brand>OMS</brand>
-   <availabilities>
-    <availability available="yes" storeId="PP11" stockCount="17"/>
-   </availabilities>
-   <price min="87800">87800</price>
   </offer>
   <offer sku="40BF0135EU">
    <model>Док-станция Lenovo ThinkPad USB4 Dock 40BF0135EU</model>
@@ -439,7 +423,7 @@
    <model>Комплект клавиатуры и мыши Lenovo KB MICE_BO Eos3 2.4G KM BLK RU_CY AI 4X31R64481</model>
    <brand>OMS</brand>
    <availabilities>
-    <availability available="yes" storeId="PP11" stockCount="27"/>
+    <availability available="yes" storeId="PP11" stockCount="54"/>
    </availabilities>
    <price min="14840">14840</price>
   </offer>
@@ -450,6 +434,14 @@
     <availability available="yes" storeId="PP11" stockCount="20"/>
    </availabilities>
    <price min="76650">76650</price>
+  </offer>
+  <offer sku="4X31R64498">
+   <model>4X31R64498 Комплект клавиатуры и мыши Lenovo Essential Wireless</model>
+   <brand>OMS</brand>
+   <availabilities>
+    <availability available="yes" storeId="PP11" stockCount="148"/>
+   </availabilities>
+   <price min="19800">19800</price>
   </offer>
   <offer sku="S2425H">
    <model>Dell 24 Monitor - S2425H - 60.45 cm (23.8”)</model>
@@ -743,9 +735,17 @@
    <model>Luna series</model>
    <brand>OMS</brand>
    <availabilities>
-    <availability available="yes" storeId="PP11" stockCount="99"/>
+    <availability available="yes" storeId="PP11" stockCount="60"/>
    </availabilities>
    <price min="86330">86330</price>
+  </offer>
+  <offer sku="AD18-44-B-F">
+   <model>Luna series</model>
+   <brand>OMS</brand>
+   <availabilities>
+    <availability available="yes" storeId="PP11" stockCount="1"/>
+   </availabilities>
+   <price min="81480">81480</price>
   </offer>
   <offer sku="AD18-44-G-F">
    <model>Luna series</model>
@@ -823,7 +823,7 @@
    <model>Gaming mesh chair X-Air</model>
    <brand>OMS</brand>
    <availabilities>
-    <availability available="yes" storeId="PP11" stockCount="24"/>
+    <availability available="yes" storeId="PP11" stockCount="14"/>
    </availabilities>
    <price min="104275">104275</price>
   </offer>
@@ -879,7 +879,7 @@
    <model>LiteBeam 5AC Gen2, EU</model>
    <brand>OMS</brand>
    <availabilities>
-    <availability available="yes" storeId="PP11" stockCount="200"/>
+    <availability available="yes" storeId="PP11" stockCount="781"/>
    </availabilities>
    <price min="36302">36302</price>
   </offer>
@@ -895,7 +895,7 @@
    <model>PowerBeam 5AC Gen2, EU</model>
    <brand>OMS</brand>
    <availabilities>
-    <availability available="yes" storeId="PP11" stockCount="127"/>
+    <availability available="yes" storeId="PP11" stockCount="126"/>
    </availabilities>
    <price min="63862">63862</price>
   </offer>
@@ -919,7 +919,7 @@
    <model>WiFi6 XMbps Indoor/Outdoor Enterprise Mesh AP</model>
    <brand>OMS</brand>
    <availabilities>
-    <availability available="yes" storeId="PP11" stockCount="36"/>
+    <availability available="yes" storeId="PP11" stockCount="38"/>
    </availabilities>
    <price min="112368">112368</price>
   </offer>
@@ -975,7 +975,7 @@
    <model>UniFi 4Bay Network Video Recorder</model>
    <brand>OMS</brand>
    <availabilities>
-    <availability available="yes" storeId="PP11" stockCount="2"/>
+    <availability available="yes" storeId="PP11" stockCount="1"/>
    </availabilities>
    <price min="185926">185926</price>
   </offer>
@@ -1055,7 +1055,7 @@
    <model>UniFi 24Port Gigabit Switch with 802.3bt PoE, Layer3 Features and SFP+</model>
    <brand>OMS</brand>
    <availabilities>
-    <availability available="yes" storeId="PP11" stockCount="4"/>
+    <availability available="yes" storeId="PP11" stockCount="1"/>
    </availabilities>
    <price min="398916">398916</price>
   </offer>
@@ -1066,14 +1066,6 @@
     <availability available="yes" storeId="PP11" stockCount="6"/>
    </availabilities>
    <price min="658445">658445</price>
-  </offer>
-  <offer sku="USW-Pro-Aggregation-EU">
-   <model>UniFi 28 Fiber Ports 10 Gigabit Aggregation Switch</model>
-   <brand>OMS</brand>
-   <availabilities>
-    <availability available="yes" storeId="PP11" stockCount="1"/>
-   </availabilities>
-   <price min="508689">508689</price>
   </offer>
   <offer sku="UVC-G3-FLEX">
    <model>UniFi Video Camera, G3, Flex</model>
@@ -1087,7 +1079,7 @@
    <model>4MP UniFi Protect Camera for ceiling mount applications</model>
    <brand>OMS</brand>
    <availabilities>
-    <availability available="yes" storeId="PP11" stockCount="39"/>
+    <availability available="yes" storeId="PP11" stockCount="37"/>
    </availabilities>
    <price min="103089">103089</price>
   </offer>
@@ -1407,7 +1399,7 @@
    <model>NanoLocoM2 MIMO CPE, AirMax , EU</model>
    <brand>OMS</brand>
    <availabilities>
-    <availability available="yes" storeId="PP11" stockCount="39"/>
+    <availability available="yes" storeId="PP11" stockCount="57"/>
    </availabilities>
    <price min="24605">24605</price>
   </offer>
@@ -1418,6 +1410,14 @@
     <availability available="yes" storeId="PP11" stockCount="4"/>
    </availabilities>
    <price min="140010">140010</price>
+  </offer>
+  <offer sku="USW-Pro-24-EU">
+   <model>UniFi Professional 24Port Gigabit Switch with Layer3 Features and SFP+</model>
+   <brand>OMS</brand>
+   <availabilities>
+    <availability available="yes" storeId="PP11" stockCount="6"/>
+   </availabilities>
+   <price min="224201">224201</price>
   </offer>
   <offer sku="UISP-Connector-SHD">
    <model>UISP Connector RJ45 Shielded, 100-pack</model>
@@ -1431,7 +1431,7 @@
    <model>PoE, 60W, 48V, 1.25A</model>
    <brand>OMS</brand>
    <availabilities>
-    <availability available="yes" storeId="PP11" stockCount="15"/>
+    <availability available="yes" storeId="PP11" stockCount="25"/>
    </availabilities>
    <price min="14701">14701</price>
   </offer>
@@ -1506,6 +1506,14 @@
     <availability available="yes" storeId="PP11" stockCount="4"/>
    </availabilities>
    <price min="283716">283716</price>
+  </offer>
+  <offer sku="AF-5G30-S45">
+   <model>airFiber Dish, 5GHz 30dBi, Slant 45</model>
+   <brand>OMS</brand>
+   <availabilities>
+    <availability available="yes" storeId="PP11" stockCount="2"/>
+   </availabilities>
+   <price min="66337">66337</price>
   </offer>
   <offer sku="AF-MPx8">
    <model>airFiber Multiplexer, 8x8</model>
@@ -1603,14 +1611,6 @@
    </availabilities>
    <price min="82351">82351</price>
   </offer>
-  <offer sku="U7-Pro">
-   <model>Ceiling-mount WiFi 7 AP with 6 GHz support, 2.5 GbE uplink, 9.3 Gbps over-the-air speed, and 300+ cl</model>
-   <brand>OMS</brand>
-   <availabilities>
-    <availability available="yes" storeId="PP11" stockCount="45"/>
-   </availabilities>
-   <price min="106470">106470</price>
-  </offer>
   <offer sku="UACC-CM-RJ45-1G">
    <model>RJ45 - 1Gbps SFP Module, SFP to RJ45</model>
    <brand>OMS</brand>
@@ -1666,14 +1666,6 @@
     <availability available="yes" storeId="PP11" stockCount="10"/>
    </availabilities>
    <price min="158246">158246</price>
-  </offer>
-  <offer sku="USW-Pro-Max-24-EU">
-   <model>UniFi 24 port multi-gigabit switch, with layer3 features and etherlighting</model>
-   <brand>OMS</brand>
-   <availabilities>
-    <availability available="yes" storeId="PP11" stockCount="3"/>
-   </availabilities>
-   <price min="271255">271255</price>
   </offer>
   <offer sku="USW-Pro-Max-48-EU">
    <model>UniFi 48 port multi-gigabit switch, with layer3 features and etherlighting</model>
@@ -1735,7 +1727,7 @@
    <model>24v, 1.25A Giga POE, white, EU</model>
    <brand>OMS</brand>
    <availabilities>
-    <availability available="yes" storeId="PP11" stockCount="168"/>
+    <availability available="yes" storeId="PP11" stockCount="165"/>
    </availabilities>
    <price min="7714">7714</price>
   </offer>
@@ -1927,7 +1919,7 @@
    <model>PoE+, 30W, 48V, 0.65A</model>
    <brand>OMS</brand>
    <availabilities>
-    <availability available="yes" storeId="PP11" stockCount="15"/>
+    <availability available="yes" storeId="PP11" stockCount="113"/>
    </availabilities>
    <price min="8133">8133</price>
   </offer>
@@ -3559,7 +3551,7 @@
    <model>Компьютерная мышь SCYROX V8 /BLACK/6977902640129</model>
    <brand>OMS</brand>
    <availabilities>
-    <availability available="yes" storeId="PP11" stockCount="8"/>
+    <availability available="yes" storeId="PP11" stockCount="7"/>
    </availabilities>
    <price min="30641">30641</price>
   </offer>
@@ -3615,7 +3607,7 @@
    <model>Наушники Havit беспроводные H633BT / Black</model>
    <brand>OMS</brand>
    <availabilities>
-    <availability available="yes" storeId="PP11" stockCount="101"/>
+    <availability available="yes" storeId="PP11" stockCount="96"/>
    </availabilities>
    <price min="4752">4752</price>
   </offer>
@@ -3623,7 +3615,7 @@
    <model>Наушники Havit беспроводные H2590BT PRO/ Black</model>
    <brand>OMS</brand>
    <availabilities>
-    <availability available="yes" storeId="PP11" stockCount="119"/>
+    <availability available="yes" storeId="PP11" stockCount="114"/>
    </availabilities>
    <price min="3744">3744</price>
   </offer>
@@ -3679,7 +3671,7 @@
    <model>Наушники Havit проводные Fuxi-H5d/ Black</model>
    <brand>OMS</brand>
    <availabilities>
-    <availability available="yes" storeId="PP11" stockCount="6"/>
+    <availability available="yes" storeId="PP11" stockCount="8"/>
    </availabilities>
    <price min="5184">5184</price>
   </offer>
@@ -3687,7 +3679,7 @@
    <model>H2002d; Gaming series-Gaming headphone</model>
    <brand>OMS</brand>
    <availabilities>
-    <availability available="yes" storeId="PP11" stockCount="40"/>
+    <availability available="yes" storeId="PP11" stockCount="35"/>
    </availabilities>
    <price min="11184">11184</price>
   </offer>
@@ -3695,7 +3687,7 @@
    <model>Наушники Havit проводные Fuxi-H5d / White+Black</model>
    <brand>OMS</brand>
    <availabilities>
-    <availability available="yes" storeId="PP11" stockCount="31"/>
+    <availability available="yes" storeId="PP11" stockCount="19"/>
    </availabilities>
    <price min="5184">5184</price>
   </offer>
@@ -3807,7 +3799,7 @@
    <model>Наушники Havit Fuxi-H3 Plus / black / 2030120040102052 Plus; Gaming series-2.4G Gaming headphone</model>
    <brand>OMS</brand>
    <availabilities>
-    <availability available="yes" storeId="PP11" stockCount="11"/>
+    <availability available="yes" storeId="PP11" stockCount="10"/>
    </availabilities>
    <price min="13152">13152</price>
   </offer>
@@ -3831,7 +3823,7 @@
    <model>Микрофон Havit GK52 / black / 203019006793577; PC series-Live microphone</model>
    <brand>OMS</brand>
    <availabilities>
-    <availability available="yes" storeId="PP11" stockCount="80"/>
+    <availability available="yes" storeId="PP11" stockCount="20"/>
    </availabilities>
    <price min="4848">4848</price>
   </offer>
@@ -4183,7 +4175,7 @@
    <model>Наушники Havit проводные H2008d/ Black+ochre+red</model>
    <brand>OMS</brand>
    <availabilities>
-    <availability available="yes" storeId="PP11" stockCount="170"/>
+    <availability available="yes" storeId="PP11" stockCount="165"/>
    </availabilities>
    <price min="12480">12480</price>
   </offer>
@@ -4231,31 +4223,15 @@
    <model>Электронная книга ONYX BOOX Go 6 Gen II Plum Go6-II-Plum</model>
    <brand>OMS</brand>
    <availabilities>
-    <availability available="yes" storeId="PP11" stockCount="60"/>
+    <availability available="yes" storeId="PP11" stockCount="25"/>
    </availabilities>
    <price min="84835">84835</price>
-  </offer>
-  <offer sku="6949710310631">
-   <model>Электронная книга ONYX BOOX Go 7 Black Go7-B</model>
-   <brand>OMS</brand>
-   <availabilities>
-    <availability available="yes" storeId="PP11" stockCount="60"/>
-   </availabilities>
-   <price min="110826">110826</price>
-  </offer>
-  <offer sku="6949710310648">
-   <model>Электронная книга ONYX BOOX Go 7 White Go7-W</model>
-   <brand>OMS</brand>
-   <availabilities>
-    <availability available="yes" storeId="PP11" stockCount="60"/>
-   </availabilities>
-   <price min="110826">110826</price>
   </offer>
   <offer sku="6949710310785">
    <model>Электронная книга ONYX BOOX Go Color 7 Gen II GoColor7-II</model>
    <brand>OMS</brand>
    <availabilities>
-    <availability available="yes" storeId="PP11" stockCount="60"/>
+    <availability available="yes" storeId="PP11" stockCount="50"/>
    </availabilities>
    <price min="117171">117171</price>
   </offer>
@@ -4271,7 +4247,7 @@
    <model>Электронная книга ONYX BOOX Go 10.3 Gen II Lumi Go10.3-II-Lumi</model>
    <brand>OMS</brand>
    <availabilities>
-    <availability available="yes" storeId="PP11" stockCount="13"/>
+    <availability available="yes" storeId="PP11" stockCount="6"/>
    </availabilities>
    <price min="188752">188752</price>
   </offer>
@@ -4279,7 +4255,7 @@
    <model>Электронная книга ONYX BOOX Note Air6 C NoteAir6C</model>
    <brand>OMS</brand>
    <availabilities>
-    <availability available="yes" storeId="PP11" stockCount="28"/>
+    <availability available="yes" storeId="PP11" stockCount="24"/>
    </availabilities>
    <price min="239371">239371</price>
   </offer>
@@ -4287,7 +4263,7 @@
    <model>Электронная книга ONYX BOOX Note Max</model>
    <brand>OMS</brand>
    <availabilities>
-    <availability available="yes" storeId="PP11" stockCount="18"/>
+    <availability available="yes" storeId="PP11" stockCount="17"/>
    </availabilities>
    <price min="252672">252672</price>
   </offer>
@@ -4295,7 +4271,7 @@
    <model>Электронная книга ONYX BOOX Picco</model>
    <brand>OMS</brand>
    <availabilities>
-    <availability available="yes" storeId="PP11" stockCount="200"/>
+    <availability available="yes" storeId="PP11" stockCount="175"/>
    </availabilities>
    <price min="36754">36754</price>
   </offer>
@@ -4303,7 +4279,7 @@
    <model>Электронная книга ONYX BOOX Palma 3 Titanium Gray</model>
    <brand>OMS</brand>
    <availabilities>
-    <availability available="yes" storeId="PP11" stockCount="60"/>
+    <availability available="yes" storeId="PP11" stockCount="58"/>
    </availabilities>
    <price min="142457">142457</price>
   </offer>
@@ -4311,7 +4287,7 @@
    <model>Электронная книга ONYX BOOX Go 6 Gen II Stone</model>
    <brand>OMS</brand>
    <availabilities>
-    <availability available="yes" storeId="PP11" stockCount="60"/>
+    <availability available="yes" storeId="PP11" stockCount="48"/>
    </availabilities>
    <price min="84835">84835</price>
   </offer>
@@ -4319,7 +4295,7 @@
    <model>Электронная книга ONYX BOOX Tab X C</model>
    <brand>OMS</brand>
    <availabilities>
-    <availability available="yes" storeId="PP11" stockCount="5"/>
+    <availability available="yes" storeId="PP11" stockCount="3"/>
    </availabilities>
    <price min="319083">319083</price>
   </offer>
@@ -4327,7 +4303,7 @@
    <model>Чехол ONYX BOOX для PICCO</model>
    <brand>OMS</brand>
    <availabilities>
-    <availability available="yes" storeId="PP11" stockCount="50"/>
+    <availability available="yes" storeId="PP11" stockCount="40"/>
    </availabilities>
    <price min="2867">2867</price>
   </offer>
@@ -4383,7 +4359,7 @@
    <model>Чехол ONYX BOOX для Go 7 Beige (Promo)</model>
    <brand>OMS</brand>
    <availabilities>
-    <availability available="yes" storeId="PP11" stockCount="41"/>
+    <availability available="yes" storeId="PP11" stockCount="34"/>
    </availabilities>
    <price min="6345">6345</price>
   </offer>
@@ -4391,7 +4367,7 @@
    <model>Чехол ONYX BOOX для Go 7 Grey (Promo)</model>
    <brand>OMS</brand>
    <availabilities>
-    <availability available="yes" storeId="PP11" stockCount="40"/>
+    <availability available="yes" storeId="PP11" stockCount="33"/>
    </availabilities>
    <price min="6345">6345</price>
   </offer>

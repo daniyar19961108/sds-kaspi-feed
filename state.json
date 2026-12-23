@@ -1,10 +1,10 @@
 {
- "last_message_id": "<05fc01dd9118$f9e1cb70$eda56250$@sdcit.com>",
- "last_file": "прайс2112.xlsx",
- "last_email_date": "2026-12-21T12:00:25+05:00",
- "built_at": "2026-12-21T10:00:49.801832+00:00",
- "in_stock": 552,
- "out_of_stock": 12,
+ "last_message_id": "<032101dd92a8$e744a6e0$b5cdf4a0$@sdcit.com>",
+ "last_file": "прайс2312.xlsx",
+ "last_email_date": "2026-12-23T11:43:09+05:00",
+ "built_at": "2026-12-23T10:01:07.679112+00:00",
+ "in_stock": 549,
+ "out_of_stock": 16,
  "known": [
   {
    "sku": "12SA000KRU",
@@ -701,6 +701,12 @@
    "brand": "Lenovo",
    "name": "Комплект клавиатуры и мыши Lenovo KB MICE_BO Eos3 2.4G KM BLK RU_CY AI 4X31R64481",
    "price": 14840
+  },
+  {
+   "sku": "4X31R64498",
+   "brand": "Lenovo",
+   "name": "4X31R64498 Комплект клавиатуры и мыши Lenovo Essential Wireless",
+   "price": 19800
   },
   {
    "sku": "4X40T84059",
