@@ -1,10 +1,10 @@
 {
- "last_message_id": "<032101dd92a8$e744a6e0$b5cdf4a0$@sdcit.com>",
- "last_file": "прайс2312.xlsx",
- "last_email_date": "2026-12-23T11:43:09+05:00",
- "built_at": "2026-12-23T10:01:07.679112+00:00",
- "in_stock": 549,
- "out_of_stock": 16,
+ "last_message_id": "<093301dd946d$581a5610$084f0230$@sdcit.com>",
+ "last_file": "прайс2512.xlsx",
+ "last_email_date": "2026-12-25T17:41:54+05:00",
+ "built_at": "2026-12-25T16:54:17.592439+00:00",
+ "in_stock": 543,
+ "out_of_stock": 22,
  "known": [
   {
    "sku": "12SA000KRU",
@@ -759,8 +759,8 @@
   {
    "sku": "64A7GAT6EU",
    "brand": "Lenovo",
-   "name": "64A7GAT6EU Монитор Lenovo ThinkVision P27Q-40 Диагональ: 27 Тип панели: IPS Частота обновления 24–1",
-   "price": 145860
+   "name": "64A7GAT-6EU Монитор Lenovo ThinkVision P27Q-40 Диагональ: 27 Тип панели: IPS Частота обновления 24–1",
+   "price": 134650
   },
   {
    "sku": "64AAGAT2EU",
