@@ -1,0 +1,16 @@
+{
+  "company": "ТОО APEX",
+  "merchant_id": "30037772",
+  "store_id": "PP15",
+  "sender": "marvel.kz",
+  "filename_contains": "marvel_stock",
+  "output_file": "marvel.xml",
+  "search_days": 14,
+  "min_items": 500,
+  "brand": "OMS",
+  "model_max": 100,
+  "packaging": ["OK"],
+  "usd_markup_percent": 2,
+  "usd_fixed_rate": null,
+  "rate_max_age_days": 14
+}
