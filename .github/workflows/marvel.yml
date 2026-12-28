@@ -1,0 +1,41 @@
+name: Update Marvel feed
+
+on:
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Пересобрать, даже если прайс не новый"
+        type: boolean
+        default: false
+  schedule:
+    - cron: "30 4 * * *"    # каждый день в 09:30 по Казахстану (UTC+5)
+    - cron: "50 4 * * *"    # 09:50 и 10:20 — запасные запуски: GitHub иногда задерживает
+    - cron: "20 5 * * *"    # расписание; если фид уже свежий, они ничего не меняют
+
+permissions:
+  contents: write
+
+concurrency:
+  group: marvel-feed
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install python-calamine
+      - name: Build feed
+        env:
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+        run: python marvel_feed.py ${{ inputs.force && '--force' || '' }}
+      - name: Commit
+        run: |
+          git config user.name "marvel-feed-bot"
+          git config user.email "marvel-feed-bot@users.noreply.github.com"
+          git add docs/marvel.xml marvel_state.json
+          git diff --cached --quiet || (git commit -m "Marvel feed $(date -u +%F_%H:%M)" && git pull --rebase && git push)
