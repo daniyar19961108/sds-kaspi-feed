@@ -1,11 +1,11 @@
 {
- "last_message_id": "<b42fd821-3b6d-43e0-bc7b-d0c7deb23f2a@mx-mk-01.corp.marvel.kz>",
- "last_file": "Marvel_Stock_31_12_2026.xlsx",
- "last_email_date": "2026-12-31T06:33:03+03:00",
- "built_at": "2026-12-31T04:30:46.248844+00:00",
- "nb_rate": "452.45",
- "nb_rate_date": "2026-12-31",
- "in_stock": 1618,
- "in_stock_usd": 1271,
- "in_stock_kzt": 347
+ "last_message_id": "<36544686-9667-4ec5-93dd-bab553f1ea48@mx-mk-01.corp.marvel.kz>",
+ "last_file": "Marvel_Stock_01_01_2027.xlsx",
+ "last_email_date": "2027-01-01T06:33:44+03:00",
+ "built_at": "2027-01-01T04:30:39.865929+00:00",
+ "nb_rate": "456.76",
+ "nb_rate_date": "2027-01-01",
+ "in_stock": 1630,
+ "in_stock_usd": 1281,
+ "in_stock_kzt": 349
 }
